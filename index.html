@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (_) {}
+  </script>
+  <title>OmniIME 官方在线资源仓库</title>
+  <meta name="description" content="OmniIME 官方插件、领域词库、皮肤主题、表情包、自定义键盘布局与本地语音模型的签名分发与在线更新仓库。">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <div class="brand-title-group">
+          <div class="brand-mark" aria-hidden="true">Omni</div>
+          <div>
+            <h1>OmniIME 官方资源仓库</h1>
+            <p class="subtitle">跨 Linux · Windows · Android 三端的签名资源分发中心（插件 / 词库 / 皮肤 / 表情 / 键盘 / 语音模型）</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <a class="btn btn-ghost" href="https://github.com/powerAn2020/omni-ime-repo" target="_blank" rel="noopener noreferrer">GitHub 源码仓</a>
+          <button type="button" id="theme-toggle" class="btn btn-ghost theme-toggle" aria-live="polite">
+            <span class="theme-label-dark">切换为深色</span>
+            <span class="theme-label-light">切换为浅色</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="status-pills" id="repo-stats" aria-live="polite">
+        <span class="pill pill-accent" id="stat-repo-status">正在加载仓库索引…</span>
+        <span class="pill" id="stat-total-pkgs">资源包：—</span>
+        <span class="pill" id="stat-key-id">签名密钥：omniime-official-2026</span>
+        <span class="pill" id="stat-updated">更新时间：—</span>
+      </div>
+
+      <section class="endpoints-grid" aria-label="客户端接入地址与指纹">
+        <div class="endpoint-box">
+          <span class="endpoint-label">主仓库地址（GitHub Pages）</span>
+          <div class="endpoint-row">
+            <code id="primary-repo-url">https://poweran2020.github.io/omni-ime-repo/v1</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="primary-repo-url" aria-label="复制主仓库地址">复制</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </div>
+
+        <div class="endpoint-box">
+          <span class="endpoint-label">备用镜像地址（GitHub Raw）</span>
+          <div class="endpoint-row">
+            <code id="mirror-repo-url">https://raw.githubusercontent.com/powerAn2020/omni-ime-repo/main/v1</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="mirror-repo-url" aria-label="复制镜像仓库地址">复制</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </div>
+
+        <div class="endpoint-box">
+          <span class="endpoint-label">Ed25519 公钥 SHA-256 指纹</span>
+          <div class="endpoint-row">
+            <code id="repo-key-fp">96217a94457d38926a4943eb41404f7f2fb21567b717d1fc402a46ab2b219ed9</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="repo-key-fp" aria-label="复制公钥指纹">复制</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="load-error" class="alert-error" hidden>
+      <p id="load-error-text">无法读取仓库索引，请检查网络连接。</p>
+      <button type="button" id="retry-load-btn" class="btn btn-primary">重试加载</button>
+    </div>
+
+    <section class="modules-section" aria-labelledby="modules-heading">
+      <div class="section-head">
+        <h2 id="modules-heading">六大资源模块总览</h2>
+        <span class="section-hint">点击模块卡片即可按类型筛选（同步记录至 URL Hash）</span>
+      </div>
+      <div class="module-grid" id="module-grid" role="tablist" aria-label="资源模块切换"></div>
+    </section>
+
+    <section class="toolbar-section" aria-label="检索与平台筛选">
+      <div class="toolbar-row">
+        <label class="search-field">
+          <span class="sr-only">搜索资源名称、ID、标签或简介</span>
+          <input type="search" id="search-input" placeholder="搜索插件名称、包 ID、触发命令或标签…" autocomplete="off">
+        </label>
+        <label class="platform-field">
+          <span class="platform-label">目标平台</span>
+          <select id="platform-filter">
+            <option value="all">全部平台 (Linux / Win / Android)</option>
+            <option value="linux">Linux (Fcitx5)</option>
+            <option value="windows">Windows (TSF)</option>
+            <option value="android">Android</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="section-head">
+        <h2 id="catalog-heading">资源清单</h2>
+        <span class="section-hint" id="catalog-count">—</span>
+      </div>
+      <div class="package-grid" id="package-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <span>原始协议端点：</span>
+        <a href="./v1/repo.json">v1/repo.json</a>
+        <a href="./v1/repo.json.sig">v1/repo.json.sig</a>
+        <a href="./v1/index.v1.json">v1/index.v1.json</a>
+        <a href="./v1/index.v1.json.sig">v1/index.v1.json.sig</a>
+      </div>
+      <p class="footer-note">
+        三端接入位置：Linux「OmniIME 设置 → 资源仓库」 · Windows「OmniIME 设置 → 在线资源库」 · Android「OmniIME → 资源商店」
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="pkg-dialog" closedby="any" aria-labelledby="pkg-dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <span class="badge" id="dlg-module-badge">模块</span>
+          <h2 id="pkg-dialog-title">资源包详情</h2>
+          <p class="dialog-id" id="dlg-pkg-id"></p>
+        </div>
+        <button type="button" id="dlg-close-btn" class="btn btn-ghost" aria-label="关闭弹窗">关闭 ✕</button>
+      </header>
+
+      <div class="dialog-body">
+        <p id="dlg-summary" class="dlg-summary"></p>
+
+        <section class="dlg-block" id="dlg-guide-block">
+          <h3>使用说明</h3>
+          <p id="dlg-usage-guide"></p>
+        </section>
+
+        <section class="dlg-block">
+          <h3>兼容性与元信息</h3>
+          <dl class="meta-dl" id="dlg-compat-dl"></dl>
+        </section>
+
+        <section class="dlg-block">
+          <h3>包内文件校验清单 (files[])</h3>
+          <div class="table-wrap">
+            <table class="files-table">
+              <thead>
+                <tr>
+                  <th>文件路径</th>
+                  <th>大小</th>
+                  <th>SHA-256</th>
+                </tr>
+              </thead>
+              <tbody id="dlg-files-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dlg-block">
+          <h3>分发包校验与 Ed25519 签名</h3>
+          <div class="digest-row">
+            <span class="digest-label">归档 SHA-256</span>
+            <code id="dlg-archive-sha"></code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="dlg-archive-sha" aria-label="复制归档 SHA-256">复制</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+          <div class="digest-row">
+            <span class="digest-label">Ed25519 签名</span>
+            <code id="dlg-archive-sig"></code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="dlg-archive-sig" aria-label="复制 Ed25519 签名">复制</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </section>
+      </div>
+
+      <footer class="dialog-footer">
+        <a id="dlg-manifest-link" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer">查看 manifest.json</a>
+        <a id="dlg-download-link" class="btn btn-primary" href="#" download>下载签名归档包</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
