@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dev-toolkit",
+  "resource_type": "plugin",
+  "name": "开发者工具箱",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "极客命令与剪贴板 Unix 时间戳自动解码",
+  "usage_guide": "输入 `/` 或 `/?` 查看全部命令；`/ts` 插入时间戳、`/uuid` 生成 UUID v7/v4、`/pwd 24` 生成强密码、`/rq` 或 `rq` 插入公历/农历；复制 10/13 位时间戳后候选栏自动解码。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 105692,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "plugin.toml",
+      "sha256": "db5060b46d106f161ec4a387dd255727584a1ddeb7f5efa2c605cdce47268904",
+      "size_bytes": 868
+    },
+    {
+      "path": "main.wasm",
+      "sha256": "c3e06536290411e3e17ede53a2233dd07eb563abb2d89d2523e9fa2f948d0559",
+      "size_bytes": 103546
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

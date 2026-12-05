@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.ai-inline-assist",
+  "resource_type": "plugin",
+  "name": "AI 行内翻译与润色",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "本地或远程 OpenAI/Ollama 大模型翻译、润色与续写",
+  "usage_guide": "示例：`/tr 文本` 翻译、`/fix 文本` 纠错润色、`/summ 文本` 总结；剪贴板面板还可直接总结或改写选中条目（需先在插件设置开启并配置端点）。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 182963,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "plugin.toml",
+      "sha256": "28ed3b2aaee94f34a68469368ff02f52726e7f6221efb0130161bcffd9867c82",
+      "size_bytes": 886
+    },
+    {
+      "path": "main.wasm",
+      "sha256": "bf624b820d8cdac8b7632dacab3b3eff968d70abb866e6e9c135fdd6b0deed24",
+      "size_bytes": 180796
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": false
+  }
+}

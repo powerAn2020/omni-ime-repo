@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "repo_id": "official",
+  "generated_at": "2026-12-05T01:43:13Z",
+  "packages": [
+    {
+      "id": "org.omniime.ai-inline-assist",
+      "resource_type": "plugin",
+      "name": "AI 行内翻译与润色",
+      "summary": "本地或远程 OpenAI/Ollama 大模型翻译、润色与续写",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "async",
+        "ai-inline-assist"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-05T01:43:13Z",
+          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "manifest_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/org.omniime.ai-inline-assist-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 67894,
+          "sha256": "8e7dfd8887f1ffd53a4171d699779516ff24c0a37a8322584fabbc2b470d7aeb",
+          "signature": "ed25519:omniime-official-2026:S3hgG0WFbt3MlnySdvdszT1gksYPXF2vJgqBHxor4xuYgzm+inPuGH+jjqPSNJg8ALWZE43iCYrG+v9jfidUAA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.calc-evaluator",
+      "resource_type": "plugin",
+      "name": "快捷计算器",
+      "summary": "以 `=` 开头实时计算四则、幂次、位运算与进制转换",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "calc-evaluator"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-05T01:43:13Z",
+          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "manifest_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/org.omniime.calc-evaluator-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 70172,
+          "sha256": "82988eba7e0641d50523c8f51c9157894dd06ae6becf8b5e58d891e077e9e0a3",
+          "signature": "ed25519:omniime-official-2026:4IjwflQGWunUFGQ6vO1OCKcZ72Z1nZrsDyPj/oDDUsywb8gi0iFjTj2iKSrZrTamQhsfNHsAYqxpSOjB9dzABQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.clip-cleaner",
+      "resource_type": "plugin",
+      "name": "ClearURLs 链接清洗器",
+      "summary": "自动清洗分享链接中的追踪参数与营销前缀",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "clipboard",
+        "clip-cleaner"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-05T01:43:13Z",
+          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "manifest_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/org.omniime.clip-cleaner-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 110485,
+          "sha256": "4ddbf2dc65b06f6dc4e0d15ff870d17a373a3d7f01dfe86ad498223385e9f660",
+          "signature": "ed25519:omniime-official-2026:YoAMhz7zRYATogCkkNE1uy4bWls5bofsSP9tgx1TVAOOl5sMTNAraU+ut6Suzw8lfwlLHimuBVgj8iWO7hZHAA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dev-toolkit",
+      "resource_type": "plugin",
+      "name": "开发者工具箱",
+      "summary": "极客命令与剪贴板 Unix 时间戳自动解码",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "dev-toolkit"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-05T01:43:13Z",
+          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "manifest_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/org.omniime.dev-toolkit-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 41949,
+          "sha256": "466a49675d625657c306a23a220891992f3ee8f133f8fe1de8eb67d8eef85309",
+          "signature": "ed25519:omniime-official-2026:t44o8dGYAMjTofR6gITv7eYJIGauXASoP2kly6DpN1UZY5tuDLn7F7LZ7+E4gw2NQwH/zb2srdM0aER57oRbBg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.emoji-search",
+      "resource_type": "plugin",
+      "name": "Emoji 与颜文字检索",
+      "summary": "中文语义搜索 Emoji 与常用颜文字",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "emoji-search"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-05T01:43:13Z",
+          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "manifest_url": "packages/plugin/org.omniime.emoji-search/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.emoji-search/1.0.0/org.omniime.emoji-search-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 42173,
+          "sha256": "4a423b7e16ce8d3919d23587e21b639773bc6a705852719c027a236dd880cbf2",
+          "signature": "ed25519:omniime-official-2026:sO0vaUXIIfD0vAV5RSN55MJ94mOHA0a/sBONEoRnCtjR5JHXLlGsMnCn+6JA7DQXjF6PXq3+BQg2pDLpxybLAQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    }
+  ]
+}

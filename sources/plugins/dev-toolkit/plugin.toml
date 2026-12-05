@@ -1,0 +1,21 @@
+[package]
+id = "org.omniime.dev-toolkit"
+name = "开发者工具箱"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/dev_toolkit.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "极客命令与剪贴板 Unix 时间戳自动解码"
+usage_guide = "输入 `/` 或 `/?` 查看全部命令；`/ts` 插入时间戳、`/uuid` 生成 UUID v7/v4、`/pwd 24` 生成强密码、`/rq` 或 `rq` 插入公历/农历；复制 10/13 位时间戳后候选栏自动解码。"
+
+[hooks]
+candidate_provider = { prefixes = ["/", "/ts", "/uuid", "/pwd", "rq", "/rq"], priority = 90, timeout_ms = 10, async_mode = false }
+
+[permissions]
+clipboard_read = true
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

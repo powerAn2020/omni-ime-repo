@@ -1,0 +1,22 @@
+[package]
+id = "org.omniime.clip-cleaner"
+name = "ClearURLs 链接清洗器"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/clip_cleaner.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "自动清洗分享链接中的追踪参数与营销前缀"
+usage_guide = "自动钩子：复制淘宝/B站/小红书/知乎或含 `utm_*`/`spm` 参数的链接时在后台静默净化，也可在剪贴板面板对单条记录手动触发净化。"
+
+[hooks]
+clipboard_transform = { priority = 10, timeout_ms = 10 }
+clipboard_action = { action_id = "clean", label = "提取纯净链接", timeout_ms = 10 }
+
+[permissions]
+clipboard_read = true
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

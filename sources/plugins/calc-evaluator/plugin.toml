@@ -1,0 +1,21 @@
+[package]
+id = "org.omniime.calc-evaluator"
+name = "快捷计算器"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/calc_evaluator.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "以 `=` 开头实时计算四则、幂次、位运算与进制转换"
+usage_guide = "示例：`=2*(3+4)`、`=255 -> hex`、`=bin(42)`、`=(0xff & 0x0f)`；选中结果可按空格/数字键上屏。"
+
+[hooks]
+candidate_provider = { prefixes = ["="], priority = 100, timeout_ms = 10, async_mode = false }
+
+[permissions]
+clipboard_read = false
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.emoji-search",
+  "resource_type": "plugin",
+  "name": "Emoji 与颜文字检索",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "中文语义搜索 Emoji 与常用颜文字",
+  "usage_guide": "示例：输入 `/e 开心`、`/e 加油`、`/e 咖啡`、`/e smile`，无需切英文即可检索并直接上屏表情。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 102586,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "plugin.toml",
+      "sha256": "1b53a5367cf658de70e5c6abe76ab53cd733e95ac044ceba690274eed2c893a9",
+      "size_bytes": 749
+    },
+    {
+      "path": "main.wasm",
+      "sha256": "4e4d18400fa9200906cde4908d4aec2c71eda06d01d102d92c41486fad9fb07b",
+      "size_bytes": 100648
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

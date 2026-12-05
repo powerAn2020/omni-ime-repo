@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.calc-evaluator",
+  "resource_type": "plugin",
+  "name": "快捷计算器",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "以 `=` 开头实时计算四则、幂次、位运算与进制转换",
+  "usage_guide": "示例：`=2*(3+4)`、`=255 -> hex`、`=bin(42)`、`=(0xff & 0x0f)`；选中结果可按空格/数字键上屏。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 157431,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "plugin.toml",
+      "sha256": "2f80f119ee9fee314386ff61dd4457a775b6b472aa11cb632cfa8a00fe46aa4a",
+      "size_bytes": 753
+    },
+    {
+      "path": "main.wasm",
+      "sha256": "47463f5cc454b389652598e5bd391c63c7d35bb51b9623f7646dca210275f3f7",
+      "size_bytes": 155480
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

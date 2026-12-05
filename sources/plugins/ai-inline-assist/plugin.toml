@@ -1,0 +1,23 @@
+[package]
+id = "org.omniime.ai-inline-assist"
+name = "AI 行内翻译与润色"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/ai_inline_assist.wasm"
+runtime = "wasm"
+enabled = false
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "本地或远程 OpenAI/Ollama 大模型翻译、润色与续写"
+usage_guide = "示例：`/tr 文本` 翻译、`/fix 文本` 纠错润色、`/summ 文本` 总结；剪贴板面板还可直接总结或改写选中条目（需先在插件设置开启并配置端点）。"
+
+[hooks]
+candidate_provider = { prefixes = ["/tr", "/fix"], priority = 60, timeout_ms = 10000, async_mode = true }
+
+[permissions]
+clipboard_read = false
+clipboard_write = false
+kv_storage = true
+local_llm_access = true
+local_llm_ports = [11434]
+network_allowlist = []
