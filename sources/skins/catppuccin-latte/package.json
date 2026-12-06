@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.catppuccin-latte",
+  "resource_type": "skin",
+  "name": "Catppuccin Latte · 拿铁浅色",
+  "version": "1.0.0",
+  "summary": "经典 Catppuccin Latte 柔和奶油浅色配色，低饱和粉彩点缀，久看舒适不刺眼。",
+  "usage_guide": "在外观设置或皮肤中心选择「Catppuccin Latte · 拿铁浅色」，支持日间默认与自动深色切换。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "skin",
+    "light",
+    "catppuccin",
+    "pastel",
+    "latte"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "skin_id": "org.omniime.skin.catppuccin-latte",
+    "default_mode": "light",
+    "supports_dark_mode": true
+  }
+}

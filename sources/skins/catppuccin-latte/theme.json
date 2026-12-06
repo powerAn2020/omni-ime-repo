@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "skin_id": "org.omniime.skin.catppuccin-latte",
+  "modes": {
+    "light": {
+      "bg_keyboard": "#EFF1F5",
+      "bg_toolbar": "#E6E9EF",
+      "bg_candidate_bar": "#F5F7FA",
+      "bg_key": "#FFFFFF",
+      "bg_key_shadow": "#BCC0CC",
+      "bg_key_special": "#DCE0E8",
+      "bg_key_active": "#1E66F5",
+      "bg_candidate_highlight": "#DDE6FA",
+      "bg_primary_action": "#1E66F5",
+      "text_primary": "#4C4F69",
+      "text_secondary": "#5C5F77",
+      "text_accent": "#1E66F5",
+      "text_key_active": "#FFFFFF",
+      "text_primary_action": "#FFFFFF",
+      "hairline": "#CCD0DA",
+      "press_overlay": "#1A1E66F5"
+    },
+    "dark": {
+      "bg_keyboard": "#1E1E2E",
+      "bg_toolbar": "#181825",
+      "bg_candidate_bar": "#242436",
+      "bg_key": "#313244",
+      "bg_key_shadow": "#11111B",
+      "bg_key_special": "#262637",
+      "bg_key_active": "#89B4FA",
+      "bg_candidate_highlight": "#3E415B",
+      "bg_primary_action": "#74C7EC",
+      "text_primary": "#CDD6F4",
+      "text_secondary": "#A6ADC8",
+      "text_accent": "#89B4FA",
+      "text_key_active": "#11111B",
+      "text_primary_action": "#11111B",
+      "hairline": "#45475A",
+      "press_overlay": "#2689B4FA"
+    }
+  },
+  "spacing": {
+    "key_gap_dp": 5.0,
+    "panel_padding_dp": 8.0
+  },
+  "radii": {
+    "key_dp": 8.0,
+    "panel_dp": 12.0
+  },
+  "typography": {
+    "font_family": null,
+    "key_font_size_sp": 18.0,
+    "candidate_font_size_sp": 16.0,
+    "label_font_size_sp": 12.0,
+    "font_weight": 500
+  },
+  "geometry": {
+    "key_corner_radius_dp": 8.0,
+    "primary_key_corner_radius_dp": 8.0,
+    "panel_corner_radius_dp": 12.0,
+    "candidate_border_px": 1.0
+  },
+  "assets": {}
+}

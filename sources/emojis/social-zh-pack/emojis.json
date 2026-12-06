@@ -1,0 +1,1522 @@
+{
+  "schema_version": 1,
+  "pack_id": "org.omniime.emoji.social-zh-pack",
+  "kind": "emoji",
+  "categories": [
+    {
+      "id": "mood",
+      "label": "日常情绪",
+      "icon": "😄"
+    },
+    {
+      "id": "office",
+      "label": "办公协作",
+      "icon": "💼"
+    },
+    {
+      "id": "festival",
+      "label": "节日庆祝",
+      "icon": "🎉"
+    },
+    {
+      "id": "lifestyle",
+      "label": "吃喝玩乐",
+      "icon": "☕"
+    }
+  ],
+  "entries": [
+    {
+      "symbol": "😄",
+      "category": "mood",
+      "label": "大笑",
+      "keywords": [
+        "开心",
+        "高兴",
+        "哈哈",
+        "kaixin",
+        "gaoxing"
+      ],
+      "aliases": [
+        "smile",
+        "happy",
+        "kaixin"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😊",
+      "category": "mood",
+      "label": "微笑",
+      "keywords": [
+        "微笑",
+        "温和",
+        "满意",
+        "weixiao",
+        "manyi"
+      ],
+      "aliases": [
+        "blush",
+        "weixiao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😂",
+      "category": "mood",
+      "label": "笑哭",
+      "keywords": [
+        "笑哭",
+        "哈哈",
+        "破防",
+        "xiaoku",
+        "haha"
+      ],
+      "aliases": [
+        "joy",
+        "lol",
+        "xiaoku"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🤣",
+      "category": "mood",
+      "label": "笑得打滚",
+      "keywords": [
+        "笑死",
+        "打滚",
+        "xiaosi",
+        "dagun"
+      ],
+      "aliases": [
+        "rofl",
+        "xiaosi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😉",
+      "category": "mood",
+      "label": "眨眼",
+      "keywords": [
+        "眨眼",
+        "调皮",
+        "懂的",
+        "zhayan",
+        "tiaopi"
+      ],
+      "aliases": [
+        "wink",
+        "zhayan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😍",
+      "category": "mood",
+      "label": "花痴",
+      "keywords": [
+        "喜欢",
+        "心动",
+        "爱了",
+        "xihuan",
+        "xindong"
+      ],
+      "aliases": [
+        "heart_eyes",
+        "love"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🥰",
+      "category": "mood",
+      "label": "暖心比心",
+      "keywords": [
+        "幸福",
+        "宠爱",
+        "暖心",
+        "xingfu",
+        "nuanxin"
+      ],
+      "aliases": [
+        "smiling_hearts",
+        "xingfu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😘",
+      "category": "mood",
+      "label": "飞吻",
+      "keywords": [
+        "飞吻",
+        "亲亲",
+        "么么",
+        "feiwen",
+        "qinqin"
+      ],
+      "aliases": [
+        "kiss",
+        "feiwen"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🤔",
+      "category": "mood",
+      "label": "思考",
+      "keywords": [
+        "思考",
+        "疑惑",
+        "想想",
+        "sikao",
+        "yihuo"
+      ],
+      "aliases": [
+        "thinking",
+        "sikao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😐",
+      "category": "mood",
+      "label": "面无表情",
+      "keywords": [
+        "无语",
+        "淡定",
+        "冷漠",
+        "wuyu",
+        "danding"
+      ],
+      "aliases": [
+        "neutral",
+        "wuyu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🙄",
+      "category": "mood",
+      "label": "翻白眼",
+      "keywords": [
+        "白眼",
+        "无语",
+        "服了",
+        "baiyan",
+        "fule"
+      ],
+      "aliases": [
+        "eyeroll",
+        "baiyan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😏",
+      "category": "mood",
+      "label": "得意一笑",
+      "keywords": [
+        "得意",
+        "坏笑",
+        "懂了",
+        "deyi",
+        "huaixiao"
+      ],
+      "aliases": [
+        "smirk",
+        "deyi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😅",
+      "category": "mood",
+      "label": "尴尬流汗",
+      "keywords": [
+        "尴尬",
+        "苦笑",
+        "流汗",
+        "ganga",
+        "kuxiao"
+      ],
+      "aliases": [
+        "sweat_smile",
+        "ganga"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😭",
+      "category": "mood",
+      "label": "大哭",
+      "keywords": [
+        "大哭",
+        "哭死",
+        "太难了",
+        "daku",
+        "kusi"
+      ],
+      "aliases": [
+        "sob",
+        "cry",
+        "daku"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🥺",
+      "category": "mood",
+      "label": "委屈求求",
+      "keywords": [
+        "委屈",
+        "拜托",
+        "可怜",
+        "weiqu",
+        "baituo"
+      ],
+      "aliases": [
+        "pleading",
+        "weiqu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😤",
+      "category": "mood",
+      "label": "斗志昂扬",
+      "keywords": [
+        "生气",
+        "不服",
+        "冲呀",
+        "shengqi",
+        "bufu"
+      ],
+      "aliases": [
+        "triumph",
+        "huff"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😡",
+      "category": "mood",
+      "label": "愤怒",
+      "keywords": [
+        "愤怒",
+        "生气",
+        "火大",
+        "fennu",
+        "shengqi"
+      ],
+      "aliases": [
+        "rage",
+        "angry"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🤯",
+      "category": "mood",
+      "label": "头脑风暴",
+      "keywords": [
+        "震惊",
+        "炸裂",
+        "脑洞",
+        "zhenjing",
+        "zhalie"
+      ],
+      "aliases": [
+        "mind_blown",
+        "zhalie"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🥳",
+      "category": "mood",
+      "label": "狂欢派对",
+      "keywords": [
+        "庆祝",
+        "派对",
+        "开心",
+        "qingzhu",
+        "paidui"
+      ],
+      "aliases": [
+        "party",
+        "qingzhu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😴",
+      "category": "mood",
+      "label": "困觉",
+      "keywords": [
+        "睡觉",
+        "困了",
+        "晚安",
+        "shuijiao",
+        "kunle"
+      ],
+      "aliases": [
+        "sleep",
+        "zzz",
+        "wanan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "😎",
+      "category": "mood",
+      "label": "墨镜酷哥",
+      "keywords": [
+        "酷",
+        "墨镜",
+        "稳了",
+        "ku",
+        "wenle"
+      ],
+      "aliases": [
+        "cool",
+        "sunglasses"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🫡",
+      "category": "mood",
+      "label": "敬礼收到",
+      "keywords": [
+        "敬礼",
+        "收到",
+        "没问题",
+        "jingli",
+        "shoudao"
+      ],
+      "aliases": [
+        "salute",
+        "roger"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🤝",
+      "category": "mood",
+      "label": "握手合作",
+      "keywords": [
+        "握手",
+        "成交",
+        "合作",
+        "woshou",
+        "hezuo"
+      ],
+      "aliases": [
+        "handshake",
+        "deal"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🙏",
+      "category": "mood",
+      "label": "拜托感谢",
+      "keywords": [
+        "感谢",
+        "拜托",
+        "辛苦了",
+        "ganxie",
+        "baituo"
+      ],
+      "aliases": [
+        "pray",
+        "thanks"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "👍",
+      "category": "office",
+      "label": "点赞支持",
+      "keywords": [
+        "赞",
+        "好的",
+        "同意",
+        "zan",
+        "tongyi"
+      ],
+      "aliases": [
+        "thumbsup",
+        "ok",
+        "lgtm"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "👌",
+      "category": "office",
+      "label": "OK 没问题",
+      "keywords": [
+        "好的",
+        "收到",
+        "没问题",
+        "haode",
+        "meiwenti"
+      ],
+      "aliases": [
+        "ok_hand",
+        "ok"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "👏",
+      "category": "office",
+      "label": "鼓掌",
+      "keywords": [
+        "鼓掌",
+        "欢迎",
+        "厉害",
+        "guzhang",
+        "lihai"
+      ],
+      "aliases": [
+        "clap",
+        "bravo"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "💪",
+      "category": "office",
+      "label": "加油干",
+      "keywords": [
+        "加油",
+        "冲",
+        "努力",
+        "jiayou",
+        "nuli"
+      ],
+      "aliases": [
+        "muscle",
+        "fighting"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "✅",
+      "category": "office",
+      "label": "已完成",
+      "keywords": [
+        "完成",
+        "通过",
+        "对勾",
+        "wancheng",
+        "tongguo"
+      ],
+      "aliases": [
+        "check",
+        "done",
+        "pass"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "❌",
+      "category": "office",
+      "label": "驳回关闭",
+      "keywords": [
+        "错误",
+        "关闭",
+        "不通过",
+        "cuowu",
+        "guanbi"
+      ],
+      "aliases": [
+        "cross",
+        "fail"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⚠️",
+      "category": "office",
+      "label": "注意告警",
+      "keywords": [
+        "警告",
+        "注意",
+        "风险",
+        "jinggao",
+        "zhuyi"
+      ],
+      "aliases": [
+        "warning",
+        "warn"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🔥",
+      "category": "office",
+      "label": "热门高优",
+      "keywords": [
+        "火",
+        "热门",
+        "紧急",
+        "huo",
+        "jinji"
+      ],
+      "aliases": [
+        "fire",
+        "hot"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🚀",
+      "category": "office",
+      "label": "上线发布",
+      "keywords": [
+        "发布",
+        "上线",
+        "起飞",
+        "fabu",
+        "shangxian"
+      ],
+      "aliases": [
+        "rocket",
+        "ship",
+        "launch"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "💡",
+      "category": "office",
+      "label": "创意灵感",
+      "keywords": [
+        "灵感",
+        "想法",
+        "提示",
+        "linggan",
+        "tishi"
+      ],
+      "aliases": [
+        "bulb",
+        "idea",
+        "tip"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📌",
+      "category": "office",
+      "label": "置顶重点",
+      "keywords": [
+        "置顶",
+        "重点",
+        "标记",
+        "zhiding",
+        "zhongdian"
+      ],
+      "aliases": [
+        "pin",
+        "important"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📝",
+      "category": "office",
+      "label": "纪要文档",
+      "keywords": [
+        "笔记",
+        "文档",
+        "纪要",
+        "biji",
+        "wendang"
+      ],
+      "aliases": [
+        "memo",
+        "note",
+        "doc"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📅",
+      "category": "office",
+      "label": "日程排期",
+      "keywords": [
+        "日程",
+        "排期",
+        "日历",
+        "richeng",
+        "paiqi"
+      ],
+      "aliases": [
+        "calendar",
+        "schedule"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⏰",
+      "category": "office",
+      "label": "截止提醒",
+      "keywords": [
+        "闹钟",
+        "截止",
+        "提醒",
+        "naozhong",
+        "tixing"
+      ],
+      "aliases": [
+        "alarm",
+        "deadline"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📊",
+      "category": "office",
+      "label": "数据报表",
+      "keywords": [
+        "数据",
+        "报表",
+        "图表",
+        "shuju",
+        "baobiao"
+      ],
+      "aliases": [
+        "chart",
+        "metrics"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📈",
+      "category": "office",
+      "label": "指标增长",
+      "keywords": [
+        "增长",
+        "上升",
+        "趋势",
+        "zengzhang",
+        "qushi"
+      ],
+      "aliases": [
+        "trending_up",
+        "growth"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🐛",
+      "category": "office",
+      "label": "缺陷 Bug",
+      "keywords": [
+        "bug",
+        "缺陷",
+        "问题",
+        "quexian",
+        "wenti"
+      ],
+      "aliases": [
+        "bug",
+        "issue"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🔧",
+      "category": "office",
+      "label": "修复配置",
+      "keywords": [
+        "修复",
+        "工具",
+        "设置",
+        "xiufu",
+        "peizhi"
+      ],
+      "aliases": [
+        "wrench",
+        "fix"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "💻",
+      "category": "office",
+      "label": "电脑开发",
+      "keywords": [
+        "电脑",
+        "开发",
+        "写代码",
+        "diannao",
+        "kaifa"
+      ],
+      "aliases": [
+        "laptop",
+        "dev"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌨️",
+      "category": "office",
+      "label": "键盘输入",
+      "keywords": [
+        "键盘",
+        "打字",
+        "jianpan",
+        "dazi"
+      ],
+      "aliases": [
+        "keyboard",
+        "type"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🔍",
+      "category": "office",
+      "label": "排查搜索",
+      "keywords": [
+        "搜索",
+        "排查",
+        "查找",
+        "sousuo",
+        "paicha"
+      ],
+      "aliases": [
+        "search",
+        "inspect"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🔒",
+      "category": "office",
+      "label": "安全加密",
+      "keywords": [
+        "锁",
+        "安全",
+        "权限",
+        "anquan",
+        "quanxian"
+      ],
+      "aliases": [
+        "lock",
+        "security"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📦",
+      "category": "office",
+      "label": "打包构建",
+      "keywords": [
+        "打包",
+        "发布包",
+        "快递",
+        "dabao",
+        "goujian"
+      ],
+      "aliases": [
+        "package",
+        "build"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "✨",
+      "category": "office",
+      "label": "新特性优化",
+      "keywords": [
+        "优化",
+        "闪亮",
+        "新功能",
+        "youhua",
+        "xingongneng"
+      ],
+      "aliases": [
+        "sparkles",
+        "feat"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎉",
+      "category": "festival",
+      "label": "拉花庆祝",
+      "keywords": [
+        "庆祝",
+        "恭喜",
+        "派对",
+        "qingzhu",
+        "gongxi"
+      ],
+      "aliases": [
+        "tada",
+        "congrats"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎊",
+      "category": "festival",
+      "label": "彩球欢庆",
+      "keywords": [
+        "欢庆",
+        "喜庆",
+        "huanqing",
+        "xiqing"
+      ],
+      "aliases": [
+        "confetti",
+        "celebrate"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎂",
+      "category": "festival",
+      "label": "生日蛋糕",
+      "keywords": [
+        "生日",
+        "蛋糕",
+        "快乐",
+        "shengri",
+        "dangao"
+      ],
+      "aliases": [
+        "cake",
+        "birthday"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎁",
+      "category": "festival",
+      "label": "礼物惊喜",
+      "keywords": [
+        "礼物",
+        "红包",
+        "福利",
+        "liwu",
+        "fuli"
+      ],
+      "aliases": [
+        "gift",
+        "present"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🧧",
+      "category": "festival",
+      "label": "红包恭喜",
+      "keywords": [
+        "红包",
+        "发财",
+        "过年",
+        "hongbao",
+        "facai"
+      ],
+      "aliases": [
+        "red_envelope",
+        "hongbao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🏮",
+      "category": "festival",
+      "label": "红灯笼",
+      "keywords": [
+        "灯笼",
+        "春节",
+        "元宵",
+        "denglong",
+        "chunjie"
+      ],
+      "aliases": [
+        "lantern",
+        "chunjie"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎆",
+      "category": "festival",
+      "label": "烟花绽放",
+      "keywords": [
+        "烟花",
+        "跨年",
+        "新年",
+        "yanhua",
+        "xinnian"
+      ],
+      "aliases": [
+        "fireworks",
+        "new_year"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🧨",
+      "category": "festival",
+      "label": "新春爆竹",
+      "keywords": [
+        "爆竹",
+        "鞭炮",
+        "过年",
+        "baozhu",
+        "guonian"
+      ],
+      "aliases": [
+        "firecracker",
+        "guonian"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎈",
+      "category": "festival",
+      "label": "庆典气球",
+      "keywords": [
+        "气球",
+        "活动",
+        "qiqiu",
+        "huodong"
+      ],
+      "aliases": [
+        "balloon",
+        "event"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🏆",
+      "category": "festival",
+      "label": "奖杯冠军",
+      "keywords": [
+        "冠军",
+        "奖杯",
+        "第一",
+        "guanjun",
+        "jiangbei"
+      ],
+      "aliases": [
+        "trophy",
+        "winner"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🥇",
+      "category": "festival",
+      "label": "金牌第一",
+      "keywords": [
+        "金牌",
+        "第一名",
+        "jinpai",
+        "diyi"
+      ],
+      "aliases": [
+        "first_place",
+        "gold"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "💐",
+      "category": "festival",
+      "label": "鲜花祝福",
+      "keywords": [
+        "鲜花",
+        "祝福",
+        "感谢",
+        "xianhua",
+        "zhufu"
+      ],
+      "aliases": [
+        "bouquet",
+        "flowers"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🌹",
+      "category": "festival",
+      "label": "玫瑰花",
+      "keywords": [
+        "玫瑰",
+        "浪漫",
+        "爱",
+        "meigui",
+        "langman"
+      ],
+      "aliases": [
+        "rose",
+        "love"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "❤️",
+      "category": "festival",
+      "label": "红心",
+      "keywords": [
+        "爱心",
+        "喜欢",
+        "比心",
+        "aixin",
+        "xihuan"
+      ],
+      "aliases": [
+        "heart",
+        "love"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🧡",
+      "category": "festival",
+      "label": "暖橙心",
+      "keywords": [
+        "橙心",
+        "温暖",
+        "chengxin",
+        "wennuan"
+      ],
+      "aliases": [
+        "orange_heart"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎄",
+      "category": "festival",
+      "label": "圣诞树",
+      "keywords": [
+        "圣诞",
+        "节日",
+        "shengdan",
+        "jieri"
+      ],
+      "aliases": [
+        "christmas_tree",
+        "xmas"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎃",
+      "category": "festival",
+      "label": "万圣南瓜",
+      "keywords": [
+        "万圣节",
+        "南瓜",
+        "wanshengjie",
+        "nangua"
+      ],
+      "aliases": [
+        "pumpkin",
+        "halloween"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🥂",
+      "category": "festival",
+      "label": "干杯祝贺",
+      "keywords": [
+        "干杯",
+        "庆祝",
+        "祝贺",
+        "ganbei",
+        "zhuhe"
+      ],
+      "aliases": [
+        "cheers",
+        "toast"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🌟",
+      "category": "festival",
+      "label": "高光时刻",
+      "keywords": [
+        "星星",
+        "高光",
+        "精彩",
+        "xingxing",
+        "gaoguang"
+      ],
+      "aliases": [
+        "star",
+        "highlight"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "💯",
+      "category": "festival",
+      "label": "一百分",
+      "keywords": [
+        "满分",
+        "完美",
+        "给力",
+        "manfen",
+        "wanmei"
+      ],
+      "aliases": [
+        "100",
+        "perfect"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "☕",
+      "category": "lifestyle",
+      "label": "续命咖啡",
+      "keywords": [
+        "咖啡",
+        "提神",
+        "下午茶",
+        "kafei",
+        "tishen"
+      ],
+      "aliases": [
+        "coffee",
+        "cafe"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🧋",
+      "category": "lifestyle",
+      "label": "快乐奶茶",
+      "keywords": [
+        "奶茶",
+        "波霸",
+        "下午茶",
+        "naicha",
+        "xiawucha"
+      ],
+      "aliases": [
+        "boba",
+        "milk_tea",
+        "naicha"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍵",
+      "category": "lifestyle",
+      "label": "热茶养生",
+      "keywords": [
+        "喝茶",
+        "绿茶",
+        "摸鱼",
+        "hecha",
+        "lvcha"
+      ],
+      "aliases": [
+        "tea",
+        "matcha"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍺",
+      "category": "lifestyle",
+      "label": "冰镇啤酒",
+      "keywords": [
+        "啤酒",
+        "聚餐",
+        "下班",
+        "pijiu",
+        "jucan"
+      ],
+      "aliases": [
+        "beer",
+        "drinks"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍜",
+      "category": "lifestyle",
+      "label": "热腾腾面条",
+      "keywords": [
+        "拉面",
+        "干饭",
+        "宵夜",
+        "lamian",
+        "ganfan"
+      ],
+      "aliases": [
+        "ramen",
+        "noodles"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍲",
+      "category": "lifestyle",
+      "label": "火锅聚餐",
+      "keywords": [
+        "火锅",
+        "聚餐",
+        "干饭",
+        "huoguo",
+        "jucan"
+      ],
+      "aliases": [
+        "hotpot",
+        "huoguo"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍔",
+      "category": "lifestyle",
+      "label": "汉堡快餐",
+      "keywords": [
+        "汉堡",
+        "午餐",
+        "外卖",
+        "hanbao",
+        "wucan"
+      ],
+      "aliases": [
+        "burger",
+        "lunch"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍕",
+      "category": "lifestyle",
+      "label": "披萨分享",
+      "keywords": [
+        "披萨",
+        "聚会",
+        "pisa",
+        "juhui"
+      ],
+      "aliases": [
+        "pizza",
+        "pisa"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍣",
+      "category": "lifestyle",
+      "label": "日式寿司",
+      "keywords": [
+        "寿司",
+        "日料",
+        "shousi",
+        "riliao"
+      ],
+      "aliases": [
+        "sushi",
+        "shousi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍉",
+      "category": "lifestyle",
+      "label": "吃瓜群众",
+      "keywords": [
+        "吃瓜",
+        "西瓜",
+        "围观",
+        "chigua",
+        "xigua"
+      ],
+      "aliases": [
+        "watermelon",
+        "chigua"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍓",
+      "category": "lifestyle",
+      "label": "新鲜草莓",
+      "keywords": [
+        "草莓",
+        "水果",
+        "甜",
+        "caomei",
+        "shuiguo"
+      ],
+      "aliases": [
+        "strawberry",
+        "caomei"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🍦",
+      "category": "lifestyle",
+      "label": "甜筒冰激凌",
+      "keywords": [
+        "冰淇淋",
+        "甜品",
+        "bingqilin",
+        "tianpin"
+      ],
+      "aliases": [
+        "icecream",
+        "sweet"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎮",
+      "category": "lifestyle",
+      "label": "开黑游戏",
+      "keywords": [
+        "游戏",
+        "开黑",
+        "电竞",
+        "youxi",
+        "kaihei"
+      ],
+      "aliases": [
+        "game",
+        "gaming"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎵",
+      "category": "lifestyle",
+      "label": "听歌放松",
+      "keywords": [
+        "音乐",
+        "听歌",
+        "放松",
+        "yinyue",
+        "tingge"
+      ],
+      "aliases": [
+        "music",
+        "song"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🎬",
+      "category": "lifestyle",
+      "label": "看电影",
+      "keywords": [
+        "电影",
+        "追剧",
+        "dianying",
+        "zhuiju"
+      ],
+      "aliases": [
+        "movie",
+        "film"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "📷",
+      "category": "lifestyle",
+      "label": "拍照打卡",
+      "keywords": [
+        "拍照",
+        "相机",
+        "打卡",
+        "paizhao",
+        "daka"
+      ],
+      "aliases": [
+        "camera",
+        "photo"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "✈️",
+      "category": "lifestyle",
+      "label": "旅行出发",
+      "keywords": [
+        "旅行",
+        "出差",
+        "飞机",
+        "lvxing",
+        "feiji"
+      ],
+      "aliases": [
+        "flight",
+        "travel"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🏖️",
+      "category": "lifestyle",
+      "label": "度假躺平",
+      "keywords": [
+        "度假",
+        "沙滩",
+        "休假",
+        "dujia",
+        "xiujia"
+      ],
+      "aliases": [
+        "beach",
+        "vacation"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🏃",
+      "category": "lifestyle",
+      "label": "运动跑步",
+      "keywords": [
+        "跑步",
+        "健身",
+        "冲刺",
+        "paobu",
+        "jianshen"
+      ],
+      "aliases": [
+        "run",
+        "fitness"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "🐱",
+      "category": "lifestyle",
+      "label": "撸猫治愈",
+      "keywords": [
+        "猫",
+        "猫咪",
+        "撸猫",
+        "mao",
+        "lumao"
+      ],
+      "aliases": [
+        "cat",
+        "kitty"
+      ],
+      "sticker_asset": null
+    }
+  ]
+}

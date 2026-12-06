@@ -1,0 +1,152 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# OmniIME L1 Domain Extension Pack: Medicine & Healthcare
+---
+name: medicine
+version: "1.0.0"
+sort: by_weight
+...
+心电图	xin dian tu	50000
+阿莫西林	a mo xi lin	50000
+头孢克肟	tou bao ke wo	50000
+高血压	gao xue ya	50000
+糖尿病	tang niao bing	50000
+白细胞	bai xi bao	50000
+血红蛋白	xue hong dan bai	50000
+核磁共振	he ci gong zhen	50000
+心肌梗死	xin ji geng si	50000
+冠状动脉	guan zhuang dong mai	50000
+支气管炎	zhi qi guan yan	50000
+抗生素	kang sheng su	50000
+布洛芬	bu luo fen	50000
+胰岛素	yi dao su	50000
+免疫系统	mian yi xi tong	50000
+甲状腺	jia zhuang xian	50000
+胆固醇	dan gu chun	50000
+超声心动图	chao sheng xin dong tu	48000
+血常规	xue chang gui	50000
+肝功能	gan gong neng	50000
+肾功能	shen gong neng	50000
+心律失常	xin lv shi chang	50000
+脑卒中	nao zu zhong	50000
+静脉注射	jing mai zhu she	48000
+消化不良	xiao hua bu liang	48000
+心力衰竭	xin li shuai jie	46000
+心房颤动	xin fang chan dong	46000
+动脉粥样硬化	dong mai zhou yang ying hua	46000
+高脂血症	gao zhi xue zheng	46000
+肺栓塞	fei shuan se	44000
+肺气肿	fei qi zhong	44000
+支气管哮喘	zhi qi guan xiao chuan	46000
+慢性阻塞性肺疾病	man xing zu se xing fei ji bing	44000
+胃溃疡	wei kui yang	46000
+十二指肠溃疡	shi er zhi chang kui yang	44000
+胃食管反流	wei shi guan fan liu	44000
+急性胰腺炎	ji xing yi xian yan	44000
+胆囊炎	dan nang yan	46000
+脂肪肝	zhi fang gan	46000
+肝硬化	gan ying hua	46000
+肾结石	shen jie shi	46000
+尿路感染	niao lu gan ran	46000
+缺铁性贫血	que tie xing pin xue	44000
+过敏性鼻炎	guo min xing bi yan	46000
+荨麻疹	xun ma zhen	44000
+带状疱疹	dai zhuang pao zhen	44000
+颈椎病	jing zhui bing	46000
+腰椎间盘突出	yao zhui jian pan tu chu	46000
+骨质疏松	gu zhi shu song	46000
+高尿酸血症	gao niao suan xue zheng	44000
+偏头痛	pian tou tong	46000
+帕金森病	pa jin sen bing	44000
+阿尔茨海默病	a er ci hai mo bing	44000
+白内障	bai nei zhang	46000
+青光眼	qing guang yan	46000
+结膜炎	jie mo yan	44000
+中耳炎	zhong er yan	44000
+扁桃体炎	bian tao ti yan	44000
+甲状腺功能亢进	jia zhuang xian gong neng kang jin	44000
+甲状腺功能减退	jia zhuang xian gong neng jian tui	44000
+类风湿关节炎	lei feng shi guan jie yan	44000
+系统性红斑狼疮	xi tong xing hong ban lang chuang	42000
+呼吸困难	hu xi kun nan	46000
+胸闷气短	xiong men qi duan	46000
+恶心呕吐	e xin ou tu	46000
+水肿	shui zhong	44000
+发热待查	fa re dai cha	42000
+主动脉	zhu dong mai	46000
+肺动脉	fei dong mai	44000
+颈动脉	jing dong mai	44000
+淋巴结	lin ba jie	46000
+骨髓	gu sui	46000
+脑干	nao gan	44000
+海马体	hai ma ti	44000
+垂体	chui ti	44000
+肾上腺	shen shang xian	44000
+胰腺	yi xian	46000
+脾脏	pi zang	44000
+阑尾	lan wei	46000
+食管	shi guan	46000
+肺泡	fei pao	44000
+肾小球	shen xiao qiu	44000
+视网膜	shi wang mo	46000
+半月板	ban yue ban	44000
+韧带	ren dai	46000
+肌腱	ji jian	44000
+血小板	xue xiao ban	46000
+红细胞	hong xi bao	46000
+淋巴细胞	lin ba xi bao	44000
+中性粒细胞	zhong xing li xi bao	44000
+甘油三酯	gan you san zhi	46000
+转氨酶	zhuan an mei	46000
+肌酐	ji gan	44000
+黏膜	nian mo	44000
+电子计算机断层扫描	dian zi ji suan ji duan ceng sao miao	42000
+正电子发射断层扫描	zheng dian zi fa she duan ceng sao miao	42000
+胃镜检查	wei jing jian cha	46000
+肠镜检查	chang jing jian cha	46000
+骨密度检查	gu mi du jian cha	44000
+尿常规	niao chang gui	46000
+凝血功能	ning xue gong neng	46000
+肿瘤标志物	zhong liu biao zhi wu	44000
+核酸检测	he suan jian ce	46000
+病理活检	bing li huo jian	46000
+静脉滴注	jing mai di zhu	46000
+皮下注射	pi xia zhu she	44000
+肌肉注射	ji rou zhu she	44000
+雾化吸入	wu hua xi ru	46000
+血液透析	xue ye tou xi	44000
+心脏起搏器	xin zang qi bo qi	44000
+血管支架	xue guan zhi jia	44000
+介入治疗	jie ru zhi liao	44000
+靶向治疗	ba xiang zhi liao	46000
+免疫治疗	mian yi zhi liao	46000
+放射治疗	fang she zhi liao	44000
+化学治疗	hua xue zhi liao	44000
+无菌操作	wu jun cao zuo	44000
+生命体征	sheng ming ti zheng	46000
+对乙酰氨基酚	dui yi xian an ji fen	46000
+阿司匹林	a si pi lin	46000
+氯吡格雷	lv bi ge lei	44000
+阿托伐他汀	a tuo fa ta ting	44000
+二甲双胍	er jia shuang gua	46000
+氨氯地平	an lv di ping	44000
+缬沙坦	xie sha tan	44000
+美托洛尔	mei tuo luo er	44000
+奥美拉唑	ao mei la zuo	46000
+左氧氟沙星	zuo yang fu sha xing	46000
+阿奇霉素	a qi mei su	46000
+头孢呋辛	tou bao fu xin	44000
+甲硝唑	jia xiao zuo	44000
+奥司他韦	ao si ta wei	46000
+氯雷他定	lv lei ta ding	46000
+西替利嗪	xi ti li qin	44000
+孟鲁司特	meng lu si te	44000
+地塞米松	di sai mi song	44000
+华法林	hua fa lin	44000
+利伐沙班	li fa sha ban	44000
+不良反应	bu liang fan ying	46000
+禁忌症	jin ji zheng	46000
+适应症	shi ying zheng	46000
+药物相互作用	yao wu xiang hu zuo yong	44000
+生物利用度	sheng wu li yong du	42000

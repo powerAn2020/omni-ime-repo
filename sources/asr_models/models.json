@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "org.omniime.asr.sensevoice-small-int8",
+      "name": "SenseVoice Small 多语种离线 (int8)",
+      "version": "2025.09.09",
+      "author": "k2-fsa / FunAudioLLM (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "summary": "FunAudioLLM SenseVoice Small int8 量化离线模型，支持中/英/日/韩/粤五语种高精度识别，内置标点符号恢复与逆文本正则化（ITN），含 Silero VAD 语音端点检测。",
+      "usage_guide": "推荐桌面端及中高端 Android 设备使用。包含 model.int8.onnx、tokens.txt 与 silero_vad.onnx，启用 VAD 分段离线识别，开箱自带标点与数字/日期规整。",
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "sense-voice",
+        "offline",
+        "multilingual",
+        "int8",
+        "vad"
+      ],
+      "changelog": "Initial SenseVoice Small (2025-09-09) int8 package with bundled Silero VAD.",
+      "upstream_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2025-09-09.tar.bz2",
+      "vad_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+      "file_mappings": [
+        {
+          "target": "model.int8.onnx",
+          "patterns": [
+            "model.int8.onnx",
+            "*model*.int8.onnx"
+          ]
+        },
+        {
+          "target": "tokens.txt",
+          "patterns": [
+            "tokens.txt",
+            "*tokens*.txt"
+          ]
+        }
+      ],
+      "vad_target": "silero_vad.onnx",
+      "compatibility": {
+        "min_app_version": "0.1.0",
+        "max_app_version": null,
+        "plugin_abi_version": null,
+        "platforms": [
+          "linux",
+          "windows",
+          "android"
+        ],
+        "arch": [
+          "x86_64",
+          "aarch64"
+        ],
+        "min_ram_mb": 380
+      },
+      "meta": {
+        "engine": "sherpa_onnx",
+        "model_family": "sense_voice",
+        "decoding_mode": "vad_chunked_offline",
+        "languages": [
+          "zh",
+          "en",
+          "ja",
+          "ko",
+          "yue"
+        ],
+        "sample_rate": 16000,
+        "quantization": "int8",
+        "supports_hotwords": false,
+        "has_builtin_punctuation": true,
+        "has_builtin_itn": true,
+        "estimated_peak_ram_mb": 380,
+        "recommended_tier": [
+          "desktop",
+          "android_flagship",
+          "android_mid"
+        ],
+        "resumable": true,
+        "files": {
+          "model": "model.int8.onnx",
+          "tokens": "tokens.txt",
+          "vad": "silero_vad.onnx"
+        }
+      }
+    },
+    {
+      "id": "org.omniime.asr.zipformer-zh-en-streaming-int8",
+      "name": "Streaming Zipformer 中英流式 (int8)",
+      "version": "2023.02.20",
+      "author": "k2-fsa / Sherpa-ONNX (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "summary": "Sherpa-ONNX 中英双语流式 Zipformer Transducer 模型（移动端优化版），支持实时逐字上屏与热词增强（Hotwords），低内存占用，含 Silero VAD。",
+      "usage_guide": "适合需要实时流式上屏与低内存占用的 Android 机型及桌面端。支持热词权重增强专有名词识别；不含内置标点，可在语音设置中配合自动标点使用。",
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "zipformer",
+        "streaming",
+        "zh-en",
+        "hotwords",
+        "int8",
+        "vad"
+      ],
+      "changelog": "Initial Streaming Zipformer bilingual zh-en (2023-02-20 mobile) int8 package with bundled Silero VAD.",
+      "upstream_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20-mobile.tar.bz2",
+      "vad_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+      "file_mappings": [
+        {
+          "target": "encoder.int8.onnx",
+          "patterns": [
+            "*encoder*.int8.onnx",
+            "*encoder*.onnx"
+          ]
+        },
+        {
+          "target": "decoder.onnx",
+          "patterns": [
+            "*decoder*.int8.onnx",
+            "*decoder*.onnx"
+          ]
+        },
+        {
+          "target": "joiner.int8.onnx",
+          "patterns": [
+            "*joiner*.int8.onnx",
+            "*joiner*.onnx"
+          ]
+        },
+        {
+          "target": "tokens.txt",
+          "patterns": [
+            "tokens.txt",
+            "*tokens*.txt"
+          ]
+        }
+      ],
+      "vad_target": "silero_vad.onnx",
+      "compatibility": {
+        "min_app_version": "0.1.0",
+        "max_app_version": null,
+        "plugin_abi_version": null,
+        "platforms": [
+          "linux",
+          "windows",
+          "android"
+        ],
+        "arch": [
+          "x86_64",
+          "aarch64"
+        ],
+        "min_ram_mb": 190
+      },
+      "meta": {
+        "engine": "sherpa_onnx",
+        "model_family": "zipformer",
+        "decoding_mode": "true_streaming",
+        "languages": [
+          "zh",
+          "en"
+        ],
+        "sample_rate": 16000,
+        "quantization": "int8",
+        "supports_hotwords": true,
+        "has_builtin_punctuation": false,
+        "has_builtin_itn": false,
+        "estimated_peak_ram_mb": 190,
+        "recommended_tier": [
+          "android_low",
+          "android_mid",
+          "desktop"
+        ],
+        "resumable": true,
+        "files": {
+          "encoder": "encoder.int8.onnx",
+          "decoder": "decoder.onnx",
+          "joiner": "joiner.int8.onnx",
+          "tokens": "tokens.txt",
+          "vad": "silero_vad.onnx"
+        }
+      }
+    },
+    {
+      "id": "org.omniime.asr.paraformer-zh-small-int8",
+      "name": "Paraformer-zh Small 中文轻量 (int8)",
+      "version": "2024.03.09",
+      "author": "k2-fsa / FunASR (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "summary": "阿里达摩院 Paraformer-zh Small int8 量化轻量中文模型，体积小巧、中文识别准确率高，配合 Silero VAD 实现低延迟分段离线听写。",
+      "usage_guide": "专注中文语音输入场景，安装包体积最小（约 75 MB），适合中端 Android 设备与桌面端日常使用。",
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "paraformer",
+        "offline",
+        "zh",
+        "lightweight",
+        "int8",
+        "vad"
+      ],
+      "changelog": "Initial Paraformer-zh Small (2024-03-09) int8 package with bundled Silero VAD.",
+      "upstream_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-paraformer-zh-small-2024-03-09.tar.bz2",
+      "vad_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+      "file_mappings": [
+        {
+          "target": "model.int8.onnx",
+          "patterns": [
+            "model.int8.onnx",
+            "*model*.int8.onnx"
+          ]
+        },
+        {
+          "target": "tokens.txt",
+          "patterns": [
+            "tokens.txt",
+            "*tokens*.txt"
+          ]
+        }
+      ],
+      "vad_target": "silero_vad.onnx",
+      "compatibility": {
+        "min_app_version": "0.1.0",
+        "max_app_version": null,
+        "plugin_abi_version": null,
+        "platforms": [
+          "linux",
+          "windows",
+          "android"
+        ],
+        "arch": [
+          "x86_64",
+          "aarch64"
+        ],
+        "min_ram_mb": 220
+      },
+      "meta": {
+        "engine": "sherpa_onnx",
+        "model_family": "paraformer",
+        "decoding_mode": "vad_chunked_offline",
+        "languages": [
+          "zh"
+        ],
+        "sample_rate": 16000,
+        "quantization": "int8",
+        "supports_hotwords": false,
+        "has_builtin_punctuation": false,
+        "has_builtin_itn": false,
+        "estimated_peak_ram_mb": 220,
+        "recommended_tier": [
+          "android_mid",
+          "desktop"
+        ],
+        "resumable": true,
+        "files": {
+          "model": "model.int8.onnx",
+          "tokens": "tokens.txt",
+          "vad": "silero_vad.onnx"
+        }
+      }
+    }
+  ]
+}

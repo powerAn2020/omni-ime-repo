@@ -1,0 +1,22 @@
+[package]
+id = "org.omniime.unit-converter"
+name = "单位与颜色换算"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/unit_converter.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "长度、质量、温度、存储容量与 CSS 颜色格式实时互转"
+usage_guide = "示例：`/u 100km to mi`、`/u 72F`、`/u 16GiB to GB`、`/u #ff6600`、`/u rgb(255, 102, 0)`、`/u hsl(24, 100%, 50%)`；也可在剪贴板面板对单条数值或颜色触发换算。"
+
+[hooks]
+candidate_provider = { prefixes = ["/u", "/unit"], priority = 90, timeout_ms = 10, async_mode = false }
+clipboard_action = { action_id = "convert", label = "单位 / 颜色换算", timeout_ms = 10 }
+
+[permissions]
+clipboard_read = true
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

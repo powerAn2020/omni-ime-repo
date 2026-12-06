@@ -1,0 +1,1485 @@
+{
+  "schema_version": 1,
+  "pack_id": "org.omniime.emoji.tech-math-symbols",
+  "kind": "emoji",
+  "categories": [
+    {
+      "id": "math_logic",
+      "label": "数学逻辑",
+      "icon": "∑"
+    },
+    {
+      "id": "arrows",
+      "label": "箭头流向",
+      "icon": "→"
+    },
+    {
+      "id": "greek",
+      "label": "希腊字母",
+      "icon": "λ"
+    },
+    {
+      "id": "currency",
+      "label": "货币单位",
+      "icon": "¥"
+    },
+    {
+      "id": "keycaps",
+      "label": "快捷键按键标识",
+      "icon": "⌘"
+    }
+  ],
+  "entries": [
+    {
+      "symbol": "≠",
+      "category": "math_logic",
+      "label": "不等于",
+      "keywords": [
+        "不等于",
+        "不等",
+        "budengyu"
+      ],
+      "aliases": [
+        "neq",
+        "not_equal",
+        "budengyu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "≈",
+      "category": "math_logic",
+      "label": "约等于",
+      "keywords": [
+        "约等于",
+        "近似",
+        "yuedengyu",
+        "jinsi"
+      ],
+      "aliases": [
+        "approx",
+        "yuedengyu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "≡",
+      "category": "math_logic",
+      "label": "恒等于",
+      "keywords": [
+        "恒等于",
+        "等价",
+        "hengdengyu"
+      ],
+      "aliases": [
+        "equiv",
+        "identical"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "≤",
+      "category": "math_logic",
+      "label": "小于等于",
+      "keywords": [
+        "小于等于",
+        "xiaoyudengyu"
+      ],
+      "aliases": [
+        "le",
+        "leq"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "≥",
+      "category": "math_logic",
+      "label": "大于等于",
+      "keywords": [
+        "大于等于",
+        "dayudengyu"
+      ],
+      "aliases": [
+        "ge",
+        "geq"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "±",
+      "category": "math_logic",
+      "label": "正负号",
+      "keywords": [
+        "正负",
+        "误差",
+        "zhengfu"
+      ],
+      "aliases": [
+        "pm",
+        "plus_minus"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "×",
+      "category": "math_logic",
+      "label": "乘号",
+      "keywords": [
+        "乘",
+        "乘号",
+        "cheng"
+      ],
+      "aliases": [
+        "times",
+        "mul"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "÷",
+      "category": "math_logic",
+      "label": "除号",
+      "keywords": [
+        "除",
+        "除号",
+        "chu"
+      ],
+      "aliases": [
+        "div",
+        "divide"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∑",
+      "category": "math_logic",
+      "label": "求和",
+      "keywords": [
+        "求和",
+        "西格玛",
+        "qiuhe",
+        "sigma"
+      ],
+      "aliases": [
+        "sum",
+        "sigma"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∏",
+      "category": "math_logic",
+      "label": "连乘",
+      "keywords": [
+        "连乘",
+        "积",
+        "liancheng"
+      ],
+      "aliases": [
+        "prod",
+        "product"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∫",
+      "category": "math_logic",
+      "label": "积分",
+      "keywords": [
+        "积分",
+        "微积分",
+        "jifen"
+      ],
+      "aliases": [
+        "integral",
+        "int"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∂",
+      "category": "math_logic",
+      "label": "偏导数",
+      "keywords": [
+        "偏导",
+        "偏微分",
+        "piandao"
+      ],
+      "aliases": [
+        "partial",
+        "del"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∇",
+      "category": "math_logic",
+      "label": "梯度算子",
+      "keywords": [
+        "梯度",
+        "倒三角",
+        "nabla",
+        "tidu"
+      ],
+      "aliases": [
+        "nabla",
+        "grad"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "√",
+      "category": "math_logic",
+      "label": "根号",
+      "keywords": [
+        "根号",
+        "平方根",
+        "genhao"
+      ],
+      "aliases": [
+        "sqrt",
+        "root"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∞",
+      "category": "math_logic",
+      "label": "无穷大",
+      "keywords": [
+        "无穷",
+        "无限",
+        "wuqiong"
+      ],
+      "aliases": [
+        "inf",
+        "infinity"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∈",
+      "category": "math_logic",
+      "label": "属于",
+      "keywords": [
+        "属于",
+        "集合",
+        "shuyu"
+      ],
+      "aliases": [
+        "in",
+        "element_of"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∉",
+      "category": "math_logic",
+      "label": "不属于",
+      "keywords": [
+        "不属于",
+        "bushuyu"
+      ],
+      "aliases": [
+        "notin",
+        "not_in"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⊂",
+      "category": "math_logic",
+      "label": "真子集",
+      "keywords": [
+        "子集",
+        "包含于",
+        "ziji"
+      ],
+      "aliases": [
+        "subset"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∪",
+      "category": "math_logic",
+      "label": "并集",
+      "keywords": [
+        "并集",
+        "bingji"
+      ],
+      "aliases": [
+        "cup",
+        "union"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∩",
+      "category": "math_logic",
+      "label": "交集",
+      "keywords": [
+        "交集",
+        "jiaoji"
+      ],
+      "aliases": [
+        "cap",
+        "intersect"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∅",
+      "category": "math_logic",
+      "label": "空集",
+      "keywords": [
+        "空集",
+        "kongji"
+      ],
+      "aliases": [
+        "empty",
+        "emptyset"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∀",
+      "category": "math_logic",
+      "label": "任意全称",
+      "keywords": [
+        "任意",
+        "全称量词",
+        "renyi"
+      ],
+      "aliases": [
+        "forall"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∃",
+      "category": "math_logic",
+      "label": "存在量词",
+      "keywords": [
+        "存在",
+        "cunzai"
+      ],
+      "aliases": [
+        "exists"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∴",
+      "category": "math_logic",
+      "label": "所以",
+      "keywords": [
+        "所以",
+        "因此",
+        "suoyi"
+      ],
+      "aliases": [
+        "therefore"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∵",
+      "category": "math_logic",
+      "label": "因为",
+      "keywords": [
+        "因为",
+        "yinwei"
+      ],
+      "aliases": [
+        "because"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∧",
+      "category": "math_logic",
+      "label": "逻辑与",
+      "keywords": [
+        "逻辑与",
+        "合取",
+        "and",
+        "luojiyu"
+      ],
+      "aliases": [
+        "land",
+        "and"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "∨",
+      "category": "math_logic",
+      "label": "逻辑或",
+      "keywords": [
+        "逻辑或",
+        "析取",
+        "or",
+        "luojihuo"
+      ],
+      "aliases": [
+        "lor",
+        "or"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "¬",
+      "category": "math_logic",
+      "label": "逻辑非",
+      "keywords": [
+        "逻辑非",
+        "否定",
+        "not",
+        "luojifei"
+      ],
+      "aliases": [
+        "lnot",
+        "not"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "→",
+      "category": "arrows",
+      "label": "向右箭头",
+      "keywords": [
+        "右箭头",
+        "指向",
+        "推导",
+        "youjiantou",
+        "tuidao"
+      ],
+      "aliases": [
+        "right",
+        "arrow",
+        "to"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "←",
+      "category": "arrows",
+      "label": "向左箭头",
+      "keywords": [
+        "左箭头",
+        "返回",
+        "zuojiantou",
+        "fanhui"
+      ],
+      "aliases": [
+        "left",
+        "back"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↑",
+      "category": "arrows",
+      "label": "向上箭头",
+      "keywords": [
+        "上箭头",
+        "上升",
+        "shangjiantou"
+      ],
+      "aliases": [
+        "up"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↓",
+      "category": "arrows",
+      "label": "向下箭头",
+      "keywords": [
+        "下箭头",
+        "下降",
+        "xiajiantou"
+      ],
+      "aliases": [
+        "down"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↔",
+      "category": "arrows",
+      "label": "双向箭头",
+      "keywords": [
+        "双向",
+        "等价",
+        "shuangxiang"
+      ],
+      "aliases": [
+        "leftright",
+        "bidi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇒",
+      "category": "arrows",
+      "label": "蕴含双线右箭头",
+      "keywords": [
+        "蕴含",
+        "推出",
+        "yunhan",
+        "tuichu"
+      ],
+      "aliases": [
+        "implies",
+        "Rightarrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇐",
+      "category": "arrows",
+      "label": "双线左箭头",
+      "keywords": [
+        "双线左",
+        "被推出",
+        "zuojiantou"
+      ],
+      "aliases": [
+        "Leftarrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇔",
+      "category": "arrows",
+      "label": "当且仅当",
+      "keywords": [
+        "当且仅当",
+        "充要条件",
+        "等价",
+        "iff"
+      ],
+      "aliases": [
+        "iff",
+        "Leftrightarrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↦",
+      "category": "arrows",
+      "label": "映射箭头",
+      "keywords": [
+        "映射",
+        "函数映射",
+        "yingshe"
+      ],
+      "aliases": [
+        "mapsto"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↗",
+      "category": "arrows",
+      "label": "右上箭头",
+      "keywords": [
+        "右上",
+        "外部链接",
+        "增长",
+        "youshang"
+      ],
+      "aliases": [
+        "nearrow",
+        "external"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↘",
+      "category": "arrows",
+      "label": "右下箭头",
+      "keywords": [
+        "右下",
+        "下降",
+        "youxia"
+      ],
+      "aliases": [
+        "searrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↙",
+      "category": "arrows",
+      "label": "左下箭头",
+      "keywords": [
+        "左下",
+        "zuoxia"
+      ],
+      "aliases": [
+        "swarrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↖",
+      "category": "arrows",
+      "label": "左上箭头",
+      "keywords": [
+        "左上",
+        "zuoshang"
+      ],
+      "aliases": [
+        "nwarrow"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↩",
+      "category": "arrows",
+      "label": "回车换行",
+      "keywords": [
+        "回车",
+        "返回",
+        "huiche",
+        "fanhui"
+      ],
+      "aliases": [
+        "return",
+        "enter"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↪",
+      "category": "arrows",
+      "label": "转发缩进",
+      "keywords": [
+        "转发",
+        "跳出",
+        "zhuanfa"
+      ],
+      "aliases": [
+        "hookright"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↻",
+      "category": "arrows",
+      "label": "顺时针刷新",
+      "keywords": [
+        "刷新",
+        "重试",
+        "循环",
+        "shuaxin"
+      ],
+      "aliases": [
+        "refresh",
+        "reload"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "↺",
+      "category": "arrows",
+      "label": "逆时针撤销",
+      "keywords": [
+        "撤销",
+        "回退",
+        "chexiao",
+        "huitui"
+      ],
+      "aliases": [
+        "undo",
+        "revert"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇄",
+      "category": "arrows",
+      "label": "交换对调",
+      "keywords": [
+        "交换",
+        "同步",
+        "jiaohuan",
+        "tongbu"
+      ],
+      "aliases": [
+        "swap",
+        "sync"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "α",
+      "category": "greek",
+      "label": "Alpha 阿尔法",
+      "keywords": [
+        "阿尔法",
+        "alpha",
+        "aef"
+      ],
+      "aliases": [
+        "alpha"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "β",
+      "category": "greek",
+      "label": "Beta 贝塔",
+      "keywords": [
+        "贝塔",
+        "beta",
+        "beita"
+      ],
+      "aliases": [
+        "beta"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "γ",
+      "category": "greek",
+      "label": "Gamma 伽马",
+      "keywords": [
+        "伽马",
+        "gamma",
+        "gama"
+      ],
+      "aliases": [
+        "gamma"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "δ",
+      "category": "greek",
+      "label": "Delta 德尔塔",
+      "keywords": [
+        "德尔塔",
+        "delta",
+        "deerta"
+      ],
+      "aliases": [
+        "delta"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Δ",
+      "category": "greek",
+      "label": "大写 Delta 增量",
+      "keywords": [
+        "增量",
+        "变化量",
+        "delta",
+        "zengliang"
+      ],
+      "aliases": [
+        "Delta",
+        "diff"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ε",
+      "category": "greek",
+      "label": "Epsilon 极小量",
+      "keywords": [
+        "极小量",
+        "epsilon",
+        "jixiaoliang"
+      ],
+      "aliases": [
+        "epsilon",
+        "eps"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ζ",
+      "category": "greek",
+      "label": "Zeta 泽塔",
+      "keywords": [
+        "泽塔",
+        "zeta"
+      ],
+      "aliases": [
+        "zeta"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "η",
+      "category": "greek",
+      "label": "Eta 效率",
+      "keywords": [
+        "效率",
+        "eta",
+        "xiaolv"
+      ],
+      "aliases": [
+        "eta"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "θ",
+      "category": "greek",
+      "label": "Theta 西塔角度",
+      "keywords": [
+        "角度",
+        "西塔",
+        "theta",
+        "jiaodu"
+      ],
+      "aliases": [
+        "theta"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "λ",
+      "category": "greek",
+      "label": "Lambda 匿名函数",
+      "keywords": [
+        "拉姆达",
+        "波长",
+        "lambda",
+        "lamuda"
+      ],
+      "aliases": [
+        "lambda"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "μ",
+      "category": "greek",
+      "label": "Mu 微/均值",
+      "keywords": [
+        "微",
+        "微米",
+        "均值",
+        "mu",
+        "wei"
+      ],
+      "aliases": [
+        "mu",
+        "micro"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ν",
+      "category": "greek",
+      "label": "Nu 频率",
+      "keywords": [
+        "频率",
+        "nu",
+        "pinlv"
+      ],
+      "aliases": [
+        "nu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ξ",
+      "category": "greek",
+      "label": "Xi 克西",
+      "keywords": [
+        "克西",
+        "xi"
+      ],
+      "aliases": [
+        "xi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "π",
+      "category": "greek",
+      "label": "Pi 圆周率",
+      "keywords": [
+        "圆周率",
+        "派",
+        "pi",
+        "yuanzhoulv"
+      ],
+      "aliases": [
+        "pi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ρ",
+      "category": "greek",
+      "label": "Rho 密度/相关系数",
+      "keywords": [
+        "密度",
+        "rho",
+        "midu"
+      ],
+      "aliases": [
+        "rho"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "σ",
+      "category": "greek",
+      "label": "Sigma 标准差",
+      "keywords": [
+        "标准差",
+        "sigma",
+        "biaozhuncha"
+      ],
+      "aliases": [
+        "sigma"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Σ",
+      "category": "greek",
+      "label": "大写 Sigma",
+      "keywords": [
+        "西格玛",
+        "求和",
+        "Sigma",
+        "xigema"
+      ],
+      "aliases": [
+        "Sigma"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "τ",
+      "category": "greek",
+      "label": "Tau 时间常数",
+      "keywords": [
+        "时间常数",
+        "tau"
+      ],
+      "aliases": [
+        "tau"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "φ",
+      "category": "greek",
+      "label": "Phi 黄金比例",
+      "keywords": [
+        "黄金比例",
+        "phi",
+        "fei"
+      ],
+      "aliases": [
+        "phi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "χ",
+      "category": "greek",
+      "label": "Chi 卡方",
+      "keywords": [
+        "卡方",
+        "chi",
+        "kafang"
+      ],
+      "aliases": [
+        "chi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ψ",
+      "category": "greek",
+      "label": "Psi 波函数",
+      "keywords": [
+        "波函数",
+        "psi"
+      ],
+      "aliases": [
+        "psi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ω",
+      "category": "greek",
+      "label": "Omega 角速度",
+      "keywords": [
+        "欧米茄",
+        "角速度",
+        "omega"
+      ],
+      "aliases": [
+        "omega"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Ω",
+      "category": "greek",
+      "label": "大写 Omega 欧姆",
+      "keywords": [
+        "欧姆",
+        "电阻",
+        "复杂度",
+        "oumu",
+        "Omega"
+      ],
+      "aliases": [
+        "Omega",
+        "ohm"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Γ",
+      "category": "greek",
+      "label": "大写 Gamma 伽马函数",
+      "keywords": [
+        "伽马函数",
+        "Gamma"
+      ],
+      "aliases": [
+        "Gamma"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "¥",
+      "category": "currency",
+      "label": "人民币/日元",
+      "keywords": [
+        "人民币",
+        "日元",
+        "元",
+        "renminbi",
+        "yuan"
+      ],
+      "aliases": [
+        "cny",
+        "rmb",
+        "jpy"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "$",
+      "category": "currency",
+      "label": "美元",
+      "keywords": [
+        "美元",
+        "美金",
+        "meiyuan",
+        "meijin"
+      ],
+      "aliases": [
+        "usd",
+        "dollar"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "€",
+      "category": "currency",
+      "label": "欧元",
+      "keywords": [
+        "欧元",
+        "ouyuan"
+      ],
+      "aliases": [
+        "eur",
+        "euro"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "£",
+      "category": "currency",
+      "label": "英镑",
+      "keywords": [
+        "英镑",
+        "yingbang"
+      ],
+      "aliases": [
+        "gbp",
+        "pound"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "₩",
+      "category": "currency",
+      "label": "韩元",
+      "keywords": [
+        "韩元",
+        "hanyuan"
+      ],
+      "aliases": [
+        "krw",
+        "won"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "₹",
+      "category": "currency",
+      "label": "印度卢比",
+      "keywords": [
+        "卢比",
+        "lubi"
+      ],
+      "aliases": [
+        "inr",
+        "rupee"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "₽",
+      "category": "currency",
+      "label": "俄罗斯卢布",
+      "keywords": [
+        "卢布",
+        "lubu"
+      ],
+      "aliases": [
+        "rub",
+        "ruble"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "₿",
+      "category": "currency",
+      "label": "比特币",
+      "keywords": [
+        "比特币",
+        "btc",
+        "bitebi"
+      ],
+      "aliases": [
+        "btc",
+        "bitcoin"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "℃",
+      "category": "currency",
+      "label": "摄氏度",
+      "keywords": [
+        "摄氏度",
+        "温度",
+        "sheshidu",
+        "wendu"
+      ],
+      "aliases": [
+        "celsius",
+        "degc"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "℉",
+      "category": "currency",
+      "label": "华氏度",
+      "keywords": [
+        "华氏度",
+        "huashidu"
+      ],
+      "aliases": [
+        "fahrenheit",
+        "degf"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "°",
+      "category": "currency",
+      "label": "角度/度",
+      "keywords": [
+        "度",
+        "角度",
+        "du",
+        "jiaodu"
+      ],
+      "aliases": [
+        "degree",
+        "deg"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "‰",
+      "category": "currency",
+      "label": "千分号",
+      "keywords": [
+        "千分比",
+        "千分号",
+        "qianfenhao"
+      ],
+      "aliases": [
+        "permille"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "µ",
+      "category": "currency",
+      "label": "微单位",
+      "keywords": [
+        "微",
+        "微秒",
+        "微米",
+        "wei"
+      ],
+      "aliases": [
+        "micro"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "№",
+      "category": "currency",
+      "label": "编号 No.",
+      "keywords": [
+        "编号",
+        "序号",
+        "bianhao",
+        "xuhao"
+      ],
+      "aliases": [
+        "numero",
+        "no"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌘",
+      "category": "keycaps",
+      "label": "Command 键",
+      "keywords": [
+        "command",
+        "cmd",
+        "苹果键",
+        "命令键"
+      ],
+      "aliases": [
+        "cmd",
+        "command"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌥",
+      "category": "keycaps",
+      "label": "Option / Alt 键",
+      "keywords": [
+        "option",
+        "alt",
+        "opt"
+      ],
+      "aliases": [
+        "opt",
+        "option",
+        "alt"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇧",
+      "category": "keycaps",
+      "label": "Shift 键",
+      "keywords": [
+        "shift",
+        "上档",
+        "shangdang"
+      ],
+      "aliases": [
+        "shift"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌃",
+      "category": "keycaps",
+      "label": "Control 键",
+      "keywords": [
+        "ctrl",
+        "control",
+        "控制键"
+      ],
+      "aliases": [
+        "ctrl",
+        "control"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⎋",
+      "category": "keycaps",
+      "label": "Esc 退出键",
+      "keywords": [
+        "esc",
+        "escape",
+        "退出"
+      ],
+      "aliases": [
+        "esc",
+        "escape"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇥",
+      "category": "keycaps",
+      "label": "Tab 制表键",
+      "keywords": [
+        "tab",
+        "缩进",
+        "制表"
+      ],
+      "aliases": [
+        "tab"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌫",
+      "category": "keycaps",
+      "label": "Backspace 退格键",
+      "keywords": [
+        "backspace",
+        "退格",
+        "删除",
+        "tuige"
+      ],
+      "aliases": [
+        "backspace",
+        "del"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌦",
+      "category": "keycaps",
+      "label": "Delete 前向删除",
+      "keywords": [
+        "delete",
+        "del",
+        "删除"
+      ],
+      "aliases": [
+        "delete",
+        "fwd_del"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⏎",
+      "category": "keycaps",
+      "label": "Enter / Return 回车",
+      "keywords": [
+        "enter",
+        "return",
+        "回车",
+        "huiche"
+      ],
+      "aliases": [
+        "enter",
+        "return"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⇪",
+      "category": "keycaps",
+      "label": "Caps Lock 大写锁定",
+      "keywords": [
+        "caps",
+        "大写锁定",
+        "daxie"
+      ],
+      "aliases": [
+        "capslock",
+        "caps"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "␣",
+      "category": "keycaps",
+      "label": "Space 空格标识",
+      "keywords": [
+        "space",
+        "空格",
+        "kongge"
+      ],
+      "aliases": [
+        "space"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "⌘K",
+      "category": "keycaps",
+      "label": "命令面板快捷键",
+      "keywords": [
+        "命令面板",
+        "快捷键",
+        "cmdk"
+      ],
+      "aliases": [
+        "cmd_k",
+        "palette"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Ctrl+C",
+      "category": "keycaps",
+      "label": "复制 / 中断",
+      "keywords": [
+        "复制",
+        "中断",
+        "ctrlc",
+        "fuzhi"
+      ],
+      "aliases": [
+        "ctrl_c",
+        "copy"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Ctrl+V",
+      "category": "keycaps",
+      "label": "粘贴",
+      "keywords": [
+        "粘贴",
+        "zhantie",
+        "ctrlv"
+      ],
+      "aliases": [
+        "ctrl_v",
+        "paste"
+      ],
+      "sticker_asset": null
+    }
+  ]
+}

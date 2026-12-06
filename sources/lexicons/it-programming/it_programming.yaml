@@ -1,0 +1,176 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# OmniIME L1 Domain Extension Pack: IT & Programming
+---
+name: it_programming
+version: "1.0.0"
+sort: by_weight
+...
+微服务	wei fu wu	50000
+负载均衡	fu zai jun heng	50000
+容器编排	rong qi bian pai	50000
+反序列化	fan xu lie hua	50000
+序列化	xu lie hua	50000
+中间件	zhong jian jian	50000
+消息队列	xiao xi dui lie	50000
+分布式	fen bu shi	50000
+高并发	gao bing fa	50000
+熔断降级	rong duan jiang ji	50000
+内存泄漏	nei cun xie lou	50000
+线程池	xian cheng chi	50000
+异步编程	yi bu bian cheng	50000
+协程调度	xie cheng diao du	50000
+编译器	bian yi qi	50000
+语法树	yu fa shu	50000
+正则表达式	zheng ze biao da shi	50000
+哈希表	ha xi biao	50000
+二叉树	er cha shu	50000
+红黑树	hong hei shu	50000
+区块链	qu kuai lian	50000
+微服务架构	wei fu wu jia gou	48000
+容器镜像	rong qi jing xiang	48000
+单元测试	dan yuan ce shi	48000
+持续集成	chi xu ji cheng	48000
+代码审查	dai ma shen cha	48000
+环境变量	huan jing bian liang	48000
+回调函数	hui diao han shu	48000
+面向对象	mian xiang dui xiang	48000
+依赖注入	yi lai zhu ru	48000
+人工智能	ren gong zhi neng	48000
+机器学习	ji qi xue xi	48000
+深度学习	shen du xue xi	48000
+大语言模型	da yu yan mo xing	48000
+神经网络	shen jing wang luo	46000
+注意力机制	zhu yi li ji zhi	46000
+向量数据库	xiang liang shu ju ku	46000
+提示词工程	ti shi ci gong cheng	46000
+检索增强生成	jian suo zeng qiang sheng cheng	46000
+模型微调	mo xing wei tiao	46000
+强化学习	qiang hua xue xi	46000
+反向传播	fan xiang chuan bo	44000
+梯度下降	ti du xia jiang	44000
+词嵌入	ci qian ru	44000
+推理加速	tui li jia su	44000
+模型量化	mo xing liang hua	44000
+知识蒸馏	zhi shi zheng liu	44000
+多模态	duo mo tai	44000
+智能体	zhi neng ti	44000
+上下文窗口	shang xia wen chuang kou	44000
+幻觉抑制	huan jue yi zhi	42000
+预训练模型	yu xun lian mo xing	42000
+张量计算	zhang liang ji suan	42000
+算子融合	suan zi rong he	42000
+云原生	yun yuan sheng	48000
+容器化	rong qi hua	46000
+服务网格	fu wu wang ge	46000
+反向代理	fan xiang dai li	46000
+网关路由	wang guan lu you	44000
+弹性伸缩	tan xing shen suo	44000
+蓝绿部署	lan lv bu shu	44000
+金丝雀发布	jin si que fa bu	44000
+灰度发布	hui du fa bu	44000
+链路追踪	lian lu zhui zong	44000
+日志聚合	ri zhi ju he	44000
+监控告警	jian kong gao jing	44000
+守护进程	shou hu jin cheng	46000
+内核态	nei he tai	46000
+用户态	yong hu tai	46000
+虚拟内存	xu ni nei cun	46000
+文件描述符	wen jian miao shu fu	44000
+进程间通信	jin cheng jian tong xin	44000
+信号量	xin hao liang	44000
+互斥锁	hu chi suo	46000
+读写锁	du xie suo	46000
+自旋锁	zi xuan suo	44000
+死锁检测	si suo jian ce	44000
+系统调用	xi tong diao yong	46000
+挂载点	gua zai dian	44000
+权限控制	quan xian kong zhi	44000
+防火墙	fang huo qiang	46000
+共享内存	gong xiang nei cun	44000
+内存映射	nei cun ying she	44000
+零拷贝	ling kao bei	46000
+所有权	suo you quan	46000
+借用检查	jie yong jian cha	46000
+生命周期	sheng ming zhou qi	46000
+智能指针	zhi neng zhi zhen	46000
+内存安全	nei cun an quan	46000
+类型推断	lei xing tui duan	44000
+泛型编程	fan xing bian cheng	44000
+特征约束	te zheng yue shu	42000
+模式匹配	mo shi pi pei	46000
+错误处理	cuo wu chu li	46000
+宏展开	hong zhan kai	42000
+并发安全	bing fa an quan	44000
+原子操作	yuan zi cao zuo	44000
+无锁队列	wu suo dui lie	44000
+环形缓冲区	huan xing huan chong qu	42000
+字节序	zi jie xu	44000
+位运算	wei yun suan	44000
+尾递归	wei di gui	42000
+闭包捕获	bi bao bu huo	42000
+虚函数表	xu han shu biao	42000
+动态分发	dong tai fen fa	42000
+静态分发	jing tai fen fa	42000
+运行时	yun xing shi	46000
+垃圾回收	la ji hui shou	46000
+引用计数	yin yong ji shu	44000
+抽象语法树	chou xiang yu fa shu	44000
+字节码	zi jie ma	44000
+即时编译	ji shi bian yi	44000
+版本控制	ban ben kong zhi	46000
+分支合并	fen zhi he bing	46000
+变基操作	bian ji cao zuo	42000
+冲突解决	chong tu jie jue	44000
+提交记录	ti jiao ji lu	44000
+拉取请求	la qu qing qiu	44000
+持续交付	chi xu jiao fu	46000
+持续部署	chi xu bu shu	46000
+自动化测试	zi dong hua ce shi	46000
+集成测试	ji cheng ce shi	46000
+回归测试	hui gui ce shi	44000
+压力测试	ya li ce shi	44000
+性能剖析	xing neng pou xi	44000
+静态分析	jing tai fen xi	44000
+依赖管理	yi lai guan li	44000
+包管理器	bao guan li qi	44000
+构建流水线	gou jian liu shui xian	44000
+工件仓库	gong jian cang ku	42000
+语义化版本	yu yi hua ban ben	44000
+代码重构	dai ma chong gou	44000
+设计模式	she ji mo shi	46000
+单例模式	dan li mo shi	44000
+工厂模式	gong chang mo shi	44000
+观察者模式	guan cha zhe mo shi	44000
+适配器模式	shi pei qi mo shi	42000
+状态机	zhuang tai ji	46000
+事务隔离	shi wu ge li	44000
+悲观锁	bei guan suo	44000
+乐观锁	le guan suo	44000
+索引优化	suo yin you hua	44000
+聚簇索引	ju cu suo yin	42000
+覆盖索引	fu gai suo yin	42000
+查询优化器	cha xun you hua qi	42000
+执行计划	zhi xing ji hua	44000
+分库分表	fen ku fen biao	46000
+读写分离	du xie fen li	46000
+主从复制	zhu cong fu zhi	44000
+共识算法	gong shi suan fa	44000
+幂等性	mi deng xing	46000
+最终一致性	zui zhong yi zhi xing	44000
+强一致性	qiang yi zhi xing	44000
+缓存穿透	huan cun chuan tou	44000
+缓存雪崩	huan cun xue beng	44000
+缓存击穿	huan cun ji chuan	44000
+连接池	lian jie chi	46000
+协议栈	xie yi zhan	44000
+拥塞控制	yong se kong zhi	44000
+滑动窗口	hua dong chuang kou	44000
+吞吐量	tun tu liang	46000
+数字签名	shu zi qian ming	46000
+非对称加密	fei dui chen jia mi	46000
+对称加密	dui chen jia mi	46000
+访问令牌	fang wen ling pai	44000
+跨域请求	kua yu qing qiu	44000
+端口转发	duan kou zhuan fa	44000

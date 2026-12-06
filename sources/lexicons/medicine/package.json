@@ -1,0 +1,36 @@
+{
+  "id": "org.omniime.dict.medicine",
+  "name": "临床医学与药学词库",
+  "version": "1.0.0",
+  "summary": "涵盖临床疾病症状、人体解剖生理、医学检验影像与常用处方药名的专业医学词库。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "lexicon",
+    "zh-CN",
+    "medicine"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "medicine",
+    "entry_file": "medicine.odict",
+    "word_count": 143,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

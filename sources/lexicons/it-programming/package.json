@@ -1,0 +1,36 @@
+{
+  "id": "org.omniime.dict.it-programming",
+  "name": "IT 与编程专业词库",
+  "version": "1.0.0",
+  "summary": "涵盖软件工程、人工智能、大模型、云原生、Rust、Linux、Git 与数据库等领域高频专业术语。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "lexicon",
+    "zh-CN",
+    "it-programming"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "it_programming",
+    "entry_file": "it_programming.odict",
+    "word_count": 167,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

@@ -9,6 +9,12 @@ on:
       - "scripts/**"
       - ".github/workflows/publish-repo.yml"
   workflow_dispatch:
+    inputs:
+      rebuild_asr:
+        description: "Force re-download, rebuild, re-sign, and re-upload ASR model archives"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -21,6 +27,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Verify required system tools
+        run: |
+          for cmd in tar bzip2 curl gh; do
+            command -v "$cmd" >/dev/null 2>&1 || { echo "Missing required tool: $cmd"; exit 1; }
+          done
+
       - name: Install Rust toolchain & wasm32-wasip2 target
         uses: dtolnay/rust-toolchain@stable
         with:
@@ -32,16 +44,22 @@ jobs:
           python-version: "3.12"
       - run: pip install cryptography
 
-      - name: Build & sign v1 repository artifacts
+      - name: Build, sign & publish v1 repository artifacts
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OMNIIME_REPO_SIGNING_KEY_B64: ${{ secrets.OMNIIME_REPO_SIGNING_KEY_B64 }}
-        run: python3 scripts/build_repo.py
+        run: |
+          extra_args=""
+          if [ "${{ inputs.rebuild_asr }}" = "true" ]; then
+            extra_args="--force-rebuild-asr"
+          fi
+          python3 scripts/build_repo.py --upload-asr-release ${extra_args}
 
       - name: Commit updated v1 artifacts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add v1
+          git add -A v1
           if git diff --cached --quiet; then
             echo "No changes to v1/ artifacts."
           else

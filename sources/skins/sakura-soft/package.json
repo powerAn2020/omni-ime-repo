@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.sakura-soft",
+  "resource_type": "skin",
+  "name": "落樱微粉 · 柔光",
+  "version": "1.0.0",
+  "summary": "浅樱花瓣粉与暖白奶油质感按键，温和清透，兼具优雅与清晰可读性。",
+  "usage_guide": "启用后日间呈柔光樱粉色调，夜间自动切换为温润暮樱深紫配色。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "skin",
+    "light",
+    "sakura",
+    "pink",
+    "pastel"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "skin_id": "org.omniime.skin.sakura-soft",
+    "default_mode": "light",
+    "supports_dark_mode": true
+  }
+}

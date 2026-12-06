@@ -1,0 +1,36 @@
+{
+  "id": "org.omniime.dict.finance",
+  "name": "金融财经与会计词库",
+  "version": "1.0.0",
+  "summary": "涵盖财务报表、会计准则、财税审计、资本市场投资与宏观金融的高频财经词库。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "lexicon",
+    "zh-CN",
+    "finance"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "finance",
+    "entry_file": "finance.odict",
+    "word_count": 135,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

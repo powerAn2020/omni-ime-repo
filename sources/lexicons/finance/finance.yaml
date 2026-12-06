@@ -1,0 +1,144 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# OmniIME L1 Domain Extension Pack: Finance & Economics
+---
+name: finance
+version: "1.0.0"
+sort: by_weight
+...
+市盈率	shi ying lv	50000
+资产负债表	zi chan fu zhai biao	50000
+现金流量表	xian jin liu liang biao	50000
+净资产收益率	jing zi chan shou yi lv	50000
+通货膨胀	tong huo peng zhang	50000
+货币政策	huo bi zheng ce	50000
+量化宽松	liang hua kuan song	50000
+对冲基金	dui chong ji jin	50000
+衍生品	yan sheng pin	50000
+可转债	ke zhuan zhai	50000
+做空机制	zuo kong ji zhi	50000
+风险敞口	feng xian chang kou	50000
+流动性	liu dong xing	50000
+收益率曲线	shou yi lv qu xian	50000
+套期保值	tao qi bao zhi	50000
+融资融券	rong zi rong quan	50000
+公募基金	gong mu ji jin	50000
+私募股权	si mu gu quan	50000
+市值管理	shi zhi guan li	48000
+股权激励	gu quan ji li	48000
+坏账准备	huai zhang zhun bei	48000
+贴现率	tie xian lv	50000
+存款准备金	cun kuan zhun bei jin	48000
+不良资产	bu liang zi chan	48000
+指数基金	zhi shu ji jin	48000
+利润表	li run biao	46000
+所有者权益	suo you zhe quan yi	46000
+营业收入	ying ye shou ru	46000
+营业成本	ying ye cheng ben	46000
+毛利率	mao li lv	46000
+净利率	jing li lv	46000
+净利润	jing li run	46000
+扣非净利润	kou fei jing li run	44000
+息税前利润	xi shui qian li run	44000
+摊销折旧	tan xiao zhe jiu	44000
+商誉减值	shang yu jian zhi	46000
+资产减值	zi chan jian zhi	44000
+应收账款	ying shou zhang kuan	46000
+应付账款	ying fu zhang kuan	46000
+预付账款	yu fu zhang kuan	44000
+预收账款	yu shou zhang kuan	44000
+存货周转率	cun huo zhou zhuan lv	44000
+资产负债率	zi chan fu zhai lv	46000
+流动比率	liu dong bi lv	44000
+速动比率	su dong bi lv	44000
+自由现金流	zi you xian jin liu	46000
+经营性现金流	jing ying xing xian jin liu	44000
+资本支出	zi ben zhi chu	46000
+营运资本	ying yun zi ben	44000
+权责发生制	quan ze fa sheng zhi	44000
+收付实现制	shou fu shi xian zhi	44000
+公允价值	gong yun jia zhi	46000
+账面价值	zhang mian jia zhi	46000
+递延所得税	di yan suo de shui	44000
+合并报表	he bing bao biao	46000
+增值税	zeng zhi shui	46000
+企业所得税	qi ye suo de shui	46000
+个人所得税	ge ren suo de shui	46000
+印花税	yin hua shui	46000
+进项税额	jin xiang shui e	44000
+销项税额	xiao xiang shui e	44000
+纳税申报	na shui shen bao	46000
+税务筹划	shui wu chou hua	44000
+汇算清缴	hui suan qing jiao	44000
+税收优惠	shui shou you hui	44000
+加计扣除	jia ji kou chu	44000
+内部控制	nei bu kong zhi	46000
+审计报告	shen ji bao gao	46000
+无保留意见	wu bao liu yi jian	44000
+实质性程序	shi zhi xing cheng xu	42000
+穿行测试	chuan xing ce shi	42000
+函证程序	han zheng cheng xu	42000
+审计底稿	shen ji di gao	44000
+反洗钱	fan xi qian	46000
+尽职调查	jin zhi diao cha	46000
+信息披露	xin xi pi lu	46000
+首次公开募股	shou ci gong kai mu gu	44000
+定向增发	ding xiang zeng fa	46000
+配股融资	pei gu rong zi	44000
+股票回购	gu piao hui gou	46000
+分红派息	fen hong pai xi	46000
+除权除息	chu quan chu xi	44000
+市净率	shi jing lv	46000
+市销率	shi xiao lv	44000
+股息率	gu xi lv	46000
+换手率	huan shou lv	46000
+成交量	cheng jiao liang	46000
+涨停板	zhang ting ban	46000
+跌停板	die ting ban	46000
+集合竞价	ji he jing jia	44000
+连续竞价	lian xu jing jia	44000
+熔断机制	rong duan ji zhi	46000
+货币市场基金	huo bi shi chang ji jin	44000
+债券基金	zhai quan ji jin	44000
+资产支持证券	zi chan zhi chi zheng quan	42000
+国债逆回购	guo zhai ni hui gou	46000
+信用评级	xin yong ping ji	46000
+违约风险	wei yue feng xian	46000
+夏普比率	xia pu bi lv	44000
+最大回撤	zui da hui che	44000
+阿尔法收益	a er fa shou yi	44000
+贝塔系数	bei ta xi shu	44000
+量化交易	liang hua jiao yi	46000
+高频交易	gao pin jiao yi	46000
+期权定价	qi quan ding jia	44000
+期货合约	qi huo he yue	44000
+掉期交易	diao qi jiao yi	42000
+保证金	bao zheng jin	46000
+风险溢价	feng xian yi jia	44000
+资产配置	zi chan pei zhi	46000
+国内生产总值	guo nei sheng chan zong zhi	46000
+居民消费价格指数	ju min xiao fei jia ge zhi shu	42000
+采购经理指数	cai gou jing li zhi shu	44000
+财政政策	cai zheng zheng ce	46000
+公开市场操作	gong kai shi chang cao zuo	44000
+贷款市场报价利率	dai kuan shi chang bao jia li lv	44000
+基准利率	ji zhun li lv	46000
+逆周期调节	ni zhou qi tiao jie	44000
+通货紧缩	tong huo jin suo	46000
+滞胀	zhi zhang	44000
+汇率波动	hui lv bo dong	46000
+外汇储备	wai hui chu bei	46000
+国际收支	guo ji shou zhi	44000
+经常账户	jing chang zhang hu	44000
+资本账户	zi ben zhang hu	44000
+普惠金融	pu hui jin rong	46000
+绿色金融	lv se jin rong	46000
+供应链金融	gong ying lian jin rong	44000
+授信额度	shou xin e du	46000
+抵押贷款	di ya dai kuan	46000
+质押融资	zhi ya rong zi	44000
+资本充足率	zi ben chong zu lv	44000
+拨备覆盖率	bo bei fu gai lv	44000
+宏观审慎	hong guan shen shen	44000
+金融衍生工具	jin rong yan sheng gong ju	42000

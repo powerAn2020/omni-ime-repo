@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.catppuccin-mocha",
+  "resource_type": "skin",
+  "name": "Catppuccin Mocha · 摩卡深色",
+  "version": "1.0.0",
+  "summary": "深邃温润的 Mocha 摩卡基底搭配薰衣草紫与淡紫高亮，极客桌面首选深色皮肤。",
+  "usage_guide": "默认深色模式，日间支持自动切换至温和浅薰衣草配色。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "skin",
+    "dark",
+    "catppuccin",
+    "mocha",
+    "mauve"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "skin_id": "org.omniime.skin.catppuccin-mocha",
+    "default_mode": "dark",
+    "supports_dark_mode": true
+  }
+}

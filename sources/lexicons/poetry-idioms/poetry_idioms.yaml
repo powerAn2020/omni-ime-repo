@@ -1,0 +1,176 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# OmniIME L1 Domain Extension Pack: Poetry & Idioms
+---
+name: poetry_idioms
+version: "1.0.0"
+sort: by_weight
+...
+厚德载物	hou de zai wu	50000
+自强不息	zi qiang bu xi	50000
+实事求是	shi shi qiu shi	50000
+与时俱进	yu shi ju jin	50000
+精益求精	jing yi qiu jing	50000
+循序渐进	xun xu jian jin	50000
+居安思危	ju an si wei	48000
+未雨绸缪	wei yu chou mou	50000
+任重道远	ren zhong dao yuan	48000
+锲而不舍	qie er bu she	48000
+水滴石穿	shui di shi chuan	48000
+融会贯通	rong hui guan tong	48000
+举一反三	ju yi fan san	48000
+触类旁通	chu lei pang tong	48000
+温故知新	wen gu zhi xin	48000
+学以致用	xue yi zhi yong	48000
+身体力行	shen ti li xing	48000
+知行合一	zhi xing he yi	50000
+脚踏实地	jiao ta shi di	50000
+兢兢业业	jing jing ye ye	48000
+一丝不苟	yi si bu gou	50000
+尽善尽美	jin shan jin mei	48000
+独具匠心	du ju jiang xin	48000
+别出心裁	bie chu xin cai	48000
+推陈出新	tui chen chu xin	48000
+深入浅出	shen ru qian chu	48000
+言简意赅	yan jian yi gai	48000
+一针见血	yi zhen jian xue	48000
+高瞻远瞩	gao zhan yuan zhu	48000
+深思熟虑	shen si shu lv	48000
+运筹帷幄	yun chou wei wo	48000
+决胜千里	jue sheng qian li	46000
+审时度势	shen shi duo shi	48000
+因地制宜	yin di zhi yi	48000
+顺水推舟	shun shui tui zhou	46000
+迎刃而解	ying ren er jie	50000
+化险为夷	hua xian wei yi	48000
+转危为安	zhuan wei wei an	46000
+齐心协力	qi xin xie li	48000
+同舟共济	tong zhou gong ji	48000
+众志成城	zhong zhi cheng cheng	48000
+相得益彰	xiang de yi zhang	48000
+相辅相成	xiang fu xiang cheng	48000
+取长补短	qu chang bu duan	48000
+和而不同	he er bu tong	48000
+求同存异	qiu tong cun yi	48000
+胸怀坦荡	xiong huai tan dang	46000
+光明磊落	guang ming lei luo	48000
+问心无愧	wen xin wu kui	48000
+淡泊明志	dan bo ming zhi	46000
+宁静致远	ning jing zhi yuan	48000
+潜移默化	qian yi mo hua	48000
+耳濡目染	er ru mu ran	48000
+润物无声	run wu wu sheng	46000
+朝气蓬勃	zhao qi peng bo	48000
+生机勃勃	sheng ji bo bo	48000
+欣欣向荣	xin xin xiang rong	48000
+蒸蒸日上	zheng zheng ri shang	48000
+日新月异	ri xin yue yi	48000
+沧海桑田	cang hai sang tian	48000
+世事无常	shi shi wu chang	46000
+风云变幻	feng yun bian huan	46000
+错综复杂	cuo zong fu za	48000
+扑朔迷离	pu shuo mi li	48000
+一目了然	yi mu liao ran	50000
+水落石出	shui luo shi chu	48000
+真相大白	zhen xiang da bai	48000
+不言而喻	bu yan er yu	48000
+理所当然	li suo dang ran	50000
+毋庸置疑	wu yong zhi yi	48000
+不可思议	bu ke si yi	50000
+叹为观止	tan wei guan zhi	48000
+淋漓尽致	lin li jin zhi	48000
+扣人心弦	kou ren xin xian	48000
+引人入胜	yin ren ru sheng	48000
+记忆犹新	ji yi you xin	48000
+历历在目	li li zai mu	48000
+刻骨铭心	ke gu ming xin	48000
+念念不忘	nian nian bu wang	48000
+翘首以盼	qiao shou yi pan	46000
+望眼欲穿	wang yan yu chuan	46000
+迫不及待	po bu ji dai	48000
+义不容辞	yi bu rong ci	48000
+责无旁贷	ze wu pang dai	48000
+当仁不让	dang ren bu rang	48000
+挺身而出	ting shen er chu	48000
+奋不顾身	fen bu gu shen	48000
+鞠躬尽瘁	ju gong jin cui	48000
+死而后已	si er hou yi	46000
+卧薪尝胆	wo xin chang dan	46000
+破釜沉舟	po fu chen zhou	46000
+海内存知己	hai nei cun zhi ji	46000
+天涯若比邻	tian ya ruo bi lin	46000
+落霞与孤鹜齐飞	luo xia yu gu wu qi fei	46000
+秋水共长天一色	qiu shui gong chang tian yi se	46000
+长风破浪会有时	chang feng po lang hui you shi	46000
+直挂云帆济沧海	zhi gua yun fan ji cang hai	46000
+天生我材必有用	tian sheng wo cai bi you yong	46000
+千金散尽还复来	qian jin san jin huan fu lai	46000
+会当凌绝顶	hui dang ling jue ding	46000
+一览众山小	yi lan zhong shan xiao	46000
+沉舟侧畔千帆过	chen zhou ce pan qian fan guo	46000
+病树前头万木春	bing shu qian tou wan mu chun	46000
+山重水复疑无路	shan chong shui fu yi wu lu	46000
+柳暗花明又一村	liu an hua ming you yi cun	46000
+欲穷千里目	yu qiong qian li mu	46000
+更上一层楼	geng shang yi ceng lou	46000
+春风得意马蹄疾	chun feng de yi ma ti ji	44000
+一日看尽长安花	yi ri kan jin chang an hua	44000
+大漠孤烟直	da mo gu yan zhi	46000
+长河落日圆	chang he luo ri yuan	46000
+明月几时有	ming yue ji shi you	46000
+把酒问青天	ba jiu wen qing tian	46000
+但愿人长久	dan yuan ren chang jiu	46000
+千里共婵娟	qian li gong chan juan	46000
+人生若只如初见	ren sheng ruo zhi ru chu jian	46000
+等闲变却故人心	deng xian bian que gu ren xin	44000
+曾经沧海难为水	ceng jing cang hai nan wei shui	46000
+除却巫山不是云	chu que wu shan bu shi yun	46000
+路漫漫其修远兮	lu man man qi xiu yuan xi	46000
+吾将上下而求索	wu jiang shang xia er qiu suo	46000
+业精于勤荒于嬉	ye jing yu qin huang yu xi	44000
+行成于思毁于随	xing cheng yu si hui yu sui	44000
+纸上得来终觉浅	zhi shang de lai zhong jue qian	46000
+绝知此事要躬行	jue zhi ci shi yao gong xing	46000
+问渠那得清如许	wen qu na de qing ru xu	46000
+为有源头活水来	wei you yuan tou huo shui lai	46000
+不畏浮云遮望眼	bu wei fu yun zhe wang yan	46000
+自缘身在最高层	zi yuan shen zai zui gao ceng	46000
+梅花香自苦寒来	mei hua xiang zi ku han lai	46000
+宝剑锋从磨砺出	bao jian feng cong mo li chu	46000
+莫愁前路无知己	mo chou qian lu wu zhi ji	46000
+天下谁人不识君	tian xia shui ren bu shi jun	46000
+先天下之忧而忧	xian tian xia zhi you er you	46000
+后天下之乐而乐	hou tian xia zhi le er le	46000
+采菊东篱下	cai ju dong li xia	46000
+悠然见南山	you ran jian nan shan	46000
+醉翁之意不在酒	zui weng zhi yi bu zai jiu	46000
+在乎山水之间也	zai hu shan shui zhi jian ye	44000
+星垂平野阔	xing chui ping ye kuo	44000
+月涌大江流	yue yong da jiang liu	44000
+随风潜入夜	sui feng qian ru ye	46000
+润物细无声	run wu xi wu sheng	46000
+春蚕到死丝方尽	chun can dao si si fang jin	46000
+蜡炬成灰泪始干	la ju cheng hui lei shi gan	46000
+身无彩凤双飞翼	shen wu cai feng shuang fei yi	46000
+心有灵犀一点通	xin you ling xi yi dian tong	46000
+天行健	tian xing jian	46000
+君子以自强不息	jun zi yi zi qiang bu xi	46000
+地势坤	di shi kun	46000
+君子以厚德载物	jun zi yi hou de zai wu	46000
+仰观宇宙之大	yang guan yu zhou zhi da	44000
+俯察品类之盛	fu cha pin lei zhi sheng	44000
+静以修身	jing yi xiu shen	46000
+俭以养德	jian yi yang de	46000
+非淡泊无以明志	fei dan bo wu yi ming zhi	44000
+非宁静无以致远	fei ning jing wu yi zhi yuan	44000
+落红不是无情物	luo hong bu shi wu qing wu	46000
+化作春泥更护花	hua zuo chun ni geng hu hua	46000
+人生自古谁无死	ren sheng zi gu shui wu si	46000
+留取丹心照汗青	liu qu dan xin zhao han qing	46000
+王师北定中原日	wang shi bei ding zhong yuan ri	44000
+家祭无忘告乃翁	jia ji wu wang gao nai weng	44000
+雄关漫道真如铁	xiong guan man dao zhen ru tie	46000
+而今迈步从头越	er jin mai bu cong tou yue	46000
+数风流人物	shu feng liu ren wu	44000
+还看今朝	hai kan jin zhao	46000

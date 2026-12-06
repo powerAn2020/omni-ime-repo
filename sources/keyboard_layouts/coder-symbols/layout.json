@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "layout_id": "org.omniime.layout.coder-symbols",
+  "target_panel": "symbols",
+  "platforms": [
+    "linux",
+    "windows",
+    "android"
+  ],
+  "rows": [],
+  "android_grid": {
+    "rows": [
+      [
+        {
+          "id": "lbrace",
+          "label": "{",
+          "code": "{",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "{",
+            "{}"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "rbrace",
+          "label": "}",
+          "code": "}",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "lbracket",
+          "label": "[",
+          "code": "[",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "[",
+            "[]"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "rbracket",
+          "label": "]",
+          "code": "]",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "lparen",
+          "label": "(",
+          "code": "(",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "(",
+            "()"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "rparen",
+          "label": ")",
+          "code": ")",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "lt",
+          "label": "<",
+          "code": "<",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "<",
+            "<=",
+            "<<"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "gt",
+          "label": ">",
+          "code": ">",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            ">",
+            ">=",
+            ">>"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "eq",
+          "label": "=",
+          "code": "=",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "=",
+            "==",
+            "==="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "bang",
+          "label": "!",
+          "code": "!",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "!",
+            "!=",
+            "!=="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        }
+      ],
+      [
+        {
+          "id": "eq_eq",
+          "label": "==",
+          "code": "==",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "==",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "not_eq",
+          "label": "!=",
+          "code": "!=",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "!=",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "arrow_thin",
+          "label": "->",
+          "code": "->",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "->",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "arrow_fat",
+          "label": "=>",
+          "code": "=>",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "=>",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "and_and",
+          "label": "&&",
+          "code": "&&",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "&&",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "or_or",
+          "label": "||",
+          "code": "||",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": "||",
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "semicolon",
+          "label": ";",
+          "code": ";",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "colon",
+          "label": ":",
+          "code": ":",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            ":",
+            "::",
+            ":="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "underscore",
+          "label": "_",
+          "code": "_",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.2,
+          "style": "normal"
+        }
+      ],
+      [
+        {
+          "id": "slash",
+          "label": "/",
+          "code": "/",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "/",
+            "//",
+            "/*"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "backslash",
+          "label": "\\",
+          "code": "\\",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "pipe",
+          "label": "|",
+          "code": "|",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "|",
+            "||",
+            "|>"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "tilde",
+          "label": "~",
+          "code": "~",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "caret",
+          "label": "^",
+          "code": "^",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "at",
+          "label": "@",
+          "code": "@",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "hash",
+          "label": "#",
+          "code": "#",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "dollar",
+          "label": "$",
+          "code": "$",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "$",
+            "${}"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "percent",
+          "label": "%",
+          "code": "%",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        },
+        {
+          "id": "backtick",
+          "label": "`",
+          "code": "`",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "`",
+            "```"
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.0,
+          "style": "normal"
+        }
+      ],
+      [
+        {
+          "id": "squote",
+          "label": "'",
+          "code": "'",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "dquote",
+          "label": "\"",
+          "code": "\"",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "plus",
+          "label": "+",
+          "code": "+",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "+",
+            "++",
+            "+="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "minus",
+          "label": "-",
+          "code": "-",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "-",
+            "--",
+            "-="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "star",
+          "label": "*",
+          "code": "*",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [
+            "*",
+            "**",
+            "*="
+          ],
+          "action": null,
+          "text": null,
+          "weight": 1.1,
+          "style": "normal"
+        },
+        {
+          "id": "space",
+          "label": "空格",
+          "code": "SPACE",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": "SPACE",
+          "text": " ",
+          "weight": 2.3,
+          "style": "special"
+        },
+        {
+          "id": "backspace",
+          "label": "⌫",
+          "code": "BACKSPACE",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": "BACKSPACE",
+          "text": null,
+          "weight": 1.1,
+          "style": "special"
+        },
+        {
+          "id": "enter",
+          "label": "↵",
+          "code": "ENTER",
+          "swipe_up": null,
+          "swipe_down": null,
+          "long_press": [],
+          "action": "ENTER",
+          "text": null,
+          "weight": 1.1,
+          "style": "primary"
+        }
+      ]
+    ],
+    "terminal_bar": [
+      {
+        "id": "esc",
+        "label": "Esc",
+        "action": "ESCAPE"
+      },
+      {
+        "id": "tab",
+        "label": "Tab",
+        "action": "TAB"
+      },
+      {
+        "id": "ctrl_c",
+        "label": "^C",
+        "action": "CTRL_COMBO",
+        "text": "c"
+      },
+      {
+        "id": "pipe",
+        "label": "|",
+        "action": "TEXT",
+        "text": "|"
+      },
+      {
+        "id": "tilde",
+        "label": "~",
+        "action": "TEXT",
+        "text": "~"
+      },
+      {
+        "id": "slash",
+        "label": "/",
+        "action": "TEXT",
+        "text": "/"
+      },
+      {
+        "id": "arrow_thin",
+        "label": "->",
+        "action": "TEXT",
+        "text": "->"
+      },
+      {
+        "id": "arrow_fat",
+        "label": "=>",
+        "action": "TEXT",
+        "text": "=>"
+      },
+      {
+        "id": "left",
+        "label": "←",
+        "action": "ARROW_LEFT"
+      },
+      {
+        "id": "right",
+        "label": "→",
+        "action": "ARROW_RIGHT"
+      }
+    ],
+    "preserve_height_invariance": true
+  },
+  "desktop_keymap": {
+    "double_pinyin_hint_map": {},
+    "punctuation_overrides": {
+      "/": "/",
+      "\\": "\\",
+      "~": "~",
+      "`": "`",
+      "<": "<",
+      ">": ">",
+      "$": "$",
+      "^": "^",
+      "_": "_",
+      "|": "|"
+    }
+  }
+}

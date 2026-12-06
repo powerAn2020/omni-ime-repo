@@ -47,8 +47,8 @@ const MODULES = [
     id: "asr_model",
     title: "语音识别模型",
     icon: "🎙️",
-    format: "sherpa-onnx (.tar.zst/.zip)",
-    specDesc: "本地离线语音转文字模型梯队（SenseVoice-Small / Zipformer / FireRedASR / Silero VAD）。",
+    format: "sherpa-onnx (.zip / .tar.zst)",
+    specDesc: "本地离线语音转文字模型梯队（SenseVoice-Small / Streaming Zipformer / Paraformer-zh / Silero VAD）。",
   },
 ];
 
@@ -89,8 +89,9 @@ function formatDate(iso) {
 
 function resolveV1Url(relOrAbs) {
   if (!relOrAbs) return "./v1/";
-  if (/^https?:\/\//i.test(relOrAbs)) return relOrAbs;
-  return `./v1/${String(relOrAbs).replace(/^\.?\//, "")}`;
+  const raw = String(relOrAbs).trim();
+  if (raw.startsWith("https://") || raw.startsWith("http://")) return raw;
+  return `./v1/${raw.replace(/^\.?\//, "")}`;
 }
 
 function getLatestRelease(pkg) {
@@ -350,9 +351,15 @@ function createPackageCard(pkg) {
 
   footer.append(detailBtn);
   if (rel?.download_url) {
+    const resolvedUrl = resolveV1Url(rel.download_url);
     const dl = el("a", "btn btn-primary", "下载归档包");
-    dl.href = resolveV1Url(rel.download_url);
-    dl.setAttribute("download", "");
+    dl.href = resolvedUrl;
+    if (resolvedUrl.startsWith("https://")) {
+      dl.target = "_blank";
+      dl.rel = "noopener noreferrer";
+    } else {
+      dl.setAttribute("download", "");
+    }
     footer.append(dl);
   }
 
@@ -444,7 +451,17 @@ async function openPackageDialog(pkg) {
   document.getElementById("dlg-archive-sig").textContent = rel?.signature || "—";
 
   const dlLink = document.getElementById("dlg-download-link");
-  dlLink.href = rel?.download_url ? resolveV1Url(rel.download_url) : "#";
+  const resolvedDl = rel?.download_url ? resolveV1Url(rel.download_url) : "#";
+  dlLink.href = resolvedDl;
+  if (resolvedDl.startsWith("https://")) {
+    dlLink.target = "_blank";
+    dlLink.rel = "noopener noreferrer";
+    dlLink.removeAttribute("download");
+  } else {
+    dlLink.removeAttribute("target");
+    dlLink.removeAttribute("rel");
+    dlLink.setAttribute("download", "");
+  }
 
   const manifestLink = document.getElementById("dlg-manifest-link");
   manifestLink.href = rel?.manifest_url ? resolveV1Url(rel.manifest_url) : "#";
@@ -461,6 +478,17 @@ async function openPackageDialog(pkg) {
     ["归档大小", formatBytes(rel?.size_bytes || 0)],
     ["发布时间", formatDate(rel?.published_at)],
   ];
+  if (rel?.compatibility?.min_ram_mb > 0) {
+    compatEntries.push(["建议最低内存", `${rel.compatibility.min_ram_mb} MB`]);
+  }
+  if (pkg.resource_type === "asr_model" && rel?.meta_preview) {
+    if (Array.isArray(rel.meta_preview.languages) && rel.meta_preview.languages.length > 0) {
+      compatEntries.push(["识别语种", rel.meta_preview.languages.join(", ")]);
+    }
+    if (rel.meta_preview.decoding_mode) {
+      compatEntries.push(["解码模式", rel.meta_preview.decoding_mode]);
+    }
+  }
   for (const [k, v] of compatEntries) {
     const wrap = el("div");
     wrap.append(el("dt", null, k), el("dd", null, v));

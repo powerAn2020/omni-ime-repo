@@ -1,0 +1,144 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# OmniIME L1 Domain Extension Pack: Legal & Compliance
+---
+name: legal
+version: "1.0.0"
+sort: by_weight
+...
+不可抗力	bu ke kang li	50000
+违约责任	wei yue ze ren	50000
+缔约过失	di yue guo shi	48000
+情势变更	qing shi bian geng	48000
+格式条款	ge shi tiao kuan	48000
+免责条款	mian ze tiao kuan	48000
+保密协议	bao mi xie yi	50000
+竞业限制	jing ye xian zhi	50000
+知识产权	zhi shi chan quan	50000
+商业秘密	shang ye mi mi	50000
+损害赔偿	sun hai pei chang	50000
+违约金	wei yue jin	48000
+定金罚则	ding jin fa ze	46000
+诉讼时效	su song shi xiao	50000
+除斥期间	chu chi qi jian	46000
+管辖法院	guan xia fa yuan	48000
+仲裁条款	zhong cai tiao kuan	48000
+争议解决	zheng yi jie jue	48000
+诚实信用	cheng shi xin yong	48000
+公序良俗	gong xu liang su	48000
+意思自治	yi si zi zhi	46000
+显失公平	xian shi gong ping	46000
+重大误解	zhong da wu jie	46000
+撤销权	che xiao quan	46000
+解除权	jie chu quan	46000
+抗辩权	kang bian quan	46000
+代位权	dai wei quan	46000
+债权转让	zhai quan zhuan rang	46000
+债务承担	zhai wu cheng dan	46000
+连带责任	lian dai ze ren	48000
+按份责任	an fen ze ren	46000
+担保物权	dan bao wu quan	46000
+抵押权	di ya quan	46000
+质权	zhi quan	44000
+留置权	liu zhi quan	46000
+保证期间	bao zheng qi jian	46000
+善意取得	shan yi qu de	46000
+无权代理	wu quan dai li	46000
+表见代理	biao jian dai li	46000
+法人治理	fa ren zhi li	46000
+股东大会	gu dong da hui	48000
+董事会决议	dong shi hui jue yi	46000
+独立董事	du li dong shi	46000
+关联交易	guan lian jiao yi	48000
+同业竞争	tong ye jing zheng	46000
+股权代持	gu quan dai chi	46000
+对赌协议	dui du xie yi	46000
+优先购买权	you xian gou mai quan	46000
+合同解除	he tong jie chu	48000
+溯及力	su ji li	44000
+民法典	min fa dian	50000
+公司法	gong si fa	50000
+合同编	he tong bian	44000
+侵权责任	qin quan ze ren	48000
+过错推定	guo cuo tui ding	44000
+无过错责任	wu guo cuo ze ren	44000
+著作权	zhu zuo quan	50000
+专利权	zhuan li quan	50000
+商标权	shang biao quan	50000
+发明专利	fa ming zhuan li	48000
+实用新型	shi yong xin xing	46000
+外观设计	wai guan she ji	46000
+著作权登记	zhu zuo quan deng ji	46000
+商标注册	shang biao zhu ce	48000
+专利侵权	zhuan li qin quan	46000
+商标侵权	shang biao qin quan	46000
+合理使用	he li shi yong	46000
+法定许可	fa ding xu ke	44000
+独占许可	du zhan xu ke	44000
+排他许可	pai ta xu ke	44000
+普通许可	pu tong xu ke	44000
+开源协议	kai yuan xie yi	46000
+职务发明	zhi wu fa ming	46000
+优先权	you xian quan	46000
+实质审查	shi zhi shen cha	44000
+无效宣告	wu xiao xuan gao	44000
+原告	yuan gao	48000
+被告	bei gao	48000
+第三人	di san ren	46000
+诉讼请求	su song qing qiu	48000
+答辩状	da bian zhuang	46000
+起诉状	qi su zhuang	48000
+反诉状	fan su zhuang	44000
+上诉状	shang su zhuang	46000
+再审申请	zai shen shen qing	46000
+举证责任	ju zheng ze ren	48000
+证据保全	zheng ju bao quan	46000
+财产保全	cai chan bao quan	46000
+行为保全	xing wei bao quan	44000
+先予执行	xian yu zhi xing	44000
+强制执行	qiang zhi zhi xing	48000
+失信被执行人	shi xin bei zhi xing ren	46000
+限制高消费	xian zhi gao xiao fei	46000
+缺席判决	que xi pan jue	46000
+调解协议	tiao jie xie yi	46000
+和解协议	he jie xie yi	46000
+仲裁裁决	zhong cai cai jue	46000
+司法鉴定	si fa jian ding	46000
+公证处	gong zheng chu	46000
+律师函	lv shi han	48000
+委托代理	wei tuo dai li	46000
+授权委托书	shou quan wei tuo shu	46000
+管辖权异议	guan xia quan yi yi	44000
+既判力	ji pan li	42000
+终审判决	zhong shen pan jue	46000
+法律法规	fa lv fa gui	50000
+数据合规	shu ju he gui	48000
+个人信息保护	ge ren xin xi bao hu	48000
+隐私政策	yin si zheng ce	48000
+知情同意	zhi qing tong yi	46000
+跨境传输	kua jing chuan shu	46000
+网络安全	wang luo an quan	48000
+等级保护	deng ji bao hu	44000
+反垄断	fan long duan	48000
+反不正当竞争	fan bu zheng dang jing zheng	46000
+商业贿赂	shang ye hui lu	46000
+内幕交易	nei mu jiao yi	46000
+虚假陈述	xu jia chen shu	46000
+劳动合同	lao dong he tong	50000
+无固定期限	wu gu ding qi xian	46000
+试用期	shi yong qi	48000
+经济补偿金	jing ji bu chang jin	46000
+竞业协议	jing ye xie yi	46000
+工伤认定	gong shang ren ding	46000
+社会保险	she hui bao xian	48000
+刑事责任	xing shi ze ren	48000
+取保候审	qu bao hou shen	46000
+监视居住	jian shi ju zhu	44000
+罪刑法定	zui xing fa ding	46000
+无罪推定	wu zui tui ding	46000
+正当防卫	zheng dang fang wei	48000
+紧急避险	jin ji bi xian	46000
+认罪认罚	ren zui ren fa	44000
+缓刑考验	huan xing kao yan	44000
+合规审查	he gui shen cha	46000

@@ -1,0 +1,22 @@
+[package]
+id = "org.omniime.text-case-tools"
+name = "代码命名与文本格式化"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/text_case_tools.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "代码命名风格互转（camel/Pascal/snake/kebab/SCREAMING）与剪贴板文本/JSON 格式化"
+usage_guide = "示例：`/case hello world` 或 `/case foo_barBaz` 生成多种代码命名；在剪贴板面板点击「整理文本 / 命名与缩进」可去尾随空格、合并多余空行、格式化 JSON 或转换单行标识符。"
+
+[hooks]
+candidate_provider = { prefixes = ["/case"], priority = 90, timeout_ms = 10, async_mode = false }
+clipboard_action = { action_id = "format_text", label = "整理文本 / 命名与缩进", timeout_ms = 15 }
+
+[permissions]
+clipboard_read = true
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

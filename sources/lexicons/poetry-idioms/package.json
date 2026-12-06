@@ -1,0 +1,36 @@
+{
+  "id": "org.omniime.dict.poetry-idioms",
+  "name": "诗词名句与高频成语词库",
+  "version": "1.0.0",
+  "summary": "精选高频经典成语与千古传诵诗词名句，提升文学写作与日常表达整句输入效率。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "lexicon",
+    "zh-CN",
+    "poetry-idioms"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "poetry_idioms",
+    "entry_file": "poetry_idioms.odict",
+    "word_count": 167,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "org.omniime.dict.legal",
+  "name": "法律法规与合同词库",
+  "version": "1.0.0",
+  "summary": "涵盖民商合同、知识产权、诉讼仲裁、数据合规、劳动法与刑法等法律实务高频词库。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "lexicon",
+    "zh-CN",
+    "legal"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "legal",
+    "entry_file": "legal.odict",
+    "word_count": 135,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

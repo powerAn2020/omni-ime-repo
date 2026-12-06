@@ -1,0 +1,21 @@
+[package]
+id = "org.omniime.cn-finance-date"
+name = "日期与中文大写金额"
+version = "1.0.0"
+api_version = "1.2"
+entry = "target/wasm32-wasip2/release/cn_finance_date.wasm"
+runtime = "wasm"
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "人民币中文大写金额转换、公历日期格式化与 Unix 时间戳双向换算"
+usage_guide = "示例：`/rmb 1234.56`（人民币大写）、`/date` 或 `/date 2026-12-06`（中文日期与 ISO8601）、`/ts` 或 `/ts 1700000000` / `/ts 2026-12-06 12:00:00`（时间戳互转）。"
+
+[hooks]
+candidate_provider = { prefixes = ["/rmb", "/date", "/ts"], priority = 90, timeout_ms = 10, async_mode = false }
+
+[permissions]
+clipboard_read = false
+clipboard_write = false
+kv_storage = false
+local_llm_access = false
+network_allowlist = []

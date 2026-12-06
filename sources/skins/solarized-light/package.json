@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.solarized-light",
+  "resource_type": "skin",
+  "name": "Solarized Light · 护眼经典",
+  "version": "1.0.0",
+  "summary": "基于 Ethan Schoonover 经典 Solarized 暖羊皮纸与青蓝科学配色，降低视觉疲劳。",
+  "usage_guide": "适合长时间代码与文档录入；深色模式自动切换为 Solarized Dark 配色。",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "tags": [
+    "official",
+    "skin",
+    "light",
+    "solarized",
+    "eye-care",
+    "classic"
+  ],
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "meta": {
+    "skin_id": "org.omniime.skin.solarized-light",
+    "default_mode": "light",
+    "supports_dark_mode": true
+  }
+}

@@ -1,0 +1,1341 @@
+{
+  "schema_version": 1,
+  "pack_id": "org.omniime.emoji.kaomoji-pro",
+  "kind": "kaomoji",
+  "categories": [
+    {
+      "id": "happy",
+      "label": "开心",
+      "icon": "(≧▽≦)"
+    },
+    {
+      "id": "cute",
+      "label": "撒娇",
+      "icon": "(｡•̀ᴗ-)✧"
+    },
+    {
+      "id": "surprised",
+      "label": "惊讶",
+      "icon": "(⊙_⊙)"
+    },
+    {
+      "id": "sad",
+      "label": "委屈",
+      "icon": "(╥﹏╥)"
+    },
+    {
+      "id": "slacking",
+      "label": "摸鱼",
+      "icon": "(￣ω￣;)"
+    },
+    {
+      "id": "salute",
+      "label": "致敬",
+      "icon": "(￣^￣)ゞ"
+    },
+    {
+      "id": "roast",
+      "label": "吐槽",
+      "icon": "(╯°□°)╯"
+    }
+  ],
+  "entries": [
+    {
+      "symbol": "(≧▽≦)/",
+      "category": "happy",
+      "label": "超开心",
+      "keywords": [
+        "开心",
+        "兴奋",
+        "耶",
+        "太棒了",
+        "kaixin",
+        "xingfen"
+      ],
+      "aliases": [
+        "happy",
+        "yay",
+        "kaixin"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(☆▽☆)",
+      "category": "happy",
+      "label": "星星眼",
+      "keywords": [
+        "开心",
+        "崇拜",
+        "期待",
+        "闪亮",
+        "xingxingyan",
+        "qidai"
+      ],
+      "aliases": [
+        "star_eyes",
+        "excited",
+        "qidai"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(*^▽^*)",
+      "category": "happy",
+      "label": "笑嘻嘻",
+      "keywords": [
+        "微笑",
+        "高兴",
+        "开心",
+        "xiaoxixi",
+        "gaoxing"
+      ],
+      "aliases": [
+        "smile",
+        "glad",
+        "gaoxing"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ヽ(✿ﾟ▽ﾟ)ノ",
+      "category": "happy",
+      "label": "欢呼雀跃",
+      "keywords": [
+        "欢呼",
+        "快乐",
+        "庆祝",
+        "huanhu",
+        "kuaile"
+      ],
+      "aliases": [
+        "cheer",
+        "huanhu",
+        "kuaile"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "٩(๑˃̵ᴗ˂̵)و",
+      "category": "happy",
+      "label": "元气满满",
+      "keywords": [
+        "加油",
+        "干劲",
+        "成功",
+        "yuanqi",
+        "jiayou"
+      ],
+      "aliases": [
+        "woot",
+        "jiayou",
+        "yuanqi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(o゜▽゜)o☆",
+      "category": "happy",
+      "label": "灵感闪现",
+      "keywords": [
+        "好主意",
+        "开心",
+        "棒",
+        "linggan",
+        "bang"
+      ],
+      "aliases": [
+        "bingo",
+        "linggan",
+        "haozhuyi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(◠‿◠)",
+      "category": "happy",
+      "label": "温柔微笑",
+      "keywords": [
+        "微笑",
+        "友好",
+        "暖心",
+        "weixiao",
+        "youhao"
+      ],
+      "aliases": [
+        "warm_smile",
+        "weixiao",
+        "youhao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ヽ(´▽`)/",
+      "category": "happy",
+      "label": "开心举手",
+      "keywords": [
+        "万岁",
+        "轻松",
+        "愉快",
+        "wansui",
+        "yukuai"
+      ],
+      "aliases": [
+        "hurray",
+        "wansui",
+        "yukuai"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(●'◡'●)",
+      "category": "happy",
+      "label": "憨厚笑",
+      "keywords": [
+        "傻笑",
+        "满足",
+        "可爱",
+        "shaxiao",
+        "manzu"
+      ],
+      "aliases": [
+        "cute_smile",
+        "shaxiao",
+        "manzu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(￣▽￣)ノ",
+      "category": "happy",
+      "label": "嗨起来",
+      "keywords": [
+        "打招呼",
+        "开心",
+        "hi",
+        "dazhaohu",
+        "kaixin"
+      ],
+      "aliases": [
+        "hi",
+        "wave",
+        "dazhaohu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "٩(ˊᗜˋ*)و",
+      "category": "happy",
+      "label": "超级满足",
+      "keywords": [
+        "满足",
+        "快乐",
+        "棒棒哒",
+        "manzu",
+        "bangbangda"
+      ],
+      "aliases": [
+        "yay",
+        "manzu",
+        "kuaile"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(✧ω✧)",
+      "category": "happy",
+      "label": "两眼放光",
+      "keywords": [
+        "惊喜",
+        "心动",
+        "超赞",
+        "fangguang",
+        "xindong"
+      ],
+      "aliases": [
+        "sparkle",
+        "xindong",
+        "chaozan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(｡•̀ᴗ-)✧",
+      "category": "cute",
+      "label": "俏皮眨眼",
+      "keywords": [
+        "撒娇",
+        "眨眼",
+        "卖萌",
+        "sajiao",
+        "zhayan"
+      ],
+      "aliases": [
+        "wink",
+        "sajiao",
+        "maimeng"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(つ✧ω✧)つ",
+      "category": "cute",
+      "label": "求抱抱",
+      "keywords": [
+        "抱抱",
+        "贴贴",
+        "撒娇",
+        "baobao",
+        "tietie"
+      ],
+      "aliases": [
+        "hug",
+        "baobao",
+        "tietie"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(*/ω＼*)",
+      "category": "cute",
+      "label": "害羞捂脸",
+      "keywords": [
+        "害羞",
+        "脸红",
+        "不好意思",
+        "haixiu",
+        "lianhong"
+      ],
+      "aliases": [
+        "shy",
+        "blush",
+        "haixiu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(｡･ω･｡)ﾉ♡",
+      "category": "cute",
+      "label": "比心给你",
+      "keywords": [
+        "比心",
+        "喜欢",
+        "爱你",
+        "bixin",
+        "xihuan"
+      ],
+      "aliases": [
+        "love",
+        "heart",
+        "bixin"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(๑•̀ㅂ•́)و✧",
+      "category": "cute",
+      "label": "软萌打气",
+      "keywords": [
+        "加油",
+        "努力",
+        "冲鸭",
+        "jiayou",
+        "chongya"
+      ],
+      "aliases": [
+        "fighting",
+        "chongya",
+        "nuli"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(づ｡◕‿‿◕｡)づ",
+      "category": "cute",
+      "label": "张手抱",
+      "keywords": [
+        "拥抱",
+        "安慰",
+        "求抱",
+        "yongbao",
+        "anwei"
+      ],
+      "aliases": [
+        "cuddle",
+        "yongbao",
+        "anwei"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(๑´ڡ`๑)",
+      "category": "cute",
+      "label": "馋嘴卖萌",
+      "keywords": [
+        "好吃",
+        "馋了",
+        "调皮",
+        "haochi",
+        "chanle"
+      ],
+      "aliases": [
+        "yum",
+        "tease",
+        "haochi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(=^･ω･^=)",
+      "category": "cute",
+      "label": "小猫咪",
+      "keywords": [
+        "猫猫",
+        "喵",
+        "卖萌",
+        "maomao",
+        "miao"
+      ],
+      "aliases": [
+        "cat",
+        "meow",
+        "maomao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)",
+      "category": "cute",
+      "label": "超级害羞",
+      "keywords": [
+        "脸红",
+        "害羞",
+        "心动",
+        "lianhong",
+        "xindong"
+      ],
+      "aliases": [
+        "bashful",
+        "lianhong",
+        "haixiu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ヾ(◍°∇°◍)ﾉﾞ",
+      "category": "cute",
+      "label": "扑腾撒娇",
+      "keywords": [
+        "撒娇",
+        "黏人",
+        "开心",
+        "sajiao",
+        "nianren"
+      ],
+      "aliases": [
+        "clingy",
+        "sajiao",
+        "nianren"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(⊙_⊙)",
+      "category": "surprised",
+      "label": "瞪大眼睛",
+      "keywords": [
+        "惊讶",
+        "震惊",
+        "呆住",
+        "jingya",
+        "zhenjing"
+      ],
+      "aliases": [
+        "shock",
+        "jingya",
+        "zhenjing"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Σ(っ °Д °;)っ",
+      "category": "surprised",
+      "label": "吓了一跳",
+      "keywords": [
+        "吓死",
+        "吃惊",
+        "天哪",
+        "xiasi",
+        "chijing"
+      ],
+      "aliases": [
+        "startled",
+        "omg",
+        "chijing"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(°ロ°)!",
+      "category": "surprised",
+      "label": "大吃一惊",
+      "keywords": [
+        "惊讶",
+        "哇",
+        "真的吗",
+        "jingya",
+        "zhendema"
+      ],
+      "aliases": [
+        "wow",
+        "really",
+        "jingya"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Σ(°△°|||)",
+      "category": "surprised",
+      "label": "灵魂出窍",
+      "keywords": [
+        "崩溃",
+        "震惊",
+        "傻眼",
+        "shayan",
+        "zhenjing"
+      ],
+      "aliases": [
+        "gasp",
+        "shayan",
+        "zhenjing"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(O_O)",
+      "category": "surprised",
+      "label": "目瞪口呆",
+      "keywords": [
+        "发呆",
+        "懵了",
+        "惊讶",
+        "fadai",
+        "mengle"
+      ],
+      "aliases": [
+        "blank",
+        "mengle",
+        "fadai"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "w(ﾟДﾟ)w",
+      "category": "surprised",
+      "label": "惊呆了",
+      "keywords": [
+        "卧槽",
+        "天呐",
+        "离谱",
+        "jingdai",
+        "lipu"
+      ],
+      "aliases": [
+        "whoa",
+        "jingdai",
+        "lipu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(ΩДΩ)",
+      "category": "surprised",
+      "label": "瞳孔地震",
+      "keywords": [
+        "震惊",
+        "不可思议",
+        "zhenjing",
+        "bukesiyi"
+      ],
+      "aliases": [
+        "stunned",
+        "zhenjing",
+        "ohno"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(・o・)",
+      "category": "surprised",
+      "label": "微微吃惊",
+      "keywords": [
+        "哦",
+        "居然",
+        "好奇",
+        "juran",
+        "haoqi"
+      ],
+      "aliases": [
+        "curious",
+        "juran",
+        "haoqi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ヽ((◎д◎))ゝ",
+      "category": "surprised",
+      "label": "慌张震惊",
+      "keywords": [
+        "慌张",
+        "糟糕",
+        "出事了",
+        "huangzhang",
+        "zaogao"
+      ],
+      "aliases": [
+        "panic",
+        "zaogao",
+        "huangzhang"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(゜-゜)",
+      "category": "surprised",
+      "label": "突然沉默",
+      "keywords": [
+        "无语",
+        "呆住",
+        "尴尬",
+        "wuyu",
+        "ganga"
+      ],
+      "aliases": [
+        "speechless",
+        "wuyu",
+        "ganga"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(╥﹏╥)",
+      "category": "sad",
+      "label": "泪流满面",
+      "keywords": [
+        "哭哭",
+        "委屈",
+        "难过",
+        "kuku",
+        "weiqu"
+      ],
+      "aliases": [
+        "cry",
+        "sad",
+        "weiqu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(ಥ_ಥ)",
+      "category": "sad",
+      "label": "强忍泪水",
+      "keywords": [
+        "想哭",
+        "感动",
+        "难受",
+        "xiangkule",
+        "nanshou"
+      ],
+      "aliases": [
+        "tears",
+        "nanshou",
+        "weiqu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(｡•́︿•̀｡)",
+      "category": "sad",
+      "label": "委屈巴巴",
+      "keywords": [
+        "委屈",
+        "失落",
+        "不开心",
+        "weiqu",
+        "shiluo"
+      ],
+      "aliases": [
+        "pout",
+        "weiqu",
+        "shiluo"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(っ˘̩╭╮˘̩)っ",
+      "category": "sad",
+      "label": "求安慰",
+      "keywords": [
+        "抱抱",
+        "好难过",
+        "求安慰",
+        "qiuanwei",
+        "nanguo"
+      ],
+      "aliases": [
+        "comfort",
+        "nanguo",
+        "qiuanwei"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(；´д｀)ゞ",
+      "category": "sad",
+      "label": "叹气无奈",
+      "keywords": [
+        "叹气",
+        "累了",
+        "好难",
+        "tanqi",
+        "leile"
+      ],
+      "aliases": [
+        "sigh",
+        "tired",
+        "tanqi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(´；ω；`)",
+      "category": "sad",
+      "label": "眼泪汪汪",
+      "keywords": [
+        "哭泣",
+        "可怜",
+        "心碎",
+        "kuqi",
+        "kelian"
+      ],
+      "aliases": [
+        "sob",
+        "kuqi",
+        "kelian"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "o(╥﹏╥)o",
+      "category": "sad",
+      "label": "嚎啕大哭",
+      "keywords": [
+        "大哭",
+        "悲伤",
+        "崩溃",
+        "daku",
+        "beishang"
+      ],
+      "aliases": [
+        "bawling",
+        "daku",
+        "beishang"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(ノへ￣、)",
+      "category": "sad",
+      "label": "擦眼泪",
+      "keywords": [
+        "抹泪",
+        "伤心",
+        "受委屈",
+        "shangxin",
+        "molei"
+      ],
+      "aliases": [
+        "wipe_tears",
+        "shangxin",
+        "weiqu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(-_-;)",
+      "category": "sad",
+      "label": "心累流汗",
+      "keywords": [
+        "心累",
+        "头大",
+        "尴尬",
+        "xinlei",
+        "touda"
+      ],
+      "aliases": [
+        "sweat",
+        "xinlei",
+        "touda"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(´-ι_-｀)",
+      "category": "sad",
+      "label": "生无可恋",
+      "keywords": [
+        "绝望",
+        "疲惫",
+        "无力",
+        "juewang",
+        "pibei"
+      ],
+      "aliases": [
+        "exhausted",
+        "pibei",
+        "juewang"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(￣ω￣;)",
+      "category": "slacking",
+      "label": "默默摸鱼",
+      "keywords": [
+        "摸鱼",
+        "划水",
+        "偷懒",
+        "moyu",
+        "huashui"
+      ],
+      "aliases": [
+        "slacking",
+        "moyu",
+        "huashui"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(～￣▽￣)～",
+      "category": "slacking",
+      "label": "悠闲摸鱼",
+      "keywords": [
+        "摸鱼",
+        "躺平",
+        "自在",
+        "moyu",
+        "tangping"
+      ],
+      "aliases": [
+        "chill",
+        "tangping",
+        "moyu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(:3[▓▓]",
+      "category": "slacking",
+      "label": "盖被躺平",
+      "keywords": [
+        "睡觉",
+        "躺平",
+        "不想动",
+        "shuijiao",
+        "tangping"
+      ],
+      "aliases": [
+        "sleep",
+        "bed",
+        "tangping"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(¦3[▓▓]",
+      "category": "slacking",
+      "label": "困到睡着",
+      "keywords": [
+        "午睡",
+        "犯困",
+        "下班",
+        "wushui",
+        "fankun"
+      ],
+      "aliases": [
+        "nap",
+        "fankun",
+        "shuijiao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "┐(￣ヘ￣)┌",
+      "category": "slacking",
+      "label": "摊手摆烂",
+      "keywords": [
+        "摆烂",
+        "算了",
+        "不管了",
+        "bailan",
+        "suanle"
+      ],
+      "aliases": [
+        "shrug",
+        "bailan",
+        "suanle"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "_(┐「ε:)_",
+      "category": "slacking",
+      "label": "瘫成一团",
+      "keywords": [
+        "躺平",
+        "瘫了",
+        "没电",
+        "tanle",
+        "meidian"
+      ],
+      "aliases": [
+        "flop",
+        "tired",
+        "tanle"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(￣o￣) . z Z",
+      "category": "slacking",
+      "label": "打瞌睡",
+      "keywords": [
+        "摸鱼",
+        "发呆",
+        "犯困",
+        "dakenshui",
+        "fankun"
+      ],
+      "aliases": [
+        "doze",
+        "zzz",
+        "fankun"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(¬_¬)",
+      "category": "slacking",
+      "label": "斜眼看人",
+      "keywords": [
+        "摸鱼观察",
+        "怀疑",
+        "无聊",
+        "wuliao",
+        "huaiyi"
+      ],
+      "aliases": [
+        "side_eye",
+        "bored",
+        "wuliao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "c(ˊᗜˋ*c)",
+      "category": "slacking",
+      "label": "端杯喝茶",
+      "keywords": [
+        "喝茶",
+        "咖啡",
+        "摸鱼",
+        "hecha",
+        "kafei"
+      ],
+      "aliases": [
+        "tea",
+        "coffee",
+        "moyu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ᕕ( ᐛ )ᕗ",
+      "category": "slacking",
+      "label": "下班冲刺",
+      "keywords": [
+        "下班",
+        "溜了",
+        "开心",
+        "xiaban",
+        "liule"
+      ],
+      "aliases": [
+        "leave",
+        "xiaban",
+        "liule"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(￣^￣)ゞ",
+      "category": "salute",
+      "label": "标准敬礼",
+      "keywords": [
+        "敬礼",
+        "收到",
+        "致敬",
+        "jingli",
+        "shoudao"
+      ],
+      "aliases": [
+        "salute",
+        "roger",
+        "jingli"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "m(_ _)m",
+      "category": "salute",
+      "label": "鞠躬感谢",
+      "keywords": [
+        "鞠躬",
+        "拜托",
+        "感谢",
+        "jugong",
+        "ganxie"
+      ],
+      "aliases": [
+        "bow",
+        "thanks",
+        "jugong"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(｡･∀･)ﾉﾞ",
+      "category": "salute",
+      "label": "你好致意",
+      "keywords": [
+        "你好",
+        "欢迎",
+        "再见",
+        "nihao",
+        "huanying"
+      ],
+      "aliases": [
+        "hello",
+        "welcome",
+        "nihao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(*￣3￣)╭",
+      "category": "salute",
+      "label": "飞吻致意",
+      "keywords": [
+        "飞吻",
+        "么么哒",
+        "谢谢",
+        "feiwen",
+        "xiexie"
+      ],
+      "aliases": [
+        "kiss",
+        "feiwen",
+        "memeda"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "d=(￣▽￣*)b",
+      "category": "salute",
+      "label": "双手点赞",
+      "keywords": [
+        "点赞",
+        "厉害",
+        "大佬",
+        "dianzan",
+        "dalao"
+      ],
+      "aliases": [
+        "thumbs_up",
+        "dianzan",
+        "dalao"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "Orz",
+      "category": "salute",
+      "label": "膜拜大佬",
+      "keywords": [
+        "膜拜",
+        "佩服",
+        "跪了",
+        "mobai",
+        "peifu"
+      ],
+      "aliases": [
+        "orz",
+        "mobai",
+        "peifu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "ヾ(￣▽￣)Bye~",
+      "category": "salute",
+      "label": "挥手告别",
+      "keywords": [
+        "再见",
+        "拜拜",
+        "晚安",
+        "zaijian",
+        "baibai"
+      ],
+      "aliases": [
+        "bye",
+        "zaijian",
+        "baibai"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "( •̀ ω •́ )y",
+      "category": "salute",
+      "label": "收到搞定",
+      "keywords": [
+        "搞定",
+        "没问题",
+        "好的",
+        "gaoding",
+        "meiwenti"
+      ],
+      "aliases": [
+        "ok",
+        "done",
+        "gaoding"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(*˘︶˘*).｡.:*♡",
+      "category": "salute",
+      "label": "诚挚祝福",
+      "keywords": [
+        "祝福",
+        "晚安",
+        "感恩",
+        "zhufu",
+        "wanan"
+      ],
+      "aliases": [
+        "blessing",
+        "zhufu",
+        "wanan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "╰(*°▽°*)╯",
+      "category": "salute",
+      "label": "热烈欢迎",
+      "keywords": [
+        "欢迎",
+        "鼓掌",
+        "赞美",
+        "huanying",
+        "guzhang"
+      ],
+      "aliases": [
+        "welcome",
+        "applause",
+        "huanying"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(╯°□°)╯︵ ┻━┻",
+      "category": "roast",
+      "label": "掀桌吐槽",
+      "keywords": [
+        "掀桌",
+        "生气",
+        "崩溃",
+        "xianzhuo",
+        "shengqi"
+      ],
+      "aliases": [
+        "table_flip",
+        "angry",
+        "xianzhuo"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "┬─┬ノ( º _ ºノ)",
+      "category": "roast",
+      "label": "冷静放桌",
+      "keywords": [
+        "冷静",
+        "算了",
+        "放回去",
+        "lengjing",
+        "fanghuiqu"
+      ],
+      "aliases": [
+        "put_back",
+        "calm",
+        "lengjing"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "¯\\_(ツ)_/¯",
+      "category": "roast",
+      "label": "摊手无奈",
+      "keywords": [
+        "摊手",
+        "不知道",
+        "没办法",
+        "tanshou",
+        "meibanfa"
+      ],
+      "aliases": [
+        "shrug",
+        "idk",
+        "tanshou"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(눈_눈)",
+      "category": "roast",
+      "label": "死亡凝视",
+      "keywords": [
+        "无语",
+        "鄙视",
+        "凝视",
+        "wuyu",
+        "bishi"
+      ],
+      "aliases": [
+        "stare",
+        "wuyu",
+        "bishi"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "╮(￣▽￣)╭",
+      "category": "roast",
+      "label": "能怎么办",
+      "keywords": [
+        "无奈",
+        "随便",
+        "躺平",
+        "wunai",
+        "suibian"
+      ],
+      "aliases": [
+        "helpless",
+        "wunai",
+        "suibian"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(╬￣皿￣)",
+      "category": "roast",
+      "label": "咬牙切齿",
+      "keywords": [
+        "生气",
+        "抓狂",
+        "烦躁",
+        "zhuakuang",
+        "shengqi"
+      ],
+      "aliases": [
+        "rage",
+        "mad",
+        "zhuakuang"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(；￣Д￣)",
+      "category": "roast",
+      "label": "一言难尽",
+      "keywords": [
+        "无语",
+        "离谱",
+        "吐槽",
+        "yiyannanjin",
+        "tucao"
+      ],
+      "aliases": [
+        "awkward",
+        "tucao",
+        "lipu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "凸(￣ヘ￣)",
+      "category": "roast",
+      "label": "硬核反击",
+      "keywords": [
+        "拒绝",
+        "反对",
+        "不服",
+        "jujue",
+        "bufu"
+      ],
+      "aliases": [
+        "nope",
+        "jujue",
+        "bufu"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(・-・;)",
+      "category": "roast",
+      "label": "冷场尴尬",
+      "keywords": [
+        "尴尬",
+        "冷汗",
+        "沉默",
+        "ganga",
+        "lenghan"
+      ],
+      "aliases": [
+        "cringe",
+        "ganga",
+        "lenghan"
+      ],
+      "sticker_asset": null
+    },
+    {
+      "symbol": "(ノ｀Д´)ノ",
+      "category": "roast",
+      "label": "疯狂吐槽",
+      "keywords": [
+        "吐槽",
+        "抗议",
+        "受不了",
+        "tucao",
+        "kangyi"
+      ],
+      "aliases": [
+        "rant",
+        "tucao",
+        "kangyi"
+      ],
+      "sticker_asset": null
+    }
+  ]
+}
