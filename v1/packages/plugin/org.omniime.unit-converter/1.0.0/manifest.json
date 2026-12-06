@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.unit-converter",
+  "resource_type": "plugin",
+  "name": "单位与颜色换算",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "长度、质量、温度、存储容量与 CSS 颜色格式实时互转",
+  "usage_guide": "示例：`/u 100km to mi`、`/u 72F`、`/u 16GiB to GB`、`/u #ff6600`、`/u rgb(255, 102, 0)`、`/u hsl(24, 100%, 50%)`；也可在剪贴板面板对单条数值或颜色触发换算。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 150990,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "main.wasm",
+      "sha256": "6920337acaa2dd048fff296e3106ecc02bd3329bf5915f04ae7db4e1b8dba12b",
+      "size_bytes": 148771
+    },
+    {
+      "path": "plugin.toml",
+      "sha256": "24a2d7ef2c759e363c8b3d51c2da88136053dab3b688e86c47b1002c5666ca14",
+      "size_bytes": 938
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

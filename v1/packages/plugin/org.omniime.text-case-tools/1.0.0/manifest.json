@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.text-case-tools",
+  "resource_type": "plugin",
+  "name": "代码命名与文本格式化",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "代码命名风格互转（camel/Pascal/snake/kebab/SCREAMING）与剪贴板文本/JSON 格式化",
+  "usage_guide": "示例：`/case hello world` 或 `/case foo_barBaz` 生成多种代码命名；在剪贴板面板点击「整理文本 / 命名与缩进」可去尾随空格、合并多余空行、格式化 JSON 或转换单行标识符。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 113157,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "main.wasm",
+      "sha256": "2df397c6bde2c0ee768bfe74a90bd3a59b6b28ae6a046b193819e0d653587fb5",
+      "size_bytes": 110784
+    },
+    {
+      "path": "plugin.toml",
+      "sha256": "a234a71a61f50cff436a1d2fb776e86e00e08440e383eda036b1b290ae23501d",
+      "size_bytes": 1018
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

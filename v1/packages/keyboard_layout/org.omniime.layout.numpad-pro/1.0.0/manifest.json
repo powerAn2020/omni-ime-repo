@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.layout.numpad-pro",
+  "resource_type": "keyboard_layout",
+  "name": "专业数字九宫与财务符号键盘",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "高效四行数字九宫格面板，集成四则运算、小数点、冒号、百分号、人民币与美元货币符号及 Tab/Backspace/Enter 控制键。",
+  "usage_guide": "适用于表格填报、财务记账、计算与时间格式输入，支持单手快速连击。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 8941,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "layout.json",
+      "sha256": "04debe1a27921708a0eb0e8eddedc56797752e06e9f8b790d29f92a8cbe227fd",
+      "size_bytes": 7732
+    }
+  ],
+  "meta": {
+    "layout_id": "org.omniime.layout.numpad-pro",
+    "target_panel": "number",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ]
+  }
+}

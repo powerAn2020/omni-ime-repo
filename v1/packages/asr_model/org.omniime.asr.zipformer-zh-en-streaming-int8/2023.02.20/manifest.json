@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.asr.zipformer-zh-en-streaming-int8",
+  "resource_type": "asr_model",
+  "name": "Streaming Zipformer 中英流式 (int8)",
+  "version": "2023.02.20",
+  "author": "k2-fsa / Sherpa-ONNX (OmniIME Packaged)",
+  "license": "Apache-2.0",
+  "summary": "Sherpa-ONNX 中英双语流式 Zipformer Transducer 模型（移动端优化版），支持实时逐字上屏与热词增强（Hotwords），低内存占用，含 Silero VAD。",
+  "usage_guide": "适合需要实时流式上屏与低内存占用的 Android 机型及桌面端。支持热词权重增强专有名词识别；不含内置标点，可在语音设置中配合自动标点使用。",
+  "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+  "unpacked_size_bytes": 123084031,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 190
+  },
+  "files": [
+    {
+      "path": "decoder.onnx",
+      "sha256": "2e3b5ec371f8899ee6acd829fd753ba45772df57a91bdf37cde3136354e7db7d",
+      "size_bytes": 13876452
+    },
+    {
+      "path": "encoder.int8.onnx",
+      "sha256": "f559f422d970323e0c266aaa3c56cf6d1a3a4bc0c0822124727686c1e43e9447",
+      "size_bytes": 105276499
+    },
+    {
+      "path": "joiner.int8.onnx",
+      "sha256": "1ed689c5ed19dbaa725d9d191bb4822b5f4855a39e1ffd28cbc1f340d25b2ee0",
+      "size_bytes": 3228404
+    },
+    {
+      "path": "silero_vad.onnx",
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "size_bytes": 643854
+    },
+    {
+      "path": "tokens.txt",
+      "sha256": "a8e0e4ec53810e433789b54a5c0134a7eaa2ffca595a6334d54c00da858841d3",
+      "size_bytes": 56317
+    }
+  ],
+  "meta": {
+    "engine": "sherpa_onnx",
+    "model_family": "zipformer",
+    "decoding_mode": "true_streaming",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "sample_rate": 16000,
+    "quantization": "int8",
+    "supports_hotwords": true,
+    "has_builtin_punctuation": false,
+    "has_builtin_itn": false,
+    "estimated_peak_ram_mb": 190,
+    "recommended_tier": [
+      "android_low",
+      "android_mid",
+      "desktop"
+    ],
+    "resumable": true,
+    "files": {
+      "encoder": "encoder.int8.onnx",
+      "decoder": "decoder.onnx",
+      "joiner": "joiner.int8.onnx",
+      "tokens": "tokens.txt",
+      "vad": "silero_vad.onnx"
+    }
+  }
+}

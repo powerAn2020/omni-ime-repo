@@ -9,7 +9,7 @@
   "summary": "自动清洗分享链接中的追踪参数与营销前缀",
   "usage_guide": "自动钩子：复制淘宝/B站/小红书/知乎或含 `utm_*`/`spm` 参数的链接时在后台静默净化，也可在剪贴板面板对单条记录手动触发净化。",
   "homepage": "https://github.com/powerAn2020/omni-ime-repo",
-  "unpacked_size_bytes": 299877,
+  "unpacked_size_bytes": 307101,
   "compatibility": {
     "min_app_version": "0.1.0",
     "max_app_version": null,
@@ -27,14 +27,14 @@
   },
   "files": [
     {
-      "path": "plugin.toml",
-      "sha256": "c29a86fb9682a81f34c616779ab2a93314f4da547b2cfff414389c52841a9770",
-      "size_bytes": 860
+      "path": "main.wasm",
+      "sha256": "817866bc7c2860797602d9e94ad29f354967bac59fb29b930d340abb28087348",
+      "size_bytes": 304986
     },
     {
-      "path": "main.wasm",
-      "sha256": "8ab928429fe7f94e63ea86570945657ae4380329f5427b5b6f5cc8682029460f",
-      "size_bytes": 297763
+      "path": "plugin.toml",
+      "sha256": "5c52d53352252d97ed47124fd05725cfd9ff28abb5e856fa354e31b9314e09e6",
+      "size_bytes": 860
     }
   ],
   "meta": {

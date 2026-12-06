@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.asr.paraformer-zh-small-int8",
+  "resource_type": "asr_model",
+  "name": "Paraformer-zh Small 中文轻量 (int8)",
+  "version": "2024.03.09",
+  "author": "k2-fsa / FunASR (OmniIME Packaged)",
+  "license": "Apache-2.0",
+  "summary": "阿里达摩院 Paraformer-zh Small int8 量化轻量中文模型，体积小巧、中文识别准确率高，配合 Silero VAD 实现低延迟分段离线听写。",
+  "usage_guide": "专注中文语音输入场景，安装包体积最小（约 75 MB），适合中端 Android 设备与桌面端日常使用。",
+  "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+  "unpacked_size_bytes": 82549876,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 220
+  },
+  "files": [
+    {
+      "path": "model.int8.onnx",
+      "sha256": "3ef6c19369b912f7caf3cef8e545c5ccd1a33d9d7ec792a46668dc41c4b229ec",
+      "size_bytes": 81828675
+    },
+    {
+      "path": "silero_vad.onnx",
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "size_bytes": 643854
+    },
+    {
+      "path": "tokens.txt",
+      "sha256": "4b2d964e18b9cf139b473003b6698fb2ed9a2a5ec55b93daa677b28f578897aa",
+      "size_bytes": 75352
+    }
+  ],
+  "meta": {
+    "engine": "sherpa_onnx",
+    "model_family": "paraformer",
+    "decoding_mode": "vad_chunked_offline",
+    "languages": [
+      "zh"
+    ],
+    "sample_rate": 16000,
+    "quantization": "int8",
+    "supports_hotwords": false,
+    "has_builtin_punctuation": false,
+    "has_builtin_itn": false,
+    "estimated_peak_ram_mb": 220,
+    "recommended_tier": [
+      "android_mid",
+      "desktop"
+    ],
+    "resumable": true,
+    "files": {
+      "model": "model.int8.onnx",
+      "tokens": "tokens.txt",
+      "vad": "silero_vad.onnx"
+    }
+  }
+}

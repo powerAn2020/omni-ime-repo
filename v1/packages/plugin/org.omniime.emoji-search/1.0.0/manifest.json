@@ -9,7 +9,7 @@
   "summary": "中文语义搜索 Emoji 与常用颜文字",
   "usage_guide": "示例：输入 `/e 开心`、`/e 加油`、`/e 咖啡`、`/e smile`，无需切英文即可检索并直接上屏表情。",
   "homepage": "https://github.com/powerAn2020/omni-ime-repo",
-  "unpacked_size_bytes": 102586,
+  "unpacked_size_bytes": 107165,
   "compatibility": {
     "min_app_version": "0.1.0",
     "max_app_version": null,
@@ -27,14 +27,14 @@
   },
   "files": [
     {
-      "path": "plugin.toml",
-      "sha256": "1b53a5367cf658de70e5c6abe76ab53cd733e95ac044ceba690274eed2c893a9",
-      "size_bytes": 749
+      "path": "main.wasm",
+      "sha256": "f508431fb0173a9aa9bfc2e2d84a736b300ba0e9f91a3e7482a6620f360f11d1",
+      "size_bytes": 105226
     },
     {
-      "path": "main.wasm",
-      "sha256": "4e4d18400fa9200906cde4908d4aec2c71eda06d01d102d92c41486fad9fb07b",
-      "size_bytes": 100648
+      "path": "plugin.toml",
+      "sha256": "2af6e3e1cb7b6455b65f6098cd1771880b2a84ae4c407a5c7b558995c2cfdd65",
+      "size_bytes": 749
     }
   ],
   "meta": {

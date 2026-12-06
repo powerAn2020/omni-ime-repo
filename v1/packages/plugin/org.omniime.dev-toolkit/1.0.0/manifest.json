@@ -9,7 +9,7 @@
   "summary": "极客命令与剪贴板 Unix 时间戳自动解码",
   "usage_guide": "输入 `/` 或 `/?` 查看全部命令；`/ts` 插入时间戳、`/uuid` 生成 UUID v7/v4、`/pwd 24` 生成强密码、`/rq` 或 `rq` 插入公历/农历；复制 10/13 位时间戳后候选栏自动解码。",
   "homepage": "https://github.com/powerAn2020/omni-ime-repo",
-  "unpacked_size_bytes": 105692,
+  "unpacked_size_bytes": 109929,
   "compatibility": {
     "min_app_version": "0.1.0",
     "max_app_version": null,
@@ -27,14 +27,14 @@
   },
   "files": [
     {
-      "path": "plugin.toml",
-      "sha256": "db5060b46d106f161ec4a387dd255727584a1ddeb7f5efa2c605cdce47268904",
-      "size_bytes": 868
+      "path": "main.wasm",
+      "sha256": "b8eb4f48e1756c1ebabe8c9709357cde24882e68bfbb1c394d94a27a8ecf30f6",
+      "size_bytes": 107782
     },
     {
-      "path": "main.wasm",
-      "sha256": "c3e06536290411e3e17ede53a2233dd07eb563abb2d89d2523e9fa2f948d0559",
-      "size_bytes": 103546
+      "path": "plugin.toml",
+      "sha256": "69394d3ae8a264fbed6b8d095c0d4e29580e2a955381c710c6134db3bef4ac6a",
+      "size_bytes": 868
     }
   ],
   "meta": {

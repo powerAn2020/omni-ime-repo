@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.emoji.tech-math-symbols",
+  "resource_type": "emoji",
+  "name": "数学逻辑与工程符号集",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "CC0-1.0",
+  "summary": "收录 98 个数理逻辑、箭头流向、希腊字母、货币单位与快捷键按键标识，满足程序员、科研与技术文档写作需求。",
+  "usage_guide": "安装启用后，可通过表情/符号面板分类选取，或使用 `/e` 检索中文名称及拼音关键字。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 27739,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "emojis.json",
+      "sha256": "065d3fcd183bf1f0bbbe8e9ca4c9c37977e7ccb5e1a417cb9c6a5edf141a7eb9",
+      "size_bytes": 26568
+    }
+  ],
+  "meta": {
+    "pack_id": "org.omniime.emoji.tech-math-symbols",
+    "kind": "emoji",
+    "category_count": 5,
+    "entry_count": 98
+  }
+}

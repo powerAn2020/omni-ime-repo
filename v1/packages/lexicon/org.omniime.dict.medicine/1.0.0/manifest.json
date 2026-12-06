@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dict.medicine",
+  "resource_type": "lexicon",
+  "name": "临床医学与药学词库",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "涵盖临床疾病症状、人体解剖生理、医学检验影像与常用处方药名的专业医学词库。",
+  "usage_guide": "",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 7160,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "medicine.odict",
+      "sha256": "0cadd97e90ae99b373925a4ae372565ca330b8b49e6540e75ff82460d4188770",
+      "size_bytes": 6053
+    }
+  ],
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "medicine",
+    "entry_file": "medicine.odict",
+    "word_count": 143,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

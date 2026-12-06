@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.emoji.social-zh-pack",
+  "resource_type": "emoji",
+  "name": "高频社交与办公 Emoji 精选",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "CC0-1.0",
+  "summary": "精选 88 个中文日常聊天、职场协作、节日祝福与吃喝玩乐高频 Emoji，内置完整中文语义与拼音关键词。",
+  "usage_guide": "安装启用后，可直接同步至表情面板网格并增强中文语境下的 Emoji 联想与检索。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 28365,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "emojis.json",
+      "sha256": "3baca2c69cae6cfb5f51d90b1e5aa66f27de72b352f9ad3580e74da7bdf94226",
+      "size_bytes": 27220
+    }
+  ],
+  "meta": {
+    "pack_id": "org.omniime.emoji.social-zh-pack",
+    "kind": "emoji",
+    "category_count": 4,
+    "entry_count": 88
+  }
+}

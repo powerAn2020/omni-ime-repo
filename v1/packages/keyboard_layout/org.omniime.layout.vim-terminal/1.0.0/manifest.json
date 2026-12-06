@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.layout.vim-terminal",
+  "resource_type": "keyboard_layout",
+  "name": "Vim / SSH 终端效率布局",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "面向 SSH 远程运维与 Vim 编辑的触控终端布局，提供完整 Esc/Tab/Ctrl+C/D/R/Home/End/方向键工具栏与紧凑四行键位。",
+  "usage_guide": "在终端、Termux 或 SSH 客户端中启用本布局，顶部终端栏直达控制键与光标导航，容器高度保持严格一致。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 13811,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "layout.json",
+      "sha256": "62084782384da3770e4fb1bb4cbe7f09eac6d68f1027046678629e8d0bdee776",
+      "size_bytes": 12575
+    }
+  ],
+  "meta": {
+    "layout_id": "org.omniime.layout.vim-terminal",
+    "target_panel": "terminal",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ]
+  }
+}

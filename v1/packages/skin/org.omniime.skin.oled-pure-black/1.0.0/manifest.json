@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.oled-pure-black",
+  "resource_type": "skin",
+  "name": "OLED 纯黑极简",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "专为 OLED 屏幕打造的 #000000 纯黑底色皮肤，极致省电且具备超高文字对比度。",
+  "usage_guide": "推荐在 AMOLED/OLED 手机夜间或常驻深色模式下使用，显著降低像素功耗。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 2792,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "theme.json",
+      "sha256": "7f6d1ec42343e962217dbbe5224c6b14329993b1bcfa7bb8595c4c8a8d936ab8",
+      "size_bytes": 1713
+    }
+  ],
+  "meta": {
+    "skin_id": "org.omniime.skin.oled-pure-black",
+    "default_mode": "dark",
+    "supports_dark_mode": true
+  }
+}

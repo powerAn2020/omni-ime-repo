@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dict.poetry-idioms",
+  "resource_type": "lexicon",
+  "name": "诗词名句与高频成语词库",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "精选高频经典成语与千古传诵诗词名句，提升文学写作与日常表达整句输入效率。",
+  "usage_guide": "",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 9427,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "poetry_idioms.odict",
+      "sha256": "c76ad6466f2d9bc6a9a2bd0d6114276ac784ee4c3d77f69f6b0a228f12e09be3",
+      "size_bytes": 8297
+    }
+  ],
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "poetry_idioms",
+    "entry_file": "poetry_idioms.odict",
+    "word_count": 167,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

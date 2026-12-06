@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dict.it-programming",
+  "resource_type": "lexicon",
+  "name": "IT 与编程专业词库",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "涵盖软件工程、人工智能、大模型、云原生、Rust、Linux、Git 与数据库等领域高频专业术语。",
+  "usage_guide": "",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 8197,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "it_programming.odict",
+      "sha256": "7c6f07a7e137b919a102f23a8a278d030b705d2384f9d25a9b360a8fe63d04ca",
+      "size_bytes": 7059
+    }
+  ],
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "it_programming",
+    "entry_file": "it_programming.odict",
+    "word_count": 167,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

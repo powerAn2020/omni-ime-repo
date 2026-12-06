@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dict.legal",
+  "resource_type": "lexicon",
+  "name": "法律法规与合同词库",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "涵盖民商合同、知识产权、诉讼仲裁、数据合规、劳动法与刑法等法律实务高频词库。",
+  "usage_guide": "",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 6762,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "legal.odict",
+      "sha256": "60955e066cf01007288237922f61b262d703daed3551998ddebcb773a4b76dd0",
+      "size_bytes": 5664
+    }
+  ],
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "legal",
+    "entry_file": "legal.odict",
+    "word_count": 135,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}

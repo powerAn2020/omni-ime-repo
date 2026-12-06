@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.cn-finance-date",
+  "resource_type": "plugin",
+  "name": "日期与中文大写金额",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "人民币中文大写金额转换、公历日期格式化与 Unix 时间戳双向换算",
+  "usage_guide": "示例：`/rmb 1234.56`（人民币大写）、`/date` 或 `/date 2026-12-06`（中文日期与 ISO8601）、`/ts` 或 `/ts 1700000000` / `/ts 2026-12-06 12:00:00`（时间戳互转）。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 112045,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "main.wasm",
+      "sha256": "fb6448939170f29d5f114e43fbedc0a75962496754f10c66256b0e5e9da0d76d",
+      "size_bytes": 109863
+    },
+    {
+      "path": "plugin.toml",
+      "sha256": "d1e485dcfdc1bb50e184cb33ac2f0385253854b8c95a635be0bea23a7a92a331",
+      "size_bytes": 877
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.2",
+    "default_enabled": true
+  }
+}

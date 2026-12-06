@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.skin.nord-frost",
+  "resource_type": "skin",
+  "name": "Nord Frost · 北欧极光",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "Nord 极地石板灰与冰川极光蓝搭配，冷峻克制、层次分明的高对比度极客主题。",
+  "usage_guide": "默认极夜深色模式，日间可切换至 Nord Snow Storm 浅雪主题。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 2771,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "theme.json",
+      "sha256": "3119ed4714c94ee639b75c46938a35d1b3a882e54ebf770c849e58beeeb166be",
+      "size_bytes": 1708
+    }
+  ],
+  "meta": {
+    "skin_id": "org.omniime.skin.nord-frost",
+    "default_mode": "dark",
+    "supports_dark_mode": true
+  }
+}

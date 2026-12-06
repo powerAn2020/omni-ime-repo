@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.layout.coder-symbols",
+  "resource_type": "keyboard_layout",
+  "name": "程序员全符号编程键盘",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "专为代码编写与命令行输入优化的四行全符号面板，内置成对括号、双字符运算符及桌面半角标点覆盖。",
+  "usage_guide": "在符号面板或布局设置中启用「程序员全符号编程键盘」，支持一键输入 ==、!=、->、=>、&&、|| 等常用组合符。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 14272,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "layout.json",
+      "sha256": "e7fb580b1a237d96a29c265b3dd98412b21cf3b8e29cc9ac03769fbdd19ce5fe",
+      "size_bytes": 13031
+    }
+  ],
+  "meta": {
+    "layout_id": "org.omniime.layout.coder-symbols",
+    "target_panel": "symbols",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ]
+  }
+}

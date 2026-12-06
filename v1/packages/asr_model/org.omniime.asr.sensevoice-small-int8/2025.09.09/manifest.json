@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.asr.sensevoice-small-int8",
+  "resource_type": "asr_model",
+  "name": "SenseVoice Small 多语种离线 (int8)",
+  "version": "2025.09.09",
+  "author": "k2-fsa / FunAudioLLM (OmniIME Packaged)",
+  "license": "Apache-2.0",
+  "summary": "FunAudioLLM SenseVoice Small int8 量化离线模型，支持中/英/日/韩/粤五语种高精度识别，内置标点符号恢复与逆文本正则化（ITN），含 Silero VAD 语音端点检测。",
+  "usage_guide": "推荐桌面端及中高端 Android 设备使用。包含 model.int8.onnx、tokens.txt 与 silero_vad.onnx，启用 VAD 分段离线识别，开箱自带标点与数字/日期规整。",
+  "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+  "unpacked_size_bytes": 238077463,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 380
+  },
+  "files": [
+    {
+      "path": "model.int8.onnx",
+      "sha256": "12ca1a2ae7ecf3e0019ef2822307ee0b5cadc9196569e379b4c4026f8205276d",
+      "size_bytes": 237115547
+    },
+    {
+      "path": "silero_vad.onnx",
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "size_bytes": 643854
+    },
+    {
+      "path": "tokens.txt",
+      "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+      "size_bytes": 315894
+    }
+  ],
+  "meta": {
+    "engine": "sherpa_onnx",
+    "model_family": "sense_voice",
+    "decoding_mode": "vad_chunked_offline",
+    "languages": [
+      "zh",
+      "en",
+      "ja",
+      "ko",
+      "yue"
+    ],
+    "sample_rate": 16000,
+    "quantization": "int8",
+    "supports_hotwords": false,
+    "has_builtin_punctuation": true,
+    "has_builtin_itn": true,
+    "estimated_peak_ram_mb": 380,
+    "recommended_tier": [
+      "desktop",
+      "android_flagship",
+      "android_mid"
+    ],
+    "resumable": true,
+    "files": {
+      "model": "model.int8.onnx",
+      "tokens": "tokens.txt",
+      "vad": "silero_vad.onnx"
+    }
+  }
+}

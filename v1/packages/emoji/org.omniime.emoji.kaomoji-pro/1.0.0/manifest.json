@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.emoji.kaomoji-pro",
+  "resource_type": "emoji",
+  "name": "颜文字大全 Pro",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "CC0-1.0",
+  "summary": "精选 72 组高频二次元与日常颜文字，涵盖开心、撒娇、惊讶、委屈、摸鱼、致敬、吐槽七大场景，支持中文与拼音检索。",
+  "usage_guide": "安装启用后，在表情面板切换至「颜文字大全 Pro」，或输入 `/e 开心` / `/e moyu` 语义搜索。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 25916,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "any"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "emojis.json",
+      "sha256": "a8b777ecee24ae88e6626c3bf94d82ef59ed07f806f5719ed72f3ebb5d4673f6",
+      "size_bytes": 24753
+    }
+  ],
+  "meta": {
+    "pack_id": "org.omniime.emoji.kaomoji-pro",
+    "kind": "kaomoji",
+    "category_count": 7,
+    "entry_count": 72
+  }
+}

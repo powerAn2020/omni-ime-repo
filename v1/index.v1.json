@@ -1,8 +1,824 @@
 {
   "schema_version": 1,
   "repo_id": "official",
-  "generated_at": "2026-12-05T01:43:13Z",
+  "generated_at": "2026-12-06T10:09:45Z",
   "packages": [
+    {
+      "id": "org.omniime.asr.paraformer-zh-small-int8",
+      "resource_type": "asr_model",
+      "name": "Paraformer-zh Small 中文轻量 (int8)",
+      "summary": "阿里达摩院 Paraformer-zh Small int8 量化轻量中文模型，体积小巧、中文识别准确率高，配合 Silero VAD 实现低延迟分段离线听写。",
+      "author": "k2-fsa / FunASR (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "paraformer",
+        "offline",
+        "zh",
+        "lightweight",
+        "int8",
+        "vad"
+      ],
+      "latest_version": "2024.03.09",
+      "releases": [
+        {
+          "version": "2024.03.09",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Initial Paraformer-zh Small (2024-03-09) int8 package with bundled Silero VAD.",
+          "manifest_url": "packages/asr_model/org.omniime.asr.paraformer-zh-small-int8/2024.03.09/manifest.json",
+          "download_url": "https://github.com/powerAn2020/omni-ime-repo/releases/download/asr-models-v1/org.omniime.asr.paraformer-zh-small-int8-2024.03.09.zip",
+          "archive_format": "zip",
+          "size_bytes": 74735030,
+          "sha256": "c01c324b2498262a5b75be13106f3189350bbdbeec5a1cd7b52545815cbc4cb6",
+          "signature": "ed25519:omniime-official-2026:KIAvs+0XxN4WYutthLjLhXF5GLxvl2yDkTpwAly5DjkWlqOFbtdu5AGq6pWXSLJR5FVTjn48RpX+OGsoaOnqCg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 220
+          },
+          "meta_preview": {
+            "engine": "sherpa_onnx",
+            "model_family": "paraformer",
+            "decoding_mode": "vad_chunked_offline",
+            "languages": [
+              "zh"
+            ],
+            "sample_rate": 16000,
+            "quantization": "int8",
+            "supports_hotwords": false,
+            "has_builtin_punctuation": false,
+            "has_builtin_itn": false,
+            "estimated_peak_ram_mb": 220,
+            "recommended_tier": [
+              "android_mid",
+              "desktop"
+            ],
+            "resumable": true,
+            "files": {
+              "model": "model.int8.onnx",
+              "tokens": "tokens.txt",
+              "vad": "silero_vad.onnx"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.asr.sensevoice-small-int8",
+      "resource_type": "asr_model",
+      "name": "SenseVoice Small 多语种离线 (int8)",
+      "summary": "FunAudioLLM SenseVoice Small int8 量化离线模型，支持中/英/日/韩/粤五语种高精度识别，内置标点符号恢复与逆文本正则化（ITN），含 Silero VAD 语音端点检测。",
+      "author": "k2-fsa / FunAudioLLM (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "sense-voice",
+        "offline",
+        "multilingual",
+        "int8",
+        "vad"
+      ],
+      "latest_version": "2025.09.09",
+      "releases": [
+        {
+          "version": "2025.09.09",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Initial SenseVoice Small (2025-09-09) int8 package with bundled Silero VAD.",
+          "manifest_url": "packages/asr_model/org.omniime.asr.sensevoice-small-int8/2025.09.09/manifest.json",
+          "download_url": "https://github.com/powerAn2020/omni-ime-repo/releases/download/asr-models-v1/org.omniime.asr.sensevoice-small-int8-2025.09.09.zip",
+          "archive_format": "zip",
+          "size_bytes": 159593232,
+          "sha256": "4dd6925a3dfff7b3d4a3162145900c0b448a3dd7461b98899ec370b2c7bc0743",
+          "signature": "ed25519:omniime-official-2026:Mjzyl/R3IFrmqbQlkWG8ZnZITbkiwxmjioMGLbLDgAjb7cvFA594XqqmGX3x8xNrsSj+S4Wa/TY0MWKD5FzaCQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 380
+          },
+          "meta_preview": {
+            "engine": "sherpa_onnx",
+            "model_family": "sense_voice",
+            "decoding_mode": "vad_chunked_offline",
+            "languages": [
+              "zh",
+              "en",
+              "ja",
+              "ko",
+              "yue"
+            ],
+            "sample_rate": 16000,
+            "quantization": "int8",
+            "supports_hotwords": false,
+            "has_builtin_punctuation": true,
+            "has_builtin_itn": true,
+            "estimated_peak_ram_mb": 380,
+            "recommended_tier": [
+              "desktop",
+              "android_flagship",
+              "android_mid"
+            ],
+            "resumable": true,
+            "files": {
+              "model": "model.int8.onnx",
+              "tokens": "tokens.txt",
+              "vad": "silero_vad.onnx"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.asr.zipformer-zh-en-streaming-int8",
+      "resource_type": "asr_model",
+      "name": "Streaming Zipformer 中英流式 (int8)",
+      "summary": "Sherpa-ONNX 中英双语流式 Zipformer Transducer 模型（移动端优化版），支持实时逐字上屏与热词增强（Hotwords），低内存占用，含 Silero VAD。",
+      "author": "k2-fsa / Sherpa-ONNX (OmniIME Packaged)",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/k2-fsa/sherpa-onnx",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "asr",
+        "sherpa-onnx",
+        "zipformer",
+        "streaming",
+        "zh-en",
+        "hotwords",
+        "int8",
+        "vad"
+      ],
+      "latest_version": "2023.02.20",
+      "releases": [
+        {
+          "version": "2023.02.20",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Initial Streaming Zipformer bilingual zh-en (2023-02-20 mobile) int8 package with bundled Silero VAD.",
+          "manifest_url": "packages/asr_model/org.omniime.asr.zipformer-zh-en-streaming-int8/2023.02.20/manifest.json",
+          "download_url": "https://github.com/powerAn2020/omni-ime-repo/releases/download/asr-models-v1/org.omniime.asr.zipformer-zh-en-streaming-int8-2023.02.20.zip",
+          "archive_format": "zip",
+          "size_bytes": 106834700,
+          "sha256": "dcab386891d24c9b0080da185c488e4d82f207ce62ddfec89bd3deb1f443a990",
+          "signature": "ed25519:omniime-official-2026:XAghzZbMkdHgU0+Vp0nLD9WWMClgQIISuvUqlbnXpy9N4nqOgTq76dM9uMHJXTyUjdmh+bkPcIPPhAdep7yiCA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 190
+          },
+          "meta_preview": {
+            "engine": "sherpa_onnx",
+            "model_family": "zipformer",
+            "decoding_mode": "true_streaming",
+            "languages": [
+              "zh",
+              "en"
+            ],
+            "sample_rate": 16000,
+            "quantization": "int8",
+            "supports_hotwords": true,
+            "has_builtin_punctuation": false,
+            "has_builtin_itn": false,
+            "estimated_peak_ram_mb": 190,
+            "recommended_tier": [
+              "android_low",
+              "android_mid",
+              "desktop"
+            ],
+            "resumable": true,
+            "files": {
+              "encoder": "encoder.int8.onnx",
+              "decoder": "decoder.onnx",
+              "joiner": "joiner.int8.onnx",
+              "tokens": "tokens.txt",
+              "vad": "silero_vad.onnx"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.emoji.kaomoji-pro",
+      "resource_type": "emoji",
+      "name": "颜文字大全 Pro",
+      "summary": "精选 72 组高频二次元与日常颜文字，涵盖开心、撒娇、惊讶、委屈、摸鱼、致敬、吐槽七大场景，支持中文与拼音检索。",
+      "author": "OmniIME Team",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "emoji",
+        "kaomoji",
+        "chinese",
+        "pinyin"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official emoji/symbol pack release.",
+          "manifest_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/manifest.json",
+          "download_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/org.omniime.emoji.kaomoji-pro-1.0.0.omniemoji",
+          "archive_format": "zip",
+          "size_bytes": 5655,
+          "sha256": "d1abf4a22556d67bd37925d655f8b92fa0a4044f3922dcc677510edd00b403bd",
+          "signature": "ed25519:omniime-official-2026:TeP/2ScbIvbCVNluvO1HfeA7WsY+MUnRhWGeawYOI2zfGluJEn7zZ6dtpSsB5i7EzUQ993pjG76u7Gt0qSKEDg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "pack_id": "org.omniime.emoji.kaomoji-pro",
+            "kind": "kaomoji",
+            "category_count": 7,
+            "entry_count": 72
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.emoji.social-zh-pack",
+      "resource_type": "emoji",
+      "name": "高频社交与办公 Emoji 精选",
+      "summary": "精选 88 个中文日常聊天、职场协作、节日祝福与吃喝玩乐高频 Emoji，内置完整中文语义与拼音关键词。",
+      "author": "OmniIME Team",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "emoji",
+        "social",
+        "office",
+        "chinese"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official emoji/symbol pack release.",
+          "manifest_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/manifest.json",
+          "download_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/org.omniime.emoji.social-zh-pack-1.0.0.omniemoji",
+          "archive_format": "zip",
+          "size_bytes": 5823,
+          "sha256": "186cbbede6029b3c641eee166f2a3930ecbce8131c26a2c8cb799f82c6632206",
+          "signature": "ed25519:omniime-official-2026:Jun9EE31jlKuuVIpLd1XIbVNXJBgzwVDuEQjPFcq/l3DT3eZkTokWfnCQws45qVEb//WY2ZLiv+gwYnanQ3GBg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "pack_id": "org.omniime.emoji.social-zh-pack",
+            "kind": "emoji",
+            "category_count": 4,
+            "entry_count": 88
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.emoji.tech-math-symbols",
+      "resource_type": "emoji",
+      "name": "数学逻辑与工程符号集",
+      "summary": "收录 98 个数理逻辑、箭头流向、希腊字母、货币单位与快捷键按键标识，满足程序员、科研与技术文档写作需求。",
+      "author": "OmniIME Team",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "emoji",
+        "symbols",
+        "math",
+        "engineering",
+        "geek"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official emoji/symbol pack release.",
+          "manifest_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/manifest.json",
+          "download_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/org.omniime.emoji.tech-math-symbols-1.0.0.omniemoji",
+          "archive_format": "zip",
+          "size_bytes": 4968,
+          "sha256": "286ec280aa6f16622dda07727d12bc1ff9bda7c61e14c309191d8f211ec8c4f7",
+          "signature": "ed25519:omniime-official-2026:Ui2/FWKiMdUalmWGr/A+CO0Ys+XPnDfLoT0wDlrUcjIPtuwLBUk61m+Ytcz4Fi58ASqnPrNqzBzqBqg5zsfEBw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "pack_id": "org.omniime.emoji.tech-math-symbols",
+            "kind": "emoji",
+            "category_count": 5,
+            "entry_count": 98
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.layout.coder-symbols",
+      "resource_type": "keyboard_layout",
+      "name": "程序员全符号编程键盘",
+      "summary": "专为代码编写与命令行输入优化的四行全符号面板，内置成对括号、双字符运算符及桌面半角标点覆盖。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "keyboard_layout",
+        "symbols",
+        "coding",
+        "programmer"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official keyboard layout package release.",
+          "manifest_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/manifest.json",
+          "download_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/org.omniime.layout.coder-symbols-1.0.0.omnilayout",
+          "archive_format": "zip",
+          "size_bytes": 2236,
+          "sha256": "6360d45ca414c7d18afa624ffb3c02a69980113a6eb4c85ad1c516326e7cc448",
+          "signature": "ed25519:omniime-official-2026:e3l04ZWsOSYPHE2h6Cbi1Ucvk6wbMq++2L52qs+Tnb8ufWw0xoBmRsTBPLO3Ay52v+vMyTBxoVHbk/nXhnU0Aw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "layout_id": "org.omniime.layout.coder-symbols",
+            "target_panel": "symbols",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.layout.numpad-pro",
+      "resource_type": "keyboard_layout",
+      "name": "专业数字九宫与财务符号键盘",
+      "summary": "高效四行数字九宫格面板，集成四则运算、小数点、冒号、百分号、人民币与美元货币符号及 Tab/Backspace/Enter 控制键。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "keyboard_layout",
+        "number",
+        "numpad",
+        "finance"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official keyboard layout package release.",
+          "manifest_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/manifest.json",
+          "download_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/org.omniime.layout.numpad-pro-1.0.0.omnilayout",
+          "archive_format": "zip",
+          "size_bytes": 1793,
+          "sha256": "b43078418864bb4c2235f234f3fb67d3ed057f934813f903ef6d1815ab09c52b",
+          "signature": "ed25519:omniime-official-2026:b1XpDy7DfSvEb+g/SnX0idDixefl01d3q3JiL3a7QW5bcDm7VD/2CPSDv4jMmKOYBQsKA/OQUC5dmijBSqJxBA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "layout_id": "org.omniime.layout.numpad-pro",
+            "target_panel": "number",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.layout.vim-terminal",
+      "resource_type": "keyboard_layout",
+      "name": "Vim / SSH 终端效率布局",
+      "summary": "面向 SSH 远程运维与 Vim 编辑的触控终端布局，提供完整 Esc/Tab/Ctrl+C/D/R/Home/End/方向键工具栏与紧凑四行键位。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "keyboard_layout",
+        "terminal",
+        "vim",
+        "ssh"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official keyboard layout package release.",
+          "manifest_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/manifest.json",
+          "download_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/org.omniime.layout.vim-terminal-1.0.0.omnilayout",
+          "archive_format": "zip",
+          "size_bytes": 2291,
+          "sha256": "5496f6984d33070641e95c83b934adbbc18db5d6a37bc85d9eabb380c8d655c8",
+          "signature": "ed25519:omniime-official-2026:oHJzZr/7nxXi4YTUrEBIijNZY2I9b36sS8y/9T3HKgRi15UaYh5y3TlW5QQpKD2gLfv1LT5QGdM6lsXwrIPeBg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "layout_id": "org.omniime.layout.vim-terminal",
+            "target_panel": "terminal",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dict.finance",
+      "resource_type": "lexicon",
+      "name": "金融财经与会计词库",
+      "summary": "涵盖财务报表、会计准则、财税审计、资本市场投资与宏观金融的高频财经词库。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "lexicon",
+        "zh-CN",
+        "finance"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official lexicon package release.",
+          "manifest_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/manifest.json",
+          "download_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/org.omniime.dict.finance-1.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 3963,
+          "sha256": "16d964def184b9fa3cd583fdf98c4e0c8a1cd4f9943870e545a82b182b8b708c",
+          "signature": "ed25519:omniime-official-2026:Aq4bAOLRfF3XP1e+TLt/d8P6aLiZFKcSSw6Ee3fgDPArqXp+Pde1k1mbIaaFo5GCBHW19JyunZg5xkkNeW8BBQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "subtype": "odict_l1",
+            "pack_id": "finance",
+            "entry_file": "finance.odict",
+            "word_count": 135,
+            "language": "zh-CN",
+            "auto_enable": true,
+            "lan_sync_eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dict.it-programming",
+      "resource_type": "lexicon",
+      "name": "IT 与编程专业词库",
+      "summary": "涵盖软件工程、人工智能、大模型、云原生、Rust、Linux、Git 与数据库等领域高频专业术语。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "lexicon",
+        "zh-CN",
+        "it-programming"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official lexicon package release.",
+          "manifest_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/manifest.json",
+          "download_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/org.omniime.dict.it-programming-1.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 4625,
+          "sha256": "7224b321354531310c3a57747f5f360065767a2a0d6827b2b57f291e2ed929b1",
+          "signature": "ed25519:omniime-official-2026:lZC0TgLL90gkuHKhwcc1bq0vmUNAYi8vlujBcnyMH7X+9X33K+f+bsQNbKschKwxzWkENpMEqVlwga9e0ASQDw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "subtype": "odict_l1",
+            "pack_id": "it_programming",
+            "entry_file": "it_programming.odict",
+            "word_count": 167,
+            "language": "zh-CN",
+            "auto_enable": true,
+            "lan_sync_eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dict.legal",
+      "resource_type": "lexicon",
+      "name": "法律法规与合同词库",
+      "summary": "涵盖民商合同、知识产权、诉讼仲裁、数据合规、劳动法与刑法等法律实务高频词库。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "lexicon",
+        "zh-CN",
+        "legal"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official lexicon package release.",
+          "manifest_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/manifest.json",
+          "download_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/org.omniime.dict.legal-1.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 3852,
+          "sha256": "310a726ded36679e2de5a19bc2642deff2289973933e9a97cb5e5ba094b3cabc",
+          "signature": "ed25519:omniime-official-2026:xwJJhVzfoeL37ic0YuTSp6BQOq7izMVDE4OgQL895FYm7L9hABIOKAdeLlWNvb7ZuChl5wCXQEBlOUa6mZvGDg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "subtype": "odict_l1",
+            "pack_id": "legal",
+            "entry_file": "legal.odict",
+            "word_count": 135,
+            "language": "zh-CN",
+            "auto_enable": true,
+            "lan_sync_eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dict.medicine",
+      "resource_type": "lexicon",
+      "name": "临床医学与药学词库",
+      "summary": "涵盖临床疾病症状、人体解剖生理、医学检验影像与常用处方药名的专业医学词库。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "lexicon",
+        "zh-CN",
+        "medicine"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official lexicon package release.",
+          "manifest_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/manifest.json",
+          "download_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/org.omniime.dict.medicine-1.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 4187,
+          "sha256": "e1967c3fbe05cad3f34d644d2e9da4d28e3d93c2a9c447c0bb11dd92037e8d0d",
+          "signature": "ed25519:omniime-official-2026:msJFFY5piBO52HkQzP15lkVMOloEqDO0ZbangTOxI6mtlkheimLgEdz1JHS5qe++48eHnuKCa3/+q8Wd56ugBA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "subtype": "odict_l1",
+            "pack_id": "medicine",
+            "entry_file": "medicine.odict",
+            "word_count": 143,
+            "language": "zh-CN",
+            "auto_enable": true,
+            "lan_sync_eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.dict.poetry-idioms",
+      "resource_type": "lexicon",
+      "name": "诗词名句与高频成语词库",
+      "summary": "精选高频经典成语与千古传诵诗词名句，提升文学写作与日常表达整句输入效率。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "lexicon",
+        "zh-CN",
+        "poetry-idioms"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official lexicon package release.",
+          "manifest_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/manifest.json",
+          "download_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/org.omniime.dict.poetry-idioms-1.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 5551,
+          "sha256": "eb55e562ba0e76fc834aecd025530346ebb1426dc9dba31f38b0d8c77efabc70",
+          "signature": "ed25519:omniime-official-2026:gpi62s7klACCI9x1WDVveBtBTLoaAdaOwetDMTslrREFBMktZPWtlxPWM9XSO8h93kUvIf9zE/9XFSU/HsszDw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "subtype": "odict_l1",
+            "pack_id": "poetry_idioms",
+            "entry_file": "poetry_idioms.odict",
+            "word_count": 167,
+            "language": "zh-CN",
+            "auto_enable": true,
+            "lan_sync_eligible": true
+          }
+        }
+      ]
+    },
     {
       "id": "org.omniime.ai-inline-assist",
       "resource_type": "plugin",
@@ -23,14 +839,14 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-05T01:43:13Z",
-          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/org.omniime.ai-inline-assist-1.0.0.omniplugin",
           "archive_format": "zip",
-          "size_bytes": 67894,
-          "sha256": "8e7dfd8887f1ffd53a4171d699779516ff24c0a37a8322584fabbc2b470d7aeb",
-          "signature": "ed25519:omniime-official-2026:S3hgG0WFbt3MlnySdvdszT1gksYPXF2vJgqBHxor4xuYgzm+inPuGH+jjqPSNJg8ALWZE43iCYrG+v9jfidUAA==",
+          "size_bytes": 71806,
+          "sha256": "5d1bb99bbd926c4b7ac27c9f879e6548172dcca458db180ee9acafa6f8f1d121",
+          "signature": "ed25519:omniime-official-2026:6o+RyqpeLd2w4Jd+P2m/PbH5CwLqkD9Jl1/Ba8Ypm7ub7IhBFlhpxf5MfOghuSpw7cs/6R226tlo1B+OwOnhAA==",
           "compatibility": {
             "min_app_version": "0.1.0",
             "max_app_version": null,
@@ -73,14 +889,14 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-05T01:43:13Z",
-          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/org.omniime.calc-evaluator-1.0.0.omniplugin",
           "archive_format": "zip",
-          "size_bytes": 70172,
-          "sha256": "82988eba7e0641d50523c8f51c9157894dd06ae6becf8b5e58d891e077e9e0a3",
-          "signature": "ed25519:omniime-official-2026:4IjwflQGWunUFGQ6vO1OCKcZ72Z1nZrsDyPj/oDDUsywb8gi0iFjTj2iKSrZrTamQhsfNHsAYqxpSOjB9dzABQ==",
+          "size_bytes": 71827,
+          "sha256": "ec03130c8dcbd148ba177f1c14ae29370bd42434c93d8b17ef946f43e16f2972",
+          "signature": "ed25519:omniime-official-2026:l81Hcwfph+VGbQ9AA5Uauf3nzcOYiPzcp0VIxmJQhXbhwCkkRhO2HaLabc2/JAy9c2r1AK8JHG8ns/jc0L9sDw==",
           "compatibility": {
             "min_app_version": "0.1.0",
             "max_app_version": null,
@@ -123,14 +939,64 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-05T01:43:13Z",
-          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/org.omniime.clip-cleaner-1.0.0.omniplugin",
           "archive_format": "zip",
-          "size_bytes": 110485,
-          "sha256": "4ddbf2dc65b06f6dc4e0d15ff870d17a373a3d7f01dfe86ad498223385e9f660",
-          "signature": "ed25519:omniime-official-2026:YoAMhz7zRYATogCkkNE1uy4bWls5bofsSP9tgx1TVAOOl5sMTNAraU+ut6Suzw8lfwlLHimuBVgj8iWO7hZHAA==",
+          "size_bytes": 113314,
+          "sha256": "518154327d3f59b9e5416494e88033a7f78c8cd511b2d0fbd56e7fa70747f7ca",
+          "signature": "ed25519:omniime-official-2026:EhfjBAw2/jN1j3a/nkEw4LrjOUQpUUvzteLu1ZVL+7DU2r1IksnRDUpGfcKC8Btxodl5SNX3V16/+hwgrB/aCw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.cn-finance-date",
+      "resource_type": "plugin",
+      "name": "日期与中文大写金额",
+      "summary": "人民币中文大写金额转换、公历日期格式化与 Unix 时间戳双向换算",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "cn-finance-date"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
+          "manifest_url": "packages/plugin/org.omniime.cn-finance-date/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.cn-finance-date/1.0.0/org.omniime.cn-finance-date-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 44252,
+          "sha256": "134aace099e20c197d241799aded8000e7c2ccd733515c82cc6981587c8d4756",
+          "signature": "ed25519:omniime-official-2026:gmMlEbd+8txLJbMto4cdHHnfVDicybQQDGHHEld8n5F93J2WVao0+A1pkqgH3aFrWZScUemdp5BAhL/OGX6oDA==",
           "compatibility": {
             "min_app_version": "0.1.0",
             "max_app_version": null,
@@ -173,14 +1039,14 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-05T01:43:13Z",
-          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/org.omniime.dev-toolkit-1.0.0.omniplugin",
           "archive_format": "zip",
-          "size_bytes": 41949,
-          "sha256": "466a49675d625657c306a23a220891992f3ee8f133f8fe1de8eb67d8eef85309",
-          "signature": "ed25519:omniime-official-2026:t44o8dGYAMjTofR6gITv7eYJIGauXASoP2kly6DpN1UZY5tuDLn7F7LZ7+E4gw2NQwH/zb2srdM0aER57oRbBg==",
+          "size_bytes": 43730,
+          "sha256": "191cb4ae3c6dfc63095ec6e10600ab10c6a41f2f46f8dd81c366d49e966e5e2d",
+          "signature": "ed25519:omniime-official-2026:wbyEJcfFP8whioNeRqTM4QA7FD9+2mPlVvk1Ejb8ZOca/i3qaiAYZzb6bDy/JSkeqJS03o18ZNYBZqI0gqWIAw==",
           "compatibility": {
             "min_app_version": "0.1.0",
             "max_app_version": null,
@@ -223,14 +1089,14 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-05T01:43:13Z",
-          "changelog": "Initial release migrated to OmniIME official online repository.",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.emoji-search/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.emoji-search/1.0.0/org.omniime.emoji-search-1.0.0.omniplugin",
           "archive_format": "zip",
-          "size_bytes": 42173,
-          "sha256": "4a423b7e16ce8d3919d23587e21b639773bc6a705852719c027a236dd880cbf2",
-          "signature": "ed25519:omniime-official-2026:sO0vaUXIIfD0vAV5RSN55MJ94mOHA0a/sBONEoRnCtjR5JHXLlGsMnCn+6JA7DQXjF6PXq3+BQg2pDLpxybLAQ==",
+          "size_bytes": 43983,
+          "sha256": "652c862952d58309e76849263c1071426d8c42d3b461117f094d46d875af041a",
+          "signature": "ed25519:omniime-official-2026:HK3j8X9slFTc1DYI6E007Wu7g2MTWA2EqNdqKZ65M+E0Ex4b8fWZI7z2txlMsUauUYa2BDKKrIKrJwwhzSELDQ==",
           "compatibility": {
             "min_app_version": "0.1.0",
             "max_app_version": null,
@@ -250,6 +1116,414 @@
             "runtime": "wasm",
             "api_version": "1.2",
             "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.text-case-tools",
+      "resource_type": "plugin",
+      "name": "代码命名与文本格式化",
+      "summary": "代码命名风格互转（camel/Pascal/snake/kebab/SCREAMING）与剪贴板文本/JSON 格式化",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "clipboard",
+        "text-case-tools"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
+          "manifest_url": "packages/plugin/org.omniime.text-case-tools/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.text-case-tools/1.0.0/org.omniime.text-case-tools-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 44426,
+          "sha256": "4e00966af7263abb805bcf6300eff61127337b6dfb3d54e6b0597c3fd484e1a5",
+          "signature": "ed25519:omniime-official-2026:Dgp+Tpa7AUyHWzXVqFshVx021phu5k3IMI0wFr+1R/dF2tNfWS2ZE/pzj1JhZLKBIE2ECxBpPBHh1xkXVfPNAw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.unit-converter",
+      "resource_type": "plugin",
+      "name": "单位与颜色换算",
+      "summary": "长度、质量、温度、存储容量与 CSS 颜色格式实时互转",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "wasm",
+        "command-palette",
+        "clipboard",
+        "unit-converter"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official plugin release on OmniIME repository.",
+          "manifest_url": "packages/plugin/org.omniime.unit-converter/1.0.0/manifest.json",
+          "download_url": "packages/plugin/org.omniime.unit-converter/1.0.0/org.omniime.unit-converter-1.0.0.omniplugin",
+          "archive_format": "zip",
+          "size_bytes": 66309,
+          "sha256": "61f1bf5a7bee0d6cbdf999c0b97e0fbec43f5ac695bbe2138e6bded86686d5c2",
+          "signature": "ed25519:omniime-official-2026:pDET3NUnaW8piqZhkSjKsTTSf5IPqijs6LcJh1pEg8Dv+cYpD0rZHr/YvZwvRTWeUrW4Xly+ldv0oT/M33N4Ag==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": "1.2",
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "runtime": "wasm",
+            "api_version": "1.2",
+            "default_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.catppuccin-latte",
+      "resource_type": "skin",
+      "name": "Catppuccin Latte · 拿铁浅色",
+      "summary": "经典 Catppuccin Latte 柔和奶油浅色配色，低饱和粉彩点缀，久看舒适不刺眼。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "light",
+        "catppuccin",
+        "pastel",
+        "latte"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/org.omniime.skin.catppuccin-latte-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1464,
+          "sha256": "65ba5d2995ca1dc39c764ed074fcc2a155b3419a35fac9673cae441183ec56a6",
+          "signature": "ed25519:omniime-official-2026:vljfWaYcrv9Vj3DUud7nBhvQFenuwd2N/Tk+A/0KrvIH6lY3On7NcNCQ8sDkyohqY4Z96LQiovz7A3kS0eXfCw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.catppuccin-latte",
+            "default_mode": "light",
+            "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.catppuccin-mocha",
+      "resource_type": "skin",
+      "name": "Catppuccin Mocha · 摩卡深色",
+      "summary": "深邃温润的 Mocha 摩卡基底搭配薰衣草紫与淡紫高亮，极客桌面首选深色皮肤。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "dark",
+        "catppuccin",
+        "mocha",
+        "mauve"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/org.omniime.skin.catppuccin-mocha-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1452,
+          "sha256": "20aaa9a64b6a3a1be41bd8c644675f516bae385239294b7fa9bb35311f849ee3",
+          "signature": "ed25519:omniime-official-2026:f/NjNtGFA4Y1uCQ8J0I9Z9Gi6eMtomPAYimrPJEe4YRj+umGQW0iMXnKnhxm+W0dTUY00HX1sYkmqZGqiR8pAg==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.catppuccin-mocha",
+            "default_mode": "dark",
+            "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.nord-frost",
+      "resource_type": "skin",
+      "name": "Nord Frost · 北欧极光",
+      "summary": "Nord 极地石板灰与冰川极光蓝搭配，冷峻克制、层次分明的高对比度极客主题。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "dark",
+        "nord",
+        "frost",
+        "arctic"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/org.omniime.skin.nord-frost-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1445,
+          "sha256": "0a2f383ffec31078a902326d21d3019c7c028a13a1dc733f62c1f43a4143204a",
+          "signature": "ed25519:omniime-official-2026:uPOywbP8Tpjr07e230vj9ghBrZ6IeQ57bHUIINEDC+qx+tI51CqTmcknbxFZVv4uv3OvLFtiukb4AOQRXd83Bw==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.nord-frost",
+            "default_mode": "dark",
+            "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.oled-pure-black",
+      "resource_type": "skin",
+      "name": "OLED 纯黑极简",
+      "summary": "专为 OLED 屏幕打造的 #000000 纯黑底色皮肤，极致省电且具备超高文字对比度。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "dark",
+        "oled",
+        "pure-black",
+        "high-contrast"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/org.omniime.skin.oled-pure-black-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1436,
+          "sha256": "5770a071d260304190ffdcf4631d5c66f34494c26455c1711c828e53c15386c2",
+          "signature": "ed25519:omniime-official-2026:7m6nezGZPget5uCAHscuYpoYJAhSIFUyXAfybAj1EBxq9BYGpBIgMqx8ORrquMCWkOjNKiYUaQbqwxUJiTEUDQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.oled-pure-black",
+            "default_mode": "dark",
+            "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.sakura-soft",
+      "resource_type": "skin",
+      "name": "落樱微粉 · 柔光",
+      "summary": "浅樱花瓣粉与暖白奶油质感按键，温和清透，兼具优雅与清晰可读性。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "light",
+        "sakura",
+        "pink",
+        "pastel"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/org.omniime.skin.sakura-soft-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1465,
+          "sha256": "5e8e614815228b725d53af112ad56908dd71d7b3a65eb61d1f2c06174882c916",
+          "signature": "ed25519:omniime-official-2026:E13p5R27Vp5QnuwR+ECUiflCmir5QN28tAFLQACJ6xoA/00UBnklW3Qbn9EjwEehzE0kTV4t/FD83k0+vy9fBQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.sakura-soft",
+            "default_mode": "light",
+            "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.skin.solarized-light",
+      "resource_type": "skin",
+      "name": "Solarized Light · 护眼经典",
+      "summary": "基于 Ethan Schoonover 经典 Solarized 暖羊皮纸与青蓝科学配色，降低视觉疲劳。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "skin",
+        "light",
+        "solarized",
+        "eye-care",
+        "classic"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "published_at": "2026-12-06T10:09:45Z",
+          "changelog": "Official skin theme package release.",
+          "manifest_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/manifest.json",
+          "download_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/org.omniime.skin.solarized-light-1.0.0.omniskin",
+          "archive_format": "zip",
+          "size_bytes": 1457,
+          "sha256": "70adbfefcea3d7ba29cecbd8502dfcd300ea22365c7cd4d37a2dbcf2665f2b71",
+          "signature": "ed25519:omniime-official-2026:10DwiEl7L1XtEK2Eaf8Yk4HtnBm5flNIY3dVeiU+FO7TmoM0c35a6E3Xwg1DTDXpoIT33sK5qSaCt/0PPtKqBQ==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "any"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "skin_id": "org.omniime.skin.solarized-light",
+            "default_mode": "light",
+            "supports_dark_mode": true
           }
         }
       ]

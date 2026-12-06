@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.dict.finance",
+  "resource_type": "lexicon",
+  "name": "金融财经与会计词库",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "涵盖财务报表、会计准则、财税审计、资本市场投资与宏观金融的高频财经词库。",
+  "usage_guide": "",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 7035,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "finance.odict",
+      "sha256": "3a871d2ca2825effc7331ccfc73f554e9a763ae84f55fc8a8164a2cb2afd8f00",
+      "size_bytes": 5935
+    }
+  ],
+  "meta": {
+    "subtype": "odict_l1",
+    "pack_id": "finance",
+    "entry_file": "finance.odict",
+    "word_count": 135,
+    "language": "zh-CN",
+    "auto_enable": true,
+    "lan_sync_eligible": true
+  }
+}
