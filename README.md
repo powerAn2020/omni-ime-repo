@@ -8,7 +8,7 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 
 ---
 
-## 六大资源总览（共 28 项）
+## 六大资源总览（共 29 项）
 
 ### 1. 扩展插件（`plugin` · `.omniplugin`）
 
@@ -22,6 +22,7 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 | `org.omniime.emoji-search` | Emoji 与颜文字检索 | `1.0.0` | `sources/plugins/emoji-search` |
 | `org.omniime.text-case-tools` | 代码命名与文本格式化 | `1.0.0` | `sources/plugins/text-case-tools` |
 | `org.omniime.unit-converter` | 单位与颜色换算 | `1.0.0` | `sources/plugins/unit-converter` |
+| `org.omniime.webdav-backup` | WebDAV 云端备份 | `1.0.0` | `sources/plugins/webdav-backup` |
 
 ### 2. 领域词库（`lexicon` · `.zip` / `OMNIODIC` v1 `.odict`）
 

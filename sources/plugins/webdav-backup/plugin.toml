@@ -1,0 +1,144 @@
+[package]
+id = "org.omniime.webdav-backup"
+name = "WebDAV 云端备份"
+version = "1.0.0"
+api_version = "1.3"
+entry = "target/wasm32-wasip2/release/webdav_backup.wasm"
+runtime = "wasm"
+enabled = false
+author = "OmniIME Team"
+license = "Apache-2.0 OR MIT"
+summary = "通过 WebDAV 备份与恢复用户词库、置顶短语及输入法配置（支持可选端到端加密）"
+usage_guide = "在插件设置中填写 WebDAV 地址（支持坚果云、Nextcloud、局域网 NAS / Alist 等）、账号密码与可选加密密码后，即可在设置弹窗点击「测试连接」「立即备份」或「恢复」。"
+
+[permissions]
+clipboard_read = false
+clipboard_write = false
+kv_storage = true
+local_llm_access = false
+network_allowlist = []
+backup_export = true
+backup_import = true
+user_configured_endpoint_key = "webdav_url"
+
+[[settings]]
+key = "webdav_url"
+label = "WebDAV 服务地址"
+description = "支持公网 HTTPS 或局域网 NAS / Alist 地址（绑定同源访问，不向第三方主机发请求）"
+kind = "string"
+default = ""
+placeholder = "https://dav.jianguoyun.com/dav/ 或 http://192.168.1.100:5005/dav"
+group = "连接设置"
+
+[[settings]]
+key = "username"
+label = "账号"
+description = "WebDAV 登录用户名或邮箱"
+kind = "string"
+default = ""
+placeholder = "user@example.com"
+group = "连接设置"
+
+[[settings]]
+key = "password"
+label = "密码 / 应用密码"
+description = "仅保存在本机，不会上传到云端或跨设备同步"
+kind = "secret"
+default = ""
+placeholder = "WebDAV 密码或应用专用密码"
+sensitive = true
+group = "连接设置"
+
+[[settings]]
+key = "remote_dir"
+label = "远端备份目录"
+description = "位于 WebDAV 服务地址下的相对目录路径"
+kind = "string"
+default = "OmniIME/backups"
+placeholder = "OmniIME/backups"
+group = "连接设置"
+
+[[settings]]
+key = "backup_password"
+label = "备份加密密码（可选）"
+description = "填写后使用 XChaCha20-Poly1305 端到端加密为 .omnibak；留空则保存为明文压缩 .json.gz"
+kind = "secret"
+default = ""
+placeholder = "留空表示不加密，新设备恢复时需输入相同密码"
+sensitive = true
+group = "加密与安全"
+
+[[settings]]
+key = "include_lexicon"
+label = "备份用户词库"
+description = "包含自造词、词频权重与自定义短语"
+kind = "boolean"
+default = true
+group = "备份内容"
+
+[[settings]]
+key = "include_snippets"
+label = "备份置顶短语"
+description = "包含常用模板与触发短语（不含剪贴板历史）"
+kind = "boolean"
+default = true
+group = "备份内容"
+
+[[settings]]
+key = "include_settings"
+label = "备份输入法与插件设置"
+description = "包含输入法偏好与非敏感配置（自动剔除所有密码与 API 密钥）"
+kind = "boolean"
+default = true
+group = "备份内容"
+
+[[settings]]
+key = "restore_mode"
+label = "恢复冲突策略"
+description = "选择从云端恢复时如何处理本地已有词库与配置"
+kind = "select"
+default = "merge"
+group = "恢复与保留"
+options = [
+  { value = "merge", label = "智能合并（保留本地新增词频与密钥）" },
+  { value = "overwrite", label = "覆盖本地（以快照为准，仍保留本机密钥与连接配置）" },
+]
+
+[[settings]]
+key = "max_backups"
+label = "最大保留快照数"
+description = "超过上限后自动清理最旧快照；设为 0 表示不自动删除"
+kind = "number"
+default = 10
+min = 0
+max = 100
+group = "恢复与保留"
+
+[[actions]]
+id = "test_connection"
+label = "测试连接"
+description = "验证 WebDAV 连通性、账号认证与目录可访问性"
+group = "备份与恢复"
+timeout_ms = 20000
+
+[[actions]]
+id = "backup_now"
+label = "立即备份"
+description = "立即导出核心输入法资产并上传新快照"
+group = "备份与恢复"
+timeout_ms = 60000
+
+[[actions]]
+id = "restore_latest"
+label = "恢复最新备份"
+description = "从 WebDAV 下载最新快照并应用到本地"
+group = "备份与恢复"
+confirm_message = "确定要从 WebDAV 下载最新备份快照并按当前恢复模式应用到本地吗？"
+timeout_ms = 60000
+
+[[actions]]
+id = "list_backups"
+label = "选择历史快照恢复"
+description = "拉取远端快照列表并指定任意版本恢复"
+group = "备份与恢复"
+timeout_ms = 30000
