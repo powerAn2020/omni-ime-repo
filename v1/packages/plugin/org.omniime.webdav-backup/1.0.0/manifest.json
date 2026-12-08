@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.webdav-backup",
+  "resource_type": "plugin",
+  "name": "WebDAV 云端备份",
+  "version": "1.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "通过 WebDAV 备份与恢复用户词库、置顶短语及输入法配置（支持可选端到端加密）",
+  "usage_guide": "在插件设置中填写 WebDAV 地址（支持坚果云、Nextcloud、局域网 NAS / Alist 等）、账号密码与可选加密密码后，即可在设置弹窗点击「测试连接」「立即备份」或「恢复」。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 192765,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": "1.3",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "main.wasm",
+      "sha256": "c1bfebd9ca7476a6f90330b8179c9c4ab8b28b1d55aa051aa33bfa5e77fa114e",
+      "size_bytes": 187094
+    },
+    {
+      "path": "plugin.toml",
+      "sha256": "33f7b51a79ed1111181da33644fd0ed848aa05a45177f4262f1f67bb7a86bf46",
+      "size_bytes": 4319
+    }
+  ],
+  "meta": {
+    "runtime": "wasm",
+    "api_version": "1.3",
+    "default_enabled": false
+  }
+}
