@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo_id": "official",
-  "generated_at": "2026-12-08T11:41:26Z",
+  "generated_at": "2026-12-24T08:16:30Z",
   "packages": [
     {
       "id": "org.omniime.asr.paraformer-zh-small-int8",
@@ -253,7 +253,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/org.omniime.emoji.kaomoji-pro-1.0.0.omniemoji",
@@ -304,7 +304,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/org.omniime.emoji.social-zh-pack-1.0.0.omniemoji",
@@ -356,7 +356,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/org.omniime.emoji.tech-math-symbols-1.0.0.omniemoji",
@@ -407,7 +407,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/org.omniime.layout.coder-symbols-1.0.0.omnilayout",
@@ -461,7 +461,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/org.omniime.layout.numpad-pro-1.0.0.omnilayout",
@@ -515,7 +515,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/org.omniime.layout.vim-terminal-1.0.0.omnilayout",
@@ -568,7 +568,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/org.omniime.dict.finance-1.0.0.zip",
@@ -622,7 +622,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/org.omniime.dict.it-programming-1.0.0.zip",
@@ -676,7 +676,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/org.omniime.dict.legal-1.0.0.zip",
@@ -730,7 +730,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/org.omniime.dict.medicine-1.0.0.zip",
@@ -784,7 +784,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/org.omniime.dict.poetry-idioms-1.0.0.zip",
@@ -839,7 +839,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.ai-inline-assist/1.0.0/org.omniime.ai-inline-assist-1.0.0.omniplugin",
@@ -889,7 +889,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.calc-evaluator/1.0.0/org.omniime.calc-evaluator-1.0.0.omniplugin",
@@ -939,7 +939,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.clip-cleaner/1.0.0/org.omniime.clip-cleaner-1.0.0.omniplugin",
@@ -989,7 +989,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.cn-finance-date/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.cn-finance-date/1.0.0/org.omniime.cn-finance-date-1.0.0.omniplugin",
@@ -1039,7 +1039,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.dev-toolkit/1.0.0/org.omniime.dev-toolkit-1.0.0.omniplugin",
@@ -1089,7 +1089,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.emoji-search/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.emoji-search/1.0.0/org.omniime.emoji-search-1.0.0.omniplugin",
@@ -1140,7 +1140,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.text-case-tools/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.text-case-tools/1.0.0/org.omniime.text-case-tools-1.0.0.omniplugin",
@@ -1191,7 +1191,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.unit-converter/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.unit-converter/1.0.0/org.omniime.unit-converter-1.0.0.omniplugin",
@@ -1240,7 +1240,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official plugin release on OmniIME repository.",
           "manifest_url": "packages/plugin/org.omniime.webdav-backup/1.0.0/manifest.json",
           "download_url": "packages/plugin/org.omniime.webdav-backup/1.0.0/org.omniime.webdav-backup-1.0.0.omniplugin",
@@ -1292,7 +1292,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/org.omniime.skin.catppuccin-latte-1.0.0.omniskin",
@@ -1343,7 +1343,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/org.omniime.skin.catppuccin-mocha-1.0.0.omniskin",
@@ -1394,7 +1394,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/org.omniime.skin.nord-frost-1.0.0.omniskin",
@@ -1445,7 +1445,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/org.omniime.skin.oled-pure-black-1.0.0.omniskin",
@@ -1496,7 +1496,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/org.omniime.skin.sakura-soft-1.0.0.omniskin",
@@ -1547,7 +1547,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-08T11:41:26Z",
+          "published_at": "2026-12-24T08:16:30Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/org.omniime.skin.solarized-light-1.0.0.omniskin",
@@ -1573,6 +1573,62 @@
             "skin_id": "org.omniime.skin.solarized-light",
             "default_mode": "light",
             "supports_dark_mode": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "org.omniime.text.daily-zh",
+      "resource_type": "text_model",
+      "name": "日常中文 · 三元语言模型",
+      "summary": "离线中文文本模型，支持拼音候选重排、简拼、整句增强和语音同音字纠正。覆盖日常出行、工作沟通和软件开发。",
+      "author": "OmniIME Team",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "text_model",
+        "daily-zh",
+        "中文输入",
+        "文本增强",
+        "轻量语言模型",
+        "小模型",
+        "语音纠正",
+        "听写",
+        "trigram"
+      ],
+      "latest_version": "2.0.0",
+      "releases": [
+        {
+          "version": "2.0.0",
+          "published_at": "2026-12-24T08:16:30Z",
+          "changelog": "加入 43 万条字级概率记录和上下文同音纠正。",
+          "manifest_url": "packages/text_model/org.omniime.text.daily-zh/2.0.0/manifest.json",
+          "download_url": "packages/text_model/org.omniime.text.daily-zh/2.0.0/org.omniime.text.daily-zh-2.0.0.zip",
+          "archive_format": "zip",
+          "size_bytes": 2158533,
+          "sha256": "cb5f55e25272d2fc6f82a17d9a8a07f93763e6319ce10ebf503f9563e4eb1094",
+          "signature": "ed25519:omniime-official-2026:0QDKH37yFfhVzFZRp/cKNGSe4cGuy3ptv1B1rdElt2tWwpYuW3r3UKd0IPYkg9iradGs0wdzRakI+ztDe7oACA==",
+          "compatibility": {
+            "min_app_version": "0.1.0",
+            "max_app_version": null,
+            "plugin_abi_version": null,
+            "platforms": [
+              "linux",
+              "windows",
+              "android"
+            ],
+            "arch": [
+              "x86_64",
+              "aarch64"
+            ],
+            "min_ram_mb": 0
+          },
+          "meta_preview": {
+            "format": "omni-trigram-v2",
+            "transitions": 72,
+            "voice_correction": true
           }
         }
       ]

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "org.omniime.text.daily-zh",
+  "resource_type": "text_model",
+  "name": "日常中文 · 三元语言模型",
+  "version": "2.0.0",
+  "author": "OmniIME Team",
+  "license": "Apache-2.0 OR MIT",
+  "summary": "离线中文文本模型，支持拼音候选重排、简拼、整句增强和语音同音字纠正。覆盖日常出行、工作沟通和软件开发。",
+  "usage_guide": "安装后，在「语音与文本增强」中选择 daily-zh，按需开启候选重排、简拼、整句或语音预览纠正。需支持文本模型的新版客户端。",
+  "homepage": "https://github.com/powerAn2020/omni-ime-repo",
+  "unpacked_size_bytes": 3506135,
+  "compatibility": {
+    "min_app_version": "0.1.0",
+    "max_app_version": null,
+    "plugin_abi_version": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "arch": [
+      "x86_64",
+      "aarch64"
+    ],
+    "min_ram_mb": 0
+  },
+  "files": [
+    {
+      "path": "NOTICE.txt",
+      "sha256": "253b61a1152dbd590104b24dd6636caabd2061f4a000f6d86bc6c2dfafc5c713",
+      "size_bytes": 2360
+    },
+    {
+      "path": "model.json",
+      "sha256": "b0834101fb1c76cc79a9d91834c012410dde990762b693456a649fee80ef63c1",
+      "size_bytes": 2627
+    },
+    {
+      "path": "zh.olm",
+      "sha256": "c32bb482a44698ae3e95a8f4e56aba19ebc6be9e32e260bce9dfc3b53e704fa0",
+      "size_bytes": 3499628
+    }
+  ],
+  "meta": {
+    "format": "omni-trigram-v2",
+    "transitions": 72,
+    "voice_correction": true
+  }
+}

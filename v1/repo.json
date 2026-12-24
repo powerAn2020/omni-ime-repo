@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo_id": "official",
   "name": "OmniIME 官方资源仓库",
-  "description": "OmniIME 官方插件、领域词库、皮肤主题、表情包、键盘布局与本地语音模型静态仓库",
+  "description": "OmniIME 官方插件、领域词库、皮肤主题、表情包、键盘布局、文本模型与本地语音模型静态仓库",
   "homepage": "https://github.com/powerAn2020/omni-ime-repo",
   "index_url": "index.v1.json",
   "index_sig_url": "index.v1.json.sig",
@@ -15,7 +15,8 @@
     "skin",
     "emoji",
     "keyboard_layout",
-    "asr_model"
+    "asr_model",
+    "text_model"
   ],
   "signing_keys": [
     {
@@ -26,5 +27,5 @@
       "valid_until": null
     }
   ],
-  "updated_at": "2026-12-08T11:41:26Z"
+  "updated_at": "2026-12-24T08:16:30Z"
 }
