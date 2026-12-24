@@ -28,7 +28,7 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 
 REPO_ID = "official"
 REPO_NAME = "OmniIME 官方资源仓库"
-REPO_DESC = "OmniIME 官方插件、领域词库、皮肤主题、表情包、键盘布局与本地语音模型静态仓库"
+REPO_DESC = "OmniIME 官方插件、领域词库、皮肤主题、表情包、键盘布局、文本模型与本地语音模型静态仓库"
 GITHUB_REPO = "powerAn2020/omni-ime-repo"
 HOMEPAGE = f"https://github.com/{GITHUB_REPO}"
 MIRROR_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/main/v1"
@@ -820,6 +820,59 @@ def build_keyboard_layouts(
     return packages
 
 
+def build_text_models(
+    repo_root: Path,
+    v1_dir: Path,
+    priv: Ed25519PrivateKey,
+    now_iso: str,
+    kept_dirs: set[Path],
+) -> list[dict[str, Any]]:
+    packages = []
+    for spec in sorted((repo_root / "sources/text_models").glob("*/package.json")):
+        pkg = read_package_json(spec.parent)
+        data = (spec.parent / "model.json").read_bytes()
+        if len(data) > 4 * 1024 * 1024:
+            raise ValueError(f"Text model too large: {spec}")
+        model = json.loads(data)
+        transitions = model.get("transitions", [])
+        homophones = model.get("homophones", [])
+        if model.get("format") not in {"omni-transition-v1", "omni-trigram-v2"} or not 0 < len(transitions) <= 65536 or len(homophones) > 4096:
+            raise ValueError(f"Unsupported text model: {spec}")
+        payload = [("model.json", data)]
+        if model["format"] == "omni-trigram-v2":
+            weights = (spec.parent / "zh.olm").read_bytes()
+            magic, count, phonetics = struct.unpack_from(">4sII", weights)
+            if (magic != b"OLM1" or not 1000 <= count <= 480000 or not 1 <= phonetics <= 22000
+                    or len(weights) != 12 + count * 8 + phonetics * 4
+                    or len(weights) + len(data) > 5 * 1024 * 1024 - 8192):
+                raise ValueError(f"Invalid language model: {spec}")
+            last = 0
+            for (record,) in struct.iter_unpack(">Q", weights[12:12 + count * 8]):
+                if record >> 16 <= last or not 1 <= record & 65535 <= 8192:
+                    raise ValueError(f"Invalid n-gram table: {spec}")
+                last = record >> 16
+            payload.extend([("zh.olm", weights), ("NOTICE.txt", (spec.parent / "NOTICE.txt").read_bytes())])
+        for left, right, weight in transitions:
+            if not 0 < len(left) <= 8 or not 0 < len(right) <= 8 or not isinstance(weight, int) or not 1 <= weight <= 1000:
+                raise ValueError(f"Invalid transition: {spec}")
+        for source, target in homophones:
+            if not 0 < len(source) == len(target) <= 8 or source == target:
+                raise ValueError(f"Invalid confusion pair: {spec}")
+        packages.append(emit_standard_zip_package(
+            v1_dir=v1_dir, priv=priv, pkg_id=pkg["id"], resource_type="text_model",
+            name=pkg["name"], version=pkg["version"], author=pkg.get("author", "OmniIME Team"),
+            license_id=pkg.get("license", "Apache-2.0 OR MIT"), summary=pkg["summary"],
+            usage_guide=pkg["usage_guide"], homepage=pkg.get("homepage", HOMEPAGE),
+            tags=["official", "text_model", *pkg.get("tags", [])],
+            changelog=pkg["changelog"], published_at=now_iso,
+            compatibility=normalize_compatibility(pkg.get("compatibility")),
+            meta={"format": model["format"], "transitions": len(transitions), "voice_correction": bool(homophones)},
+            archive_filename=f"{pkg['id']}-{pkg['version']}.zip",
+            payload_entries=payload, kept_dirs=kept_dirs,
+        ))
+    return packages
+
+
 def validate_asr_model_spec(spec: dict[str, Any]) -> None:
     pkg_id = str(spec["id"])
     version = str(spec["version"])
@@ -1250,6 +1303,7 @@ def build_repo(
     packages.extend(build_lexicons(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_skins(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_emojis(repo_root, v1_dir, priv, now_iso, kept_dirs))
+    packages.extend(build_text_models(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_keyboard_layouts(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(
         build_asr_models(
@@ -1299,6 +1353,7 @@ def build_repo(
             "emoji",
             "keyboard_layout",
             "asr_model",
+            "text_model",
         ],
         "signing_keys": [
             {

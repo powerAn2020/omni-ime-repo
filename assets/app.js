@@ -44,6 +44,13 @@ const MODULES = [
     specDesc: "声明式 Android 键盘行列映射（支持上滑与长按扩展键）及桌面键位配置。",
   },
   {
+    id: "text_model",
+    title: "文本增强模型",
+    icon: "文",
+    format: "model.json + zh.olm (.zip)",
+    specDesc: "离线中文语言模型，用于候选重排、简拼、整句和听写纠正。",
+  },
+  {
     id: "asr_model",
     title: "语音识别模型",
     icon: "🎙️",

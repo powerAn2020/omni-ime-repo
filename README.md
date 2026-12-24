@@ -1,6 +1,6 @@
 # OmniIME 官方在线资源仓库
 
-OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 Android 三端提供 **Wasm 插件、领域词库、皮肤主题、表情包、自定义键盘布局与本地语音模型** 的 Ed25519 签名分发与在线更新。
+OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 Android 三端提供 **Wasm 插件、领域词库、皮肤主题、表情包、自定义键盘布局、本地文本增强模型与语音识别模型** 的 Ed25519 签名分发与在线更新。
 
 - **主仓库地址（GitHub Pages）**：`https://poweran2020.github.io/omni-ime-repo/v1`
 - **备用镜像地址（GitHub Raw）**：`https://raw.githubusercontent.com/powerAn2020/omni-ime-repo/main/v1`
@@ -8,7 +8,7 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 
 ---
 
-## 六大资源总览（共 29 项）
+## 七大资源总览（共 30 项）
 
 ### 1. 扩展插件（`plugin` · `.omniplugin`）
 
@@ -61,7 +61,15 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 | `org.omniime.layout.numpad-pro` | 专业数字九宫与财务符号键盘 | `1.0.0` | `sources/keyboard_layouts/numpad-pro` |
 | `org.omniime.layout.vim-terminal` | Vim / SSH 终端效率布局 | `1.0.0` | `sources/keyboard_layouts/vim-terminal` |
 
-### 6. 本地语音识别模型（`asr_model` · GitHub Release `.zip`）
+### 6. 本地文本增强模型（`text_model` · 签名归档 `.zip`）
+
+| 包 ID | 名称 | 当前版本 | 源码路径 |
+| :--- | :--- | :---: | :--- |
+| `org.omniime.text.daily-zh` | 日常中文 · 三元语言模型 | `2.0.0` | `sources/text_models/daily-zh` |
+
+模型包只包含经限额和格式校验的文本数据，不携带原生执行代码。新版客户端可在“语音与文本增强”中启用候选重排、简拼、整句或语音纠正能力。
+
+### 7. 本地语音识别模型（`asr_model` · GitHub Release `.zip`）
 
 | 包 ID | 名称 | 当前版本 | 配置路径 |
 | :--- | :--- | :---: | :--- |
