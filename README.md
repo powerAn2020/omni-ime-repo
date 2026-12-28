@@ -65,7 +65,7 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 
 | 包 ID | 名称 | 当前版本 | 源码路径 |
 | :--- | :--- | :---: | :--- |
-| `org.omniime.text.daily-zh` | 日常中文 · 三元语言模型 | `2.0.0` | `sources/text_models/daily-zh` |
+| `org.omniime.text.daily-zh` | 日常中文 · 三元语言模型 | `2.1.0` | `sources/text_models/daily-zh` |
 
 模型包只包含经限额和格式校验的文本数据，不携带原生执行代码。新版客户端可在“语音与文本增强”中启用候选重排、简拼、整句或语音纠正能力。
 
