@@ -9,7 +9,7 @@
   "summary": "代码命名风格互转（camel/Pascal/snake/kebab/SCREAMING）与剪贴板文本/JSON 格式化",
   "usage_guide": "示例：`/case hello world` 或 `/case foo_barBaz` 生成多种代码命名；在剪贴板面板点击「整理文本 / 命名与缩进」可去尾随空格、合并多余空行、格式化 JSON 或转换单行标识符。",
   "homepage": "https://github.com/powerAn2020/omni-ime-repo",
-  "unpacked_size_bytes": 113157,
+  "unpacked_size_bytes": 113043,
   "compatibility": {
     "min_app_version": "0.1.0",
     "max_app_version": null,
@@ -28,12 +28,12 @@
   "files": [
     {
       "path": "main.wasm",
-      "sha256": "2df397c6bde2c0ee768bfe74a90bd3a59b6b28ae6a046b193819e0d653587fb5",
-      "size_bytes": 110784
+      "sha256": "9780d9e313d9af2a51b660a38e5a9c10687f7de947b8bd9a7a5055972c4e1709",
+      "size_bytes": 110670
     },
     {
       "path": "plugin.toml",
-      "sha256": "a234a71a61f50cff436a1d2fb776e86e00e08440e383eda036b1b290ae23501d",
+      "sha256": "af844a252383307f3a7ebc4671ada035103090c3bfa919ed02709aefdd52d20e",
       "size_bytes": 1018
     }
   ],
