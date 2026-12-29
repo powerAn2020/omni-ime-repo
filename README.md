@@ -79,6 +79,23 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 
 ---
 
+## 模型与共享词库依赖
+
+文本模型在 package.json、语音模型在 models.json 的模型条目中可选声明以下 meta 字段。运行时版本表示宿主接口版本，语音接口 ID 为 org.omniime.runtime.asr.cpu。缺省沿用内置 CPU 接口，无需重复下载。
+
+~~~json
+{
+  "meta": {
+    "required_runtime": {"id": "org.omniime.runtime.text.cpu", "version": "^1"},
+    "required_l1_packs": [{"id": "org.omniime.dict.medicine", "version": "^1"}]
+  }
+}
+~~~
+
+词库引用仓库包 ID，最多 32 个，不使用词库内的 pack_id。客户端按 SemVer 匹配，并检查同源签名、其他启用模型的版本要求及本地状态。发布前应升级模型版本，使用支持组合安装的客户端测试缺包、冲突、升级和回滚。旧版客户端不解析依赖，不应把必需词库写入面向旧客户端的现有版本。正式 daily-zh 未绑定示例医学词库。
+
+构建器从归档清单将依赖和解压大小写入签名索引的 meta_preview。原生库不作为模型或词库数据分发。
+
 ## 构建与发布工作流
 
 ### GitHub Actions 自动构建（`.github/workflows/publish-repo.yml`）

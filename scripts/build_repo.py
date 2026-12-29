@@ -820,6 +820,37 @@ def build_keyboard_layouts(
     return packages
 
 
+def model_dependencies(meta: dict[str, Any], task: str) -> dict[str, Any]:
+    def validate_requirement(requirement: dict[str, Any]) -> None:
+        version = requirement["version"]
+        if not isinstance(version, str) or not version.strip() or len(version) > 128:
+            raise ValueError("Use a nonempty SemVer version requirement (max 128 characters)")
+
+    result = {}
+    if "required_l1_packs" in meta:
+        packs = meta["required_l1_packs"]
+        if not isinstance(packs, list) or len(packs) > 32:
+            raise ValueError("required_l1_packs must contain at most 32 dictionaries")
+        seen = set()
+        for pack in packs:
+            if not isinstance(pack, dict) or set(pack) != {"id", "version"}:
+                raise ValueError("Each L1 requirement must specify id and version")
+            validate_package_id(pack["id"])
+            validate_requirement(pack)
+            if pack["id"] in seen:
+                raise ValueError(f"Duplicate L1 requirement: {pack['id']}")
+            seen.add(pack["id"])
+        result["required_l1_packs"] = packs
+    if "required_runtime" in meta:
+        runtime = meta["required_runtime"]
+        if (not isinstance(runtime, dict) or set(runtime) != {"id", "version"}
+                or runtime["id"] != f"org.omniime.runtime.{task}.cpu"):
+            raise ValueError(f"Invalid {task} runtime requirement")
+        validate_requirement(runtime)
+        result["required_runtime"] = runtime
+    return result
+
+
 def build_text_models(
     repo_root: Path,
     v1_dir: Path,
@@ -866,7 +897,7 @@ def build_text_models(
             tags=["official", "text_model", *pkg.get("tags", [])],
             changelog=pkg["changelog"], published_at=now_iso,
             compatibility=normalize_compatibility(pkg.get("compatibility")),
-            meta={"format": model["format"], "transitions": len(transitions), "voice_correction": bool(homophones)},
+            meta={**model_dependencies(pkg.get("meta", {}), "text"), "format": model["format"], "transitions": len(transitions), "voice_correction": bool(homophones)},
             archive_filename=f"{pkg['id']}-{pkg['version']}.zip",
             payload_entries=payload, kept_dirs=kept_dirs,
         ))
@@ -1123,6 +1154,7 @@ def build_asr_models(
             tags = list(spec.get("tags") or ["official", "asr"])
             compatibility = normalize_compatibility(spec.get("compatibility"))
             meta = dict(spec["meta"])
+            dependencies = model_dependencies(meta, "asr")
 
             rel_pkg_dir = f"packages/asr_model/{pkg_id}/{version}"
             out_pkg_dir = v1_dir / rel_pkg_dir
@@ -1130,6 +1162,9 @@ def build_asr_models(
             if not force_rebuild_asr:
                 reused_rel = can_reuse_asr_release(v1_dir, existing_releases, pkg_id, version)
                 if reused_rel is not None:
+                    existing = json.loads((out_pkg_dir / "manifest.json").read_bytes())
+                    if model_dependencies(existing["meta"], "asr") != dependencies:
+                        raise ValueError(f"Bump {pkg_id} version when changing model dependencies")
                     print(f"Reusing existing ASR release for {pkg_id}@{version}")
                     kept_dirs.add(out_pkg_dir.resolve())
                     packages.append(
@@ -1318,6 +1353,18 @@ def build_repo(
             release_tag=release_tag,
         )
     )
+
+    # Mirror metadata from the actual archive manifest, including reused ASR releases.
+    lexicons = {p["id"] for p in packages if p["resource_type"] == "lexicon"}
+    for package in packages:
+        if package["resource_type"] not in {"lexicon", "asr_model", "text_model"}:
+            continue
+        for release in package["releases"]:
+            manifest = json.loads((v1_dir / release["manifest_url"]).read_bytes())
+            for pack in manifest["meta"].get("required_l1_packs", []):
+                if pack["id"] not in lexicons:
+                    raise ValueError(f"Missing L1 dependency for {package['id']}: {pack['id']}")
+            release["meta_preview"] = {**manifest["meta"], "unpacked_size_bytes": manifest["unpacked_size_bytes"]}
 
     prune_orphaned_packages(v1_dir, kept_dirs)
     packages.sort(key=lambda item: (str(item["resource_type"]), str(item["id"])))
