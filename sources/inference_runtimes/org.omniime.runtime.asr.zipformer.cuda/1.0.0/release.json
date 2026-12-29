@@ -1,0 +1,9 @@
+{
+  "download_url": "https://github.com/powerAn2020/omni-ime-repo/releases/download/inference-runtimes-v1/org.omniime.runtime.asr.zipformer.cuda-1.0.0.zip",
+  "size_bytes": 1999484979,
+  "sha256": "9a1c196fb0a8ee681ce5374f779347797eaa20dcd7c3ca02644095e85109b4d3",
+  "signature": "ed25519:omniime-official-2026:AiK7recjcjVCYbYdbM3hfxfdlwYu6mmMDHdpwojpgda0oGge458cCBKpgVIpyYpmDd3UBw3T1BFhwNMgzhKkDQ==",
+  "manifest_signature": "ed25519:omniime-official-2026:VYSUjtuxtCsvbD+ok5ZTuAOIGlS+INczZd1ZbMh2viMkZ27M3D4t9R3ua80W3wyBuRTBl0lepsLbN8QkidvXDg==",
+  "published_at": "2026-12-29T12:28:20Z",
+  "changelog": "首个 Linux x86_64 Zipformer CUDA 运行时；实际 GPU 自检及 CPU 故障回退。"
+}

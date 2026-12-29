@@ -1,0 +1,213 @@
+{
+  "author": "OmniIME Contributors; Microsoft; NVIDIA; k2-fsa",
+  "compatibility": {
+    "arch": [
+      "x86_64"
+    ],
+    "max_app_version": null,
+    "min_app_version": "0.1.0",
+    "min_ram_mb": 4096,
+    "platforms": [
+      "linux"
+    ],
+    "plugin_abi_version": null
+  },
+  "files": [
+    {
+      "path": "LICENSE-APACHE-2.0",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size_bytes": 11358
+    },
+    {
+      "path": "NOTICE.txt",
+      "sha256": "c894cacfe0483f38369f4860572113fdf59ddf01463136f6ccb3aa2c26fec12c",
+      "size_bytes": 994
+    },
+    {
+      "path": "SHA256SUMS",
+      "sha256": "9d996e9065e9f6ff1eb72df79092af1421632ebdb5b942d68729c7240c631c9e",
+      "size_bytes": 3247
+    },
+    {
+      "path": "encoder.fp32.onnx",
+      "sha256": "772c11e6de6f1c65a767e3f7f9349fc1b48db56341f0aac4aa7943c48a1e283f",
+      "size_bytes": 252964154
+    },
+    {
+      "path": "libcublas.so.12",
+      "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "size_bytes": 116388640
+    },
+    {
+      "path": "libcublasLt.so.12",
+      "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "size_bytes": 751771728
+    },
+    {
+      "path": "libcudart.so.12",
+      "sha256": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920",
+      "size_bytes": 728800
+    },
+    {
+      "path": "libcudnn.so.9",
+      "sha256": "3b68ea689be647bce63cb3c2d9edb589add415405a7e9f296d69ca029cae0b8b",
+      "size_bytes": 125136
+    },
+    {
+      "path": "libcudnn_adv.so.9",
+      "sha256": "9814d64e04fce1f6cbd16d02ccefd6611541b3c61736fb450e334b482635ca07",
+      "size_bytes": 285226600
+    },
+    {
+      "path": "libcudnn_cnn.so.9",
+      "sha256": "655c2d2649466c73b6b4c19705fb6906fd95e331a1f8218314b49f37dd7cafed",
+      "size_bytes": 6301096
+    },
+    {
+      "path": "libcudnn_engines_precompiled.so.9",
+      "sha256": "f504745d346542609f975de51227080647d3675eac576ead82c396b8124f8f28",
+      "size_bytes": 547383096
+    },
+    {
+      "path": "libcudnn_engines_runtime_compiled.so.9",
+      "sha256": "8222672743c4f2e39feb1c365d6f6b6c40f56023471506f49944910847f1ee0a",
+      "size_bytes": 23094328
+    },
+    {
+      "path": "libcudnn_graph.so.9",
+      "sha256": "787c955dce49091ead850e4536666594095ea9f92a8a08879d8ddad466674657",
+      "size_bytes": 4439912
+    },
+    {
+      "path": "libcudnn_heuristic.so.9",
+      "sha256": "2804eee5f6fc11d0299ba07687eda0a974d3b2436357c639706c4e282cc2cc05",
+      "size_bytes": 58726712
+    },
+    {
+      "path": "libcudnn_ops.so.9",
+      "sha256": "34f56d67f3df108949d1e5e03543064e055e217d0f5e53dc6d4f7c9454d852f8",
+      "size_bytes": 127936080
+    },
+    {
+      "path": "libcufft.so.11",
+      "sha256": "5c912146449614f9d73ebd1a5cb604242da6b819d94ba5b4a99272a0649f3761",
+      "size_bytes": 278925016
+    },
+    {
+      "path": "libcurand.so.10",
+      "sha256": "f9bea038a2703b721571fd45a299a898141fd8cb264a5912635c95116f5960fe",
+      "size_bytes": 136749240
+    },
+    {
+      "path": "libnvJitLink.so.12",
+      "sha256": "0369e6867d44b800437de4e146d72c65afc6c75adf677a15c2ecd8e6a7ac135f",
+      "size_bytes": 94101392
+    },
+    {
+      "path": "libnvrtc-builtins.so.12.8",
+      "sha256": "eccaa824230ee7858a94a3055cb01f1cb634df05d313880d0bdcf195161fcb4e",
+      "size_bytes": 6338504
+    },
+    {
+      "path": "libnvrtc.so.12",
+      "sha256": "43731e24cd89e3749826304f304e8aa11fbecf1188715271b1f5018d6212b5e6",
+      "size_bytes": 104487248
+    },
+    {
+      "path": "libonnxruntime.so.1",
+      "sha256": "b10825f4306b01a4951c528554f2495c4597080c63637b300669544d9c142e76",
+      "size_bytes": 22232960
+    },
+    {
+      "path": "libonnxruntime_providers_cuda.so",
+      "sha256": "43d2eb6ba2d1c2e796f495114420c0a1e1c6a8d987dd17c6e89a211dafdbb6c4",
+      "size_bytes": 367051528
+    },
+    {
+      "path": "libonnxruntime_providers_shared.so",
+      "sha256": "086ec1d5388f64153d9c63470d126693db9a182c8ce236d3a1119068471b8a0d",
+      "size_bytes": 14632
+    },
+    {
+      "path": "licenses/Rust-dependencies.txt",
+      "sha256": "bbf84b6c8aa696029774ae76c98a47ae98dceffe71c1c1f9449ea72a8f6b3464",
+      "size_bytes": 376631
+    },
+    {
+      "path": "licenses/Rust-standard-library.html",
+      "sha256": "68129500b616d5838629e68f55ff3aed5e096dacf60ce9eb41bbe599a563afa6",
+      "size_bytes": 1512520
+    },
+    {
+      "path": "licenses/nvidia-cublas-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/nvidia-cuda-nvrtc-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/nvidia-cuda-runtime-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/nvidia-cudnn-cu12/License.txt",
+      "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2",
+      "size_bytes": 18174
+    },
+    {
+      "path": "licenses/nvidia-cufft-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/nvidia-curand-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/nvidia-nvjitlink-cu12/License.txt",
+      "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+      "size_bytes": 59262
+    },
+    {
+      "path": "licenses/onnxruntime-gpu/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "size_bytes": 1073
+    },
+    {
+      "path": "licenses/onnxruntime-gpu/ThirdPartyNotices.txt",
+      "sha256": "0e07b95f3a8d6230037707c5c4a2b554d12c4cb67369669ac255635528ffcee2",
+      "size_bytes": 325054
+    },
+    {
+      "path": "omniime-cuda-encoder",
+      "sha256": "bbd5ff961bd0f94060b3eab24e29974a46fecee65ca875f5fbcee87c8d2343ab",
+      "size_bytes": 499432
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "207ca9abe42c19b9a9c4b23cde289c86ad85afaef9c545142c26a72ed8947495",
+      "size_bytes": 177131
+    }
+  ],
+  "homepage": "https://github.com/powerAn2020/omni-ime",
+  "id": "org.omniime.runtime.asr.zipformer.cuda",
+  "license": "Apache-2.0 AND MIT AND LicenseRef-NVIDIA-CUDA AND LicenseRef-NVIDIA-cuDNN",
+  "meta": {
+    "entrypoint": "omniime-cuda-encoder",
+    "interface": "omniime.zipformer.encoder",
+    "interface_version": 2,
+    "provider": "cuda"
+  },
+  "name": "Zipformer CUDA 编码器（Linux x86_64）",
+  "resource_type": "inference_runtime",
+  "schema_version": 1,
+  "summary": "官方独立 CUDA 12.8 / ONNX Runtime 1.24.4 加速套件，用于中英流式 Zipformer。",
+  "unpacked_size_bytes": 3188275408,
+  "usage_guide": "仅适用于 Linux x86_64 和 NVIDIA GPU。需要 glibc 2.34+、兼容 CUDA 12.8 的驱动（建议 570.26+）、至少 1 GiB 可用显存及 4 GiB 主存。先安装中英流式 Zipformer 模型，在语音设置中选择 GPU。安装时执行真实 GPU 自检，失败保留原版本；识别故障回退 CPU。含 NVIDIA 专有组件，安装前阅读 licenses/ 下条款。Android 与 Windows 不兼容。",
+  "version": "1.0.0"
+}

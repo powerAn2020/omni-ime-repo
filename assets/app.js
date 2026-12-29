@@ -6,7 +6,7 @@ const MODULES = [
     title: "全部模块",
     icon: "📦",
     format: "v1 统一索引",
-    specDesc: "展示官方仓库中已发布的全部六类在线资源包。",
+    specDesc: "展示官方仓库中已发布的全部在线资源包。",
   },
   {
     id: "plugin",
@@ -49,6 +49,13 @@ const MODULES = [
     icon: "文",
     format: "model.json + zh.olm (.zip)",
     specDesc: "离线中文语言模型，用于候选重排、简拼、整句和听写纠正。",
+  },
+  {
+    id: "inference_runtime",
+    title: "加速运行时",
+    icon: "⚙️",
+    format: "官方签名原生套件 (.zip)",
+    specDesc: "独立的 GPU 加速组件，安装时校验平台、全部文件及实际设备。首个 CUDA 套件仅支持 Linux x86_64，Android 继续使用 APK 内置运行时。",
   },
   {
     id: "asr_model",

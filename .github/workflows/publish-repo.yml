@@ -44,6 +44,9 @@ jobs:
           python-version: "3.12"
       - run: pip install cryptography
 
+      - name: Verify runtime publication and retention rules
+        run: python3 -m unittest discover -s scripts -p 'test_runtime_packages.py' -v
+
       - name: Build, sign & publish v1 repository artifacts
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,7 +56,7 @@ jobs:
           if [ "${{ inputs.rebuild_asr }}" = "true" ]; then
             extra_args="--force-rebuild-asr"
           fi
-          python3 scripts/build_repo.py --upload-asr-release ${extra_args}
+          python3 scripts/build_repo.py --upload-asr-release --reuse-published-plugins ${extra_args}
 
       - name: Commit updated v1 artifacts
         run: |

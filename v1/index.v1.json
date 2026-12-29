@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo_id": "official",
-  "generated_at": "2026-12-28T15:39:26Z",
+  "generated_at": "2026-12-29T12:34:07Z",
   "packages": [
     {
       "id": "org.omniime.asr.paraformer-zh-small-int8",
@@ -72,7 +72,8 @@
               "model": "model.int8.onnx",
               "tokens": "tokens.txt",
               "vad": "silero_vad.onnx"
-            }
+            },
+            "unpacked_size_bytes": 82549876
           }
         }
       ]
@@ -150,7 +151,8 @@
               "model": "model.int8.onnx",
               "tokens": "tokens.txt",
               "vad": "silero_vad.onnx"
-            }
+            },
+            "unpacked_size_bytes": 238077463
           }
         }
       ]
@@ -228,7 +230,8 @@
               "joiner": "joiner.int8.onnx",
               "tokens": "tokens.txt",
               "vad": "silero_vad.onnx"
-            }
+            },
+            "unpacked_size_bytes": 123084031
           }
         }
       ]
@@ -253,7 +256,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.kaomoji-pro/1.0.0/org.omniime.emoji.kaomoji-pro-1.0.0.omniemoji",
@@ -304,7 +307,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.social-zh-pack/1.0.0/org.omniime.emoji.social-zh-pack-1.0.0.omniemoji",
@@ -356,7 +359,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official emoji/symbol pack release.",
           "manifest_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/manifest.json",
           "download_url": "packages/emoji/org.omniime.emoji.tech-math-symbols/1.0.0/org.omniime.emoji.tech-math-symbols-1.0.0.omniemoji",
@@ -388,6 +391,56 @@
       ]
     },
     {
+      "id": "org.omniime.runtime.asr.zipformer.cuda",
+      "resource_type": "inference_runtime",
+      "name": "Zipformer CUDA 编码器（Linux x86_64）",
+      "summary": "官方独立 CUDA 12.8 / ONNX Runtime 1.24.4 加速套件，用于中英流式 Zipformer。",
+      "author": "OmniIME Contributors; Microsoft; NVIDIA; k2-fsa",
+      "license": "Apache-2.0 AND MIT AND LicenseRef-NVIDIA-CUDA AND LicenseRef-NVIDIA-cuDNN",
+      "homepage": "https://github.com/powerAn2020/omni-ime",
+      "icon_url": null,
+      "tags": [
+        "official",
+        "runtime",
+        "cuda",
+        "zipformer",
+        "gpu"
+      ],
+      "latest_version": "1.0.0",
+      "releases": [
+        {
+          "published_at": "2026-12-29T12:28:20Z",
+          "changelog": "首个 Linux x86_64 Zipformer CUDA 运行时；实际 GPU 自检及 CPU 故障回退。",
+          "download_url": "https://github.com/powerAn2020/omni-ime-repo/releases/download/inference-runtimes-v1/org.omniime.runtime.asr.zipformer.cuda-1.0.0.zip",
+          "size_bytes": 1999484979,
+          "sha256": "9a1c196fb0a8ee681ce5374f779347797eaa20dcd7c3ca02644095e85109b4d3",
+          "signature": "ed25519:omniime-official-2026:AiK7recjcjVCYbYdbM3hfxfdlwYu6mmMDHdpwojpgda0oGge458cCBKpgVIpyYpmDd3UBw3T1BFhwNMgzhKkDQ==",
+          "version": "1.0.0",
+          "manifest_url": "packages/inference_runtime/org.omniime.runtime.asr.zipformer.cuda/1.0.0/manifest.json",
+          "archive_format": "zip",
+          "compatibility": {
+            "arch": [
+              "x86_64"
+            ],
+            "max_app_version": null,
+            "min_app_version": "0.1.0",
+            "min_ram_mb": 4096,
+            "platforms": [
+              "linux"
+            ],
+            "plugin_abi_version": null
+          },
+          "meta_preview": {
+            "entrypoint": "omniime-cuda-encoder",
+            "interface": "omniime.zipformer.encoder",
+            "interface_version": 2,
+            "provider": "cuda",
+            "unpacked_size_bytes": 3188275408
+          }
+        }
+      ]
+    },
+    {
       "id": "org.omniime.layout.coder-symbols",
       "resource_type": "keyboard_layout",
       "name": "程序员全符号编程键盘",
@@ -407,7 +460,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.coder-symbols/1.0.0/org.omniime.layout.coder-symbols-1.0.0.omnilayout",
@@ -461,7 +514,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.numpad-pro/1.0.0/org.omniime.layout.numpad-pro-1.0.0.omnilayout",
@@ -515,7 +568,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official keyboard layout package release.",
           "manifest_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/manifest.json",
           "download_url": "packages/keyboard_layout/org.omniime.layout.vim-terminal/1.0.0/org.omniime.layout.vim-terminal-1.0.0.omnilayout",
@@ -568,7 +621,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.finance/1.0.0/org.omniime.dict.finance-1.0.0.zip",
@@ -598,7 +651,8 @@
             "word_count": 135,
             "language": "zh-CN",
             "auto_enable": true,
-            "lan_sync_eligible": true
+            "lan_sync_eligible": true,
+            "unpacked_size_bytes": 7035
           }
         }
       ]
@@ -622,7 +676,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.it-programming/1.0.0/org.omniime.dict.it-programming-1.0.0.zip",
@@ -652,7 +706,8 @@
             "word_count": 167,
             "language": "zh-CN",
             "auto_enable": true,
-            "lan_sync_eligible": true
+            "lan_sync_eligible": true,
+            "unpacked_size_bytes": 8197
           }
         }
       ]
@@ -676,7 +731,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.legal/1.0.0/org.omniime.dict.legal-1.0.0.zip",
@@ -706,7 +761,8 @@
             "word_count": 135,
             "language": "zh-CN",
             "auto_enable": true,
-            "lan_sync_eligible": true
+            "lan_sync_eligible": true,
+            "unpacked_size_bytes": 6762
           }
         }
       ]
@@ -730,7 +786,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.medicine/1.0.0/org.omniime.dict.medicine-1.0.0.zip",
@@ -760,7 +816,8 @@
             "word_count": 143,
             "language": "zh-CN",
             "auto_enable": true,
-            "lan_sync_eligible": true
+            "lan_sync_eligible": true,
+            "unpacked_size_bytes": 7160
           }
         }
       ]
@@ -784,7 +841,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official lexicon package release.",
           "manifest_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/manifest.json",
           "download_url": "packages/lexicon/org.omniime.dict.poetry-idioms/1.0.0/org.omniime.dict.poetry-idioms-1.0.0.zip",
@@ -814,7 +871,8 @@
             "word_count": 167,
             "language": "zh-CN",
             "auto_enable": true,
-            "lan_sync_eligible": true
+            "lan_sync_eligible": true,
+            "unpacked_size_bytes": 9427
           }
         }
       ]
@@ -1292,7 +1350,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.catppuccin-latte/1.0.0/org.omniime.skin.catppuccin-latte-1.0.0.omniskin",
@@ -1343,7 +1401,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.catppuccin-mocha/1.0.0/org.omniime.skin.catppuccin-mocha-1.0.0.omniskin",
@@ -1394,7 +1452,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.nord-frost/1.0.0/org.omniime.skin.nord-frost-1.0.0.omniskin",
@@ -1445,7 +1503,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.oled-pure-black/1.0.0/org.omniime.skin.oled-pure-black-1.0.0.omniskin",
@@ -1496,7 +1554,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.sakura-soft/1.0.0/org.omniime.skin.sakura-soft-1.0.0.omniskin",
@@ -1547,7 +1605,7 @@
       "releases": [
         {
           "version": "1.0.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "Official skin theme package release.",
           "manifest_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/manifest.json",
           "download_url": "packages/skin/org.omniime.skin.solarized-light/1.0.0/org.omniime.skin.solarized-light-1.0.0.omniskin",
@@ -1602,7 +1660,7 @@
       "releases": [
         {
           "version": "2.1.0",
-          "published_at": "2026-12-28T15:39:26Z",
+          "published_at": "2026-12-29T12:34:07Z",
           "changelog": "加入中文对话统计，减少低频搭配对简拼和混拼的干扰，保留 181,619 条字级概率记录。兼容 OLM1，沿用已有语音纠正词表。",
           "manifest_url": "packages/text_model/org.omniime.text.daily-zh/2.1.0/manifest.json",
           "download_url": "packages/text_model/org.omniime.text.daily-zh/2.1.0/org.omniime.text.daily-zh-2.1.0.zip",
@@ -1628,7 +1686,8 @@
           "meta_preview": {
             "format": "omni-trigram-v2",
             "transitions": 72,
-            "voice_correction": true
+            "voice_correction": true,
+            "unpacked_size_bytes": 1486134
           }
         }
       ]

@@ -1,6 +1,6 @@
 # OmniIME 官方在线资源仓库
 
-OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 Android 三端提供 **Wasm 插件、领域词库、皮肤主题、表情包、自定义键盘布局、本地文本增强模型与语音识别模型** 的 Ed25519 签名分发与在线更新。
+OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 Android 三端提供 **Wasm 插件、领域词库、皮肤主题、表情包、自定义键盘布局、文本与语音模型、独立加速运行时** 的 Ed25519 签名分发与在线更新。
 
 - **主仓库地址（GitHub Pages）**：`https://poweran2020.github.io/omni-ime-repo/v1`
 - **备用镜像地址（GitHub Raw）**：`https://raw.githubusercontent.com/powerAn2020/omni-ime-repo/main/v1`
@@ -79,9 +79,29 @@ OmniIME 官方静态资源仓库，面向 Linux (Fcitx5)、Windows (TSF) 与 And
 
 ---
 
+### 8. 独立加速运行时（`inference_runtime` · GitHub Release `.zip`）
+
+首个套件 `org.omniime.runtime.asr.zipformer.cuda` 仅支持 Linux x86_64 NVIDIA GPU，用于中英流式 Zipformer 编码器。包含 CUDA 12.8、cuDNN、ONNX Runtime 1.24.4 和固定 FP32 图；模型包仍不能包含原生程序。安装需官方签名、完整文件校验及实际 GPU 图自检，失败保留原版。Android 继续使用 APK 内置库，Windows 尚不兼容此独立套件。
+
+源码清单在 `sources/inference_runtimes/<id>/<version>/`，每版保留 `manifest.json` 及 `release.json`。manifest 单独签名，ZIP 以完整字节签名；日常 CI 验证 manifest 后复用 Release 资产，不下载数 GB 的原生包，也不会被孤立包清理删除。历史版本保持可用，客户端可回滚。
+
+发布流程（官方密钥仅从环境或本地密钥文件读取，不提交私钥）：
+
+1. 在主工程用 `scripts/package-cuda-runtime.py` 构建并实际探测 GPU，附带上游全部条款、第三方通知和构建来源。
+2. `python3 scripts/register_runtime.py --artifacts /path/to/artifacts --key-file /path/to/official-key.pkcs8.b64`，流式复核全部归档内容后签名，并登记小型源清单。相同版本禁止替换不同字节。
+3. 使用正式签名归档，在隔离 Linux 宿主完成网络下载、实际自检、听写、失败保留、启停和回滚测试。
+4. 创建 `inference-runtimes-v1` Release，上传 ZIP 与 `.sig`；不要把大归档放进 Git。提交源清单和构建器，由 CI 签名索引。
+5. 核对 Pages / Raw 的运行时分类、搜索、签名和下载，再用正式源安装验证。
+
+发布 CI 使用 `--reuse-published-plugins` 校验并保留已上架插件的原归档，避免更新模型或运行时时因 Rust 编译器变化重写旧插件。同版本的插件元数据变更会报错；插件源代码更新必须提升版本。新版本仍正常编译和签名。
+
+依赖 NVIDIA 专有可再分发条款，安装前应阅读包内 `licenses/`。主存至少 4 GiB、显存至少 1 GiB 可用，glibc 2.34+，建议驱动 570.26+。
+
 ## 模型与共享词库依赖
 
 文本模型在 package.json、语音模型在 models.json 的模型条目中可选声明以下 meta 字段。运行时版本表示宿主接口版本，语音接口 ID 为 org.omniime.runtime.asr.cpu。缺省沿用内置 CPU 接口，无需重复下载。
+
+中英流式 Zipformer 也可在新版本中要求 `org.omniime.runtime.asr.zipformer.cuda`，由支持独立运行时的客户端组合安装和保护依赖；旧客户端会拒绝未知运行时。现有正式 Zipformer 仍保留 CPU 缺省，Linux 用户可单独安装 CUDA 加速包，不影响 Android 和 CPU 用户。
 
 ~~~json
 {

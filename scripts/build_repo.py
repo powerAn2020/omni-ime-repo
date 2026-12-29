@@ -20,6 +20,7 @@ import tarfile
 import tempfile
 import tomllib
 import zipfile
+from urllib.parse import urlsplit
 from pathlib import Path
 from typing import Any
 
@@ -28,7 +29,7 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 
 REPO_ID = "official"
 REPO_NAME = "OmniIME 官方资源仓库"
-REPO_DESC = "OmniIME 官方插件、领域词库、皮肤主题、表情包、键盘布局、文本模型与本地语音模型静态仓库"
+REPO_DESC = "OmniIME 官方插件、词库、主题、表情、键盘、文本与语音模型及独立加速运行时静态仓库"
 GITHUB_REPO = "powerAn2020/omni-ime-repo"
 HOMEPAGE = f"https://github.com/{GITHUB_REPO}"
 MIRROR_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/main/v1"
@@ -399,6 +400,7 @@ def build_plugins(
     prebuilt_root: Path | None,
     now_iso: str,
     kept_dirs: set[Path],
+    reuse_published: bool = False,
 ) -> list[dict[str, Any]]:
     sources_dir = repo_root / "sources" / "plugins"
     if not sources_dir.is_dir():
@@ -426,6 +428,14 @@ def build_plugins(
         usage_guide = str(pkg.get("usage_guide", ""))
         default_enabled = bool(pkg.get("enabled", True))
         changelog = str(pkg.get("changelog", "Official plugin release on OmniIME repository."))
+
+        if reuse_published:
+            reused = reuse_published_plugin(v1_dir, priv, pkg_id, version, raw_toml)
+            if reused is not None:
+                for release in reused["releases"]:
+                    kept_dirs.add((v1_dir / "packages/plugin" / pkg_id / release["version"]).resolve())
+                packages.append(reused)
+                continue
 
         wasm_path = ensure_wasm_built(plugin_dir, entry_rel, prebuilt_root)
         wasm_bytes = wasm_path.read_bytes()
@@ -478,6 +488,43 @@ def build_plugins(
             )
         )
     return packages
+
+
+def reuse_published_plugin(v1_dir: Path, priv: Ed25519PrivateKey, pkg_id: str, version: str,
+                           raw_toml: str) -> dict[str, Any] | None:
+    """Preserve signed plugin bytes when publishing unrelated resource updates.
+
+    Compiler changes must not silently replace an existing plugin version. Plugin
+    source updates must bump the package version when this CI mode is enabled.
+    """
+    path = v1_dir / "index.v1.json"
+    if not path.is_file():
+        return None
+    payload = path.read_bytes()
+    verify_repo_signature(priv.public_key(), payload, path.with_suffix(path.suffix + ".sig").read_text().strip())
+    for package in json.loads(payload)["packages"]:
+        if package["resource_type"] != "plugin" or package["id"] != pkg_id:
+            continue
+        if package["latest_version"] != version:
+            return None
+        for release in package["releases"]:
+            validate_version_str(release["version"])
+            folder = v1_dir / "packages/plugin" / pkg_id / release["version"]
+            archive = folder / f"{pkg_id}-{release['version']}.omniplugin"
+            if sha256_file(archive) != (release["sha256"], release["size_bytes"]):
+                raise ValueError(f"Published plugin integrity mismatch: {pkg_id}")
+            verify_repo_signature(priv.public_key(), archive.read_bytes(), release["signature"])
+            with zipfile.ZipFile(archive) as zf:
+                if zf.read("manifest.json") != (folder / "manifest.json").read_bytes():
+                    raise ValueError(f"Published plugin manifest mismatch: {pkg_id}")
+                if release["version"] == version:
+                    bundled = zf.read("plugin.toml")
+                    sig = tomllib.loads(bundled.decode())["package"]["signature"]
+                    if rewrite_plugin_toml(raw_toml, sig).encode() != bundled:
+                        raise ValueError(f"Bump plugin version after source metadata changes: {pkg_id}")
+        print(f"Reusing published plugin {pkg_id}@{version}")
+        return package
+    return None
 
 
 def validate_odict_header(path: Path) -> None:
@@ -820,7 +867,7 @@ def build_keyboard_layouts(
     return packages
 
 
-def model_dependencies(meta: dict[str, Any], task: str) -> dict[str, Any]:
+def model_dependencies(meta: dict[str, Any], task: str, package_id: str | None = None) -> dict[str, Any]:
     def validate_requirement(requirement: dict[str, Any]) -> None:
         version = requirement["version"]
         if not isinstance(version, str) or not version.strip() or len(version) > 128:
@@ -852,8 +899,11 @@ def model_dependencies(meta: dict[str, Any], task: str) -> dict[str, Any]:
         result["required_l1_packs"] = packs
     if "required_runtime" in meta:
         runtime = meta["required_runtime"]
+        allowed = {f"org.omniime.runtime.{task}.cpu"}
+        if task == "asr" and package_id == "org.omniime.asr.zipformer-zh-en-streaming-int8":
+            allowed.add("org.omniime.runtime.asr.zipformer.cuda")
         if (not isinstance(runtime, dict) or set(runtime) != {"id", "version"}
-                or runtime["id"] != f"org.omniime.runtime.{task}.cpu"):
+                or runtime["id"] not in allowed):
             raise ValueError(f"Invalid {task} runtime requirement")
         validate_requirement(runtime)
         result["required_runtime"] = runtime
@@ -1163,7 +1213,7 @@ def build_asr_models(
             tags = list(spec.get("tags") or ["official", "asr"])
             compatibility = normalize_compatibility(spec.get("compatibility"))
             meta = dict(spec["meta"])
-            dependencies = model_dependencies(meta, "asr")
+            dependencies = model_dependencies(meta, "asr", pkg_id)
 
             rel_pkg_dir = f"packages/asr_model/{pkg_id}/{version}"
             out_pkg_dir = v1_dir / rel_pkg_dir
@@ -1172,7 +1222,7 @@ def build_asr_models(
                 reused_rel = can_reuse_asr_release(v1_dir, existing_releases, pkg_id, version)
                 if reused_rel is not None:
                     existing = json.loads((out_pkg_dir / "manifest.json").read_bytes())
-                    if model_dependencies(existing["meta"], "asr") != dependencies:
+                    if model_dependencies(existing["meta"], "asr", pkg_id) != dependencies:
                         raise ValueError(f"Bump {pkg_id} version when changing model dependencies")
                     print(f"Reusing existing ASR release for {pkg_id}@{version}")
                     kept_dirs.add(out_pkg_dir.resolve())
@@ -1302,6 +1352,148 @@ def build_asr_models(
     return packages
 
 
+RUNTIME_ID = "org.omniime.runtime.asr.zipformer.cuda"
+RUNTIME_META = {"interface": "omniime.zipformer.encoder", "interface_version": 2,
+                "provider": "cuda", "entrypoint": "omniime-cuda-encoder"}
+
+
+def verify_repo_signature(public_key, payload: bytes, signature: str) -> None:
+    algorithm, key_id, encoded = signature.split(":")
+    if algorithm != "ed25519" or key_id != KEY_ID:
+        raise ValueError("Unexpected runtime signing key")
+    public_key.verify(base64.b64decode(encoded, validate=True), payload)
+
+
+def validate_runtime_manifest(manifest: dict[str, Any]) -> None:
+    validate_version_str(manifest["version"])
+    compat = manifest["compatibility"]
+    if (manifest.get("schema_version") != 1 or manifest.get("id") != RUNTIME_ID
+            or manifest.get("resource_type") != "inference_runtime"
+            or manifest.get("meta") != RUNTIME_META
+            or compat.get("platforms") != ["linux"] or compat.get("arch") != ["x86_64"]
+            or not manifest.get("license") or not manifest.get("name")):
+        raise ValueError("Unsupported runtime identity, interface or compatibility")
+    files = manifest["files"]
+    names = set()
+    for file in files:
+        name = file["path"]
+        if (validate_safe_rel_path(name) != name or name in names or name == "manifest.json"
+                or not 0 < file["size_bytes"] <= 4096 * 1024**2
+                or not re.fullmatch(r"[0-9a-f]{64}", file["sha256"])):
+            raise ValueError(f"Invalid runtime file: {name}")
+        if not (name == "omniime-cuda-encoder" or (name.startswith("lib") and ".so" in name)
+                or name in {"encoder.fp32.onnx", "SHA256SUMS", "provenance.json"}
+                or name.startswith(("licenses/", "LICENSE", "NOTICE"))):
+            raise ValueError(f"Unsupported runtime payload: {name}")
+        names.add(name)
+    required = {"omniime-cuda-encoder", "libcudart.so.12", "encoder.fp32.onnx",
+                "libonnxruntime.so.1", "libonnxruntime_providers_shared.so",
+                "libonnxruntime_providers_cuda.so", "provenance.json", "NOTICE.txt",
+                "LICENSE-APACHE-2.0", "licenses/Rust-dependencies.txt",
+                "licenses/Rust-standard-library.html"}
+    if not required <= names or not any(name.startswith("licenses/nvidia-") for name in names):
+        raise ValueError("Runtime lacks required payloads, licenses or provenance")
+    unpacked = manifest["unpacked_size_bytes"]
+    if len(files) + 1 > 256 or not sum(f["size_bytes"] for f in files) < unpacked <= 4096 * 1024**2:
+        raise ValueError("Runtime exceeds extraction limits or has invalid size")
+
+
+def validate_runtime_archive(archive: Path, manifest_bytes: bytes) -> None:
+    """Verify actual archive bytes before signing, without a second unpacked copy."""
+    manifest = json.loads(manifest_bytes)
+    validate_runtime_manifest(manifest)
+    if not 0 < archive.stat().st_size <= 2560 * 1024**2:
+        raise ValueError("Runtime exceeds download limit")
+    files = {f["path"]: f for f in manifest["files"]}
+    with zipfile.ZipFile(archive) as zf:
+        if len(zf.infolist()) != len(files) + 1 or set(zf.namelist()) != {*files, "manifest.json"}:
+            raise ValueError("Runtime archive has duplicate, missing or undeclared entries")
+        if zf.read("manifest.json") != manifest_bytes:
+            raise ValueError("Runtime archive manifest mismatch")
+        if sum(i.file_size for i in zf.infolist()) != manifest["unpacked_size_bytes"]:
+            raise ValueError("Runtime unpacked size mismatch")
+        for name, file in files.items():
+            info = zf.getinfo(name)
+            if info.file_size != file["size_bytes"] or (info.external_attr >> 16) & 0o170000 not in (0, 0o100000):
+                raise ValueError(f"Runtime entry is not a regular file of declared size: {name}")
+            digest = hashlib.sha256()
+            with zf.open(info) as stream:
+                head = stream.read(20)
+                digest.update(head)
+                while chunk := stream.read(1024 * 1024):
+                    digest.update(chunk)
+            if digest.hexdigest() != file["sha256"]:
+                raise ValueError(f"Runtime entry hash mismatch: {name}")
+            if name == "omniime-cuda-encoder" or (name.startswith("lib") and ".so" in name):
+                if (head[:7] != b"\x7fELF\x02\x01\x01" or len(head) < 20
+                        or int.from_bytes(head[16:18], "little") not in (2, 3)
+                        or int.from_bytes(head[18:20], "little") != 62):
+                    raise ValueError(f"Runtime native payload is not Linux x86_64 ELF: {name}")
+
+
+def build_inference_runtimes(repo_root: Path, v1_dir: Path, priv: Ed25519PrivateKey,
+                             kept_dirs: set[Path]) -> list[dict[str, Any]]:
+    """Reuse separately device-tested release assets during ordinary CI builds.
+
+    Each checked-in manifest has its own official signature; metadata cannot drift
+    from the tested archive when the large asset is not downloaded by CI.
+    """
+    packages = {}
+    for source in sorted((repo_root / "sources/inference_runtimes").glob("*/*/release.json")):
+        spec = json.loads(source.read_bytes())
+        manifest_bytes = source.with_name("manifest.json").read_bytes()
+        verify_repo_signature(priv.public_key(), manifest_bytes, spec["manifest_signature"])
+        manifest = json.loads(manifest_bytes)
+        validate_runtime_manifest(manifest)
+        pkg_id, version = manifest["id"], manifest["version"]
+        if source.parent.name != version or source.parent.parent.name != pkg_id:
+            raise ValueError("Runtime source path does not match signed identity/version")
+        if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+            raise ValueError("Published runtime versions must be stable SemVer")
+        expected_path = f"/{GITHUB_REPO}/releases/download/"
+        url = urlsplit(spec["download_url"])
+        parts = url.path.removeprefix(expected_path).split("/")
+        if (url.scheme != "https" or url.netloc != "github.com" or url.query or url.fragment
+                or not url.path.startswith(expected_path) or len(parts) != 2
+                or not re.fullmatch(r"[A-Za-z0-9_.-]{1,64}", parts[0])
+                or parts[1] != f"{pkg_id}-{version}.zip"
+                or not 0 < spec["size_bytes"] <= 2560 * 1024**2
+                or not re.fullmatch(r"[0-9a-f]{64}", spec["sha256"])):
+            raise ValueError(f"Invalid published runtime archive descriptor: {source}")
+        algorithm, key_id, encoded = spec["signature"].split(":")
+        if algorithm != "ed25519" or key_id != KEY_ID or len(base64.b64decode(encoded, validate=True)) != 64:
+            raise ValueError("Invalid runtime archive signature envelope")
+        rel_dir = f"packages/inference_runtime/{pkg_id}/{version}"
+        out_dir = v1_dir / rel_dir
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "manifest.json").write_bytes(manifest_bytes)
+        kept_dirs.add(out_dir.resolve())
+        package = packages.setdefault(pkg_id, {
+            **{key: manifest.get(key) for key in ("id", "resource_type", "name", "summary", "author", "license", "homepage")},
+            "icon_url": None, "tags": ["official", "runtime", "cuda", "zipformer", "gpu"],
+            "latest_version": version, "releases": [],
+        })
+        package["releases"].append({
+            **{key: spec[key] for key in ("published_at", "changelog", "download_url", "size_bytes", "sha256", "signature")},
+            "version": version, "manifest_url": f"{rel_dir}/manifest.json", "archive_format": "zip",
+            "compatibility": manifest["compatibility"],
+            "meta_preview": {**manifest["meta"], "unpacked_size_bytes": manifest["unpacked_size_bytes"]},
+        })
+        if tuple(map(int, version.split("."))) > tuple(map(int, package["latest_version"].split("."))):
+            for key in ("name", "summary", "author", "license", "homepage"):
+                package[key] = manifest.get(key)
+            package["latest_version"] = version
+    for package in packages.values():
+        # Runtime releases currently use stable major.minor.patch only. Reject
+        # prereleases rather than selecting the wrong rollback/latest ordering.
+        for release in package["releases"]:
+            if not re.fullmatch(r"\d+\.\d+\.\d+", release["version"]):
+                raise ValueError("Published runtime versions must be stable SemVer")
+        package["releases"].sort(key=lambda r: tuple(map(int, r["version"].split("."))), reverse=True)
+        package["latest_version"] = package["releases"][0]["version"]
+    return list(packages.values())
+
+
 def prune_orphaned_packages(v1_dir: Path, kept_dirs: set[Path]) -> None:
     packages_root = v1_dir / "packages"
     if not packages_root.is_dir():
@@ -1331,6 +1523,7 @@ def build_repo(
     force_rebuild_asr: bool,
     upload_asr_release: bool,
     release_tag: str,
+    reuse_published_plugins: bool = False,
 ) -> None:
     v1_dir = repo_root / "v1"
     v1_dir.mkdir(parents=True, exist_ok=True)
@@ -1343,12 +1536,13 @@ def build_repo(
 
     kept_dirs: set[Path] = set()
     packages: list[dict[str, Any]] = []
-    packages.extend(build_plugins(repo_root, v1_dir, priv, prebuilt_root, now_iso, kept_dirs))
+    packages.extend(build_plugins(repo_root, v1_dir, priv, prebuilt_root, now_iso, kept_dirs, reuse_published_plugins))
     packages.extend(build_lexicons(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_skins(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_emojis(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_text_models(repo_root, v1_dir, priv, now_iso, kept_dirs))
     packages.extend(build_keyboard_layouts(repo_root, v1_dir, priv, now_iso, kept_dirs))
+    packages.extend(build_inference_runtimes(repo_root, v1_dir, priv, kept_dirs))
     packages.extend(
         build_asr_models(
             repo_root,
@@ -1365,11 +1559,15 @@ def build_repo(
 
     # Mirror metadata from the actual archive manifest, including reused ASR releases.
     lexicons = {p["id"] for p in packages if p["resource_type"] == "lexicon"}
+    runtimes = {p["id"] for p in packages if p["resource_type"] == "inference_runtime"}
     for package in packages:
         if package["resource_type"] not in {"lexicon", "asr_model", "text_model"}:
             continue
         for release in package["releases"]:
             manifest = json.loads((v1_dir / release["manifest_url"]).read_bytes())
+            runtime_id = manifest["meta"].get("required_runtime", {}).get("id")
+            if runtime_id and runtime_id not in {"org.omniime.runtime.text.cpu", "org.omniime.runtime.asr.cpu"} and runtime_id not in runtimes:
+                raise ValueError(f"Missing runtime dependency for {package['id']}: {runtime_id}")
             for group in manifest["meta"].get("required_l1_packs", []):
                 options = group.get("any_of", [group])
                 if not any(pack["id"] in lexicons for pack in options):
@@ -1411,6 +1609,7 @@ def build_repo(
             "keyboard_layout",
             "asr_model",
             "text_model",
+            "inference_runtime",
         ],
         "signing_keys": [
             {
@@ -1435,6 +1634,8 @@ def main() -> None:
     parser.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parent.parent)
     parser.add_argument("--key-file", type=Path, default=None)
     parser.add_argument("--prebuilt-root", type=Path, default=None)
+    parser.add_argument("--reuse-published-plugins", action="store_true",
+                        help="Verify and retain published plugin bytes; source changes require a version bump.")
     parser.add_argument(
         "--skip-asr-download",
         action="store_true",
@@ -1466,6 +1667,7 @@ def main() -> None:
         force_rebuild_asr=args.force_rebuild_asr,
         upload_asr_release=args.upload_asr_release,
         release_tag=args.release_tag,
+        reuse_published_plugins=args.reuse_published_plugins,
     )
 
 
