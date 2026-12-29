@@ -832,14 +832,23 @@ def model_dependencies(meta: dict[str, Any], task: str) -> dict[str, Any]:
         if not isinstance(packs, list) or len(packs) > 32:
             raise ValueError("required_l1_packs must contain at most 32 dictionaries")
         seen = set()
-        for pack in packs:
-            if not isinstance(pack, dict) or set(pack) != {"id", "version"}:
-                raise ValueError("Each L1 requirement must specify id and version")
-            validate_package_id(pack["id"])
-            validate_requirement(pack)
-            if pack["id"] in seen:
-                raise ValueError(f"Duplicate L1 requirement: {pack['id']}")
-            seen.add(pack["id"])
+        for group in packs:
+            if isinstance(group, dict) and "any_of" in group:
+                options = group["any_of"]
+                if set(group) != {"any_of"} or not isinstance(options, list) or len(options) < 2:
+                    raise ValueError("L1 any_of must contain at least two alternatives")
+            else:
+                options = [group]
+            if len(options) + len(seen) > 32:
+                raise ValueError("At most 32 L1 dictionaries including alternatives")
+            for pack in options:
+                if not isinstance(pack, dict) or set(pack) != {"id", "version"}:
+                    raise ValueError("Each L1 requirement must specify id and version")
+                validate_package_id(pack["id"])
+                validate_requirement(pack)
+                if pack["id"] in seen:
+                    raise ValueError(f"Duplicate L1 requirement: {pack['id']}")
+                seen.add(pack["id"])
         result["required_l1_packs"] = packs
     if "required_runtime" in meta:
         runtime = meta["required_runtime"]
@@ -1361,9 +1370,10 @@ def build_repo(
             continue
         for release in package["releases"]:
             manifest = json.loads((v1_dir / release["manifest_url"]).read_bytes())
-            for pack in manifest["meta"].get("required_l1_packs", []):
-                if pack["id"] not in lexicons:
-                    raise ValueError(f"Missing L1 dependency for {package['id']}: {pack['id']}")
+            for group in manifest["meta"].get("required_l1_packs", []):
+                options = group.get("any_of", [group])
+                if not any(pack["id"] in lexicons for pack in options):
+                    raise ValueError(f"Missing L1 dependency for {package['id']}: {group}")
             release["meta_preview"] = {**manifest["meta"], "unpacked_size_bytes": manifest["unpacked_size_bytes"]}
 
     prune_orphaned_packages(v1_dir, kept_dirs)
